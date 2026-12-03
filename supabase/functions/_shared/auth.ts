@@ -3,11 +3,12 @@
 // the token against the project's signing keys and requires a signed-in user's claims (D-053).
 import { errorResponse, handleOptions } from './cors.ts';
 
-export type AuthUser = { id: string };
+/** A signed-in user; `email` when the token carries one (the trip planner's allow list, D-087). */
+export type AuthUser = { id: string; email?: string };
 export type UserVerifier = (token: string) => Promise<AuthUser | null>;
 
 /** The claims of an access token this check reads. */
-type TokenClaims = { sub?: string; role?: string };
+type TokenClaims = { sub?: string; role?: string; email?: string };
 
 /** The part of Supabase Auth the verifier uses (the Supabase client, or a fake in tests). */
 export type ClaimsClient = {
@@ -21,14 +22,14 @@ export type ClaimsClient = {
  * by the client): no Auth round trip per request, which was ~14 ms of a ~30 ms checklist call
  * locally. Projects still on the legacy shared secret are checked by Auth, as before. The anon
  * and service keys carry no signed-in user (`role` is not `authenticated`), so they fail.
- * @example const user = await supabaseUserVerifier(serviceClient())(token); // { id } | null
+ * @example const user = await supabaseUserVerifier(serviceClient())(token); // { id, email } | null
  */
 export function supabaseUserVerifier(client: ClaimsClient): UserVerifier {
   return async (token) => {
     const { data, error } = await client.auth.getClaims(token);
     const claims = data?.claims;
     if (error || claims?.role !== 'authenticated' || !claims.sub) return null;
-    return { id: claims.sub };
+    return claims.email ? { id: claims.sub, email: claims.email } : { id: claims.sub };
   };
 }
 

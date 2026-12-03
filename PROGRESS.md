@@ -251,6 +251,21 @@ Every page of the static export has its own title, description, canonical URL an
 - **Not verified:** a real OpenAI call (there is no key yet), and the planner end to end in a browser with the model.
 - **Open:** put `OPENAI_API_KEY` in the VPS's `/opt/travelist-supabase/docker/.env` and recreate the functions container. Until then the planner works with fixed questions and ranks by score.
 
+## 2026-12-03 — Trip planner in development: allow list, gpt-5.4-nano, Brazilian Portuguese (D-087)
+
+- **Why:** the owner wants the planner usable only by their account for now, on the cheapest model, writing Brazilian Portuguese.
+- **Done:**
+  - `PLAN_ALLOWED_EMAILS` allow list in the `plan` function (`403 plan_in_development` otherwise, `POST /plan/access`).
+  - The Plan trip and Future trips tabs are shown locked with an **In development** badge for everyone else.
+  - The default model is `gpt-5.4-nano`, and the prompts ask for Brazilian Portuguese.
+- **Verified:**
+  - Deno 158 tests and Jest 591.
+  - A real OpenAI run of the `plan` code: `gpt-5.4-nano` passed every check on the first try in pt and en.
+  - `gpt-4.1-nano` is deprecated (404) and `gpt-5-nano` rejects `temperature` (400).
+- **Open:**
+  - Put `PLAN_ALLOWED_EMAILS` in the VPS's `.env` and copy the updated `docker-compose.travelist.yml`. Until then nobody can use the planner.
+  - Before opening it to everyone, add a per-user daily limit on the `plan` function.
+
 ## Remaining (M5 and launch)
 
 - Native iOS/Android runs not verified here: this machine has no Xcode/Android SDK. Build with `expo run:ios|android` or EAS (`eas.json` included).

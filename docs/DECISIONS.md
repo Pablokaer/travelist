@@ -751,3 +751,21 @@ Non-trivial choices made while building Wayfarer. Format: context → decision �
   - The answers and the shortlisted cities' facts are sent to OpenAI; no name, email or position is included, but the origin's distance to each city is.
   - There is no per-user rate limit yet.
   - The fork's "search any city of the world" for the starting point needed its local city builder, so the start is the device's location or one of the app's cities.
+
+## D-087 — The trip planner is "in development": an allow list, gpt-5.4-nano, Brazilian Portuguese
+
+- **Context:** the planner of D-085 was open to every signed-in user, with no per-user limit, so anyone could spend the owner's OpenAI key. The owner wants it marked as in development and usable only by their own account for now, on the cheapest model, writing Brazilian Portuguese.
+- **Decision:**
+  - **Allow list on the server:** `PLAN_ALLOWED_EMAILS` (the VPS's `.env`, passed to the functions container), read by the `plan` function. The access token's `email` claim is now part of `AuthUser`. Outside the list, `/plan/question` and `/plan/rank` answer `403 plan_in_development` before any model call. `POST /plan/access` tells the app `{ allowed }`. Unset means nobody.
+  - **In the app:** the Plan trip and Future trips tabs stay visible with a **Dev** tab badge and an **In development** badge on the screen. Users outside the list get a locked screen ("This feature is still in development") instead of the interview or the saved trips, and the profile hides Countries to avoid. The prices card (D-084) stays open to everyone.
+  - **Model:** `gpt-5.4-nano` by default. On 2026-12-03 the real API answered `gpt-4.1-nano` with HTTP 404 (deprecated) and `gpt-5-nano` with HTTP 400 for any `temperature` but 1. `gpt-5.4-nano` passed every check on the first try, in 1.3–2.3 s, in both languages. `OPENAI_MODEL` still overrides it.
+  - **Language:** the prompts ask for Brazilian Portuguese (they asked for European Portuguese in D-085).
+- **Alternatives:**
+  - The email in the code: rejected, because the repository is public.
+  - A table of allowed users: rejected for now, since it would need SQL on the VPS to grant access and a migration to create it.
+  - Hiding the tabs: rejected by the owner, who wants them shown as in development.
+  - `gpt-5-nano`: rejected, because the planner would have to drop `temperature`.
+- **Trade-offs:**
+  - Granting access means editing the VPS's `.env` and recreating the functions container.
+  - A per-user daily limit is still missing; it is a prerequisite for opening the planner to everyone.
+  - Countries avoided earlier stay in the profile while the section is hidden.

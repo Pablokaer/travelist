@@ -11,6 +11,12 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
 
 ## Unreleased
 
+### Changed
+
+- **Plan trip is "In development"** (D-087): its tabs (Plan trip and Future trips) show an **In development** badge, and only the emails in the server's `PLAN_ALLOWED_EMAILS` can use them. Everyone else sees the tabs locked with "This feature is still in development", and the `plan` function answers them `403 plan_in_development`; the **Countries to avoid** section of the profile is hidden for them. New route `POST /plan/access` → `{ allowed }`.
+- The planner's model is now **`gpt-5.4-nano`** instead of `gpt-4.1-mini` (D-087): cheaper, and enough for short questions that code checks. `gpt-4.1-nano` is deprecated by OpenAI (HTTP 404) and `gpt-5-nano` refuses the `temperature` the planner sends.
+- The planner's AI writes Portuguese in **Brazilian Portuguese** instead of European Portuguese (D-087).
+
 ### Added
 
 - **Plan trip** (D-085), ported from the TravelisHachtoberfest fork:
