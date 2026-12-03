@@ -52,6 +52,7 @@ const profile = (avatarPath: string | null): Profile => ({
   displayName: 'Emma Clarke',
   nickname: 'emma',
   homeCountry: 'GB',
+  home: null,
   language: 'en',
   units: 'metric',
   theme: 'light',

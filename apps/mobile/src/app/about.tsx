@@ -20,6 +20,7 @@ const SOURCES = [
   'ors',
   'openMeteo',
   'passportIndex',
+  'ourAirports',
   'canada',
   'fx',
 ] as const;

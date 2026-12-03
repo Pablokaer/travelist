@@ -10,6 +10,7 @@ python -m wayfarer_pipeline attraction-texts --region europe | --city lisbon | -
 python -m wayfarer_pipeline people --region europe | --city lisbon | --all  # D-071
                                                # → data/people → 50_people.sql
 python -m wayfarer_pipeline visa               # passport-index → data/visa.csv → 30_visa.sql
+python -m wayfarer_pipeline airports           # OurAirports → data/airports.csv → 15_airports.sql
 python -m wayfarer_pipeline climate --city lisbon | --all [--refresh]  # D-084
                                                # Open-Meteo normals → data/climate → 70_city_climate
 python -m wayfarer_pipeline facts --city lisbon | --all [--refresh]  # D-084
@@ -33,6 +34,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from . import (
+    airports,
     attraction_texts,
     city_data_commands,
     city_summaries,
@@ -157,6 +159,17 @@ def _cmd_visa(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_airports(args: argparse.Namespace) -> int:
+    raw, meta = airports.fetch(_client(args))
+    rows, skipped = airports.normalize(raw, set(countries.load()))
+    airports.save(rows, meta)
+    if skipped:
+        print(f"skipped codes not in countries: {sorted(skipped)}")
+    print(f"{len(rows)} airports with scheduled service from {meta['source']}")
+    print(f"wrote {seed.write_airports()}")
+    return 0
+
+
 def _cmd_ingest(args: argparse.Namespace) -> int:
     config = load_cities(args.config)
     cities = _cities_to_ingest(config, args)
@@ -216,6 +229,7 @@ def _cmd_seed(args: argparse.Namespace) -> int:
     paths = [
         seed.write_readme(),
         seed.write_countries(),
+        seed.write_airports(),
         seed.write_cities(config),
         seed.write_visa(),
     ]
@@ -329,6 +343,9 @@ def build_parser() -> argparse.ArgumentParser:
     _add_city_selection(people_cmd, required=True)
     people_cmd.set_defaults(func=_cmd_people)
     sub.add_parser("visa", help="fetch visa rules → 30_visa.sql").set_defaults(func=_cmd_visa)
+    sub.add_parser("airports", help="fetch airports (OurAirports) → 15_airports.sql").set_defaults(
+        func=_cmd_airports
+    )
 
     ingest = sub.add_parser("ingest", help="ingest attractions for one or all cities")
     target = ingest.add_mutually_exclusive_group(required=True)

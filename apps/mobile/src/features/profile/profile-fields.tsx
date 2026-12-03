@@ -4,6 +4,7 @@ import { StyleSheet, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
 import { CountryPicker } from './country-picker';
+import { HomeAirportField } from './home-airport-field';
 
 import { Chip } from '@/components/chip';
 import { Text } from '@/components/text';
@@ -131,6 +132,17 @@ export function NationalityFields({ control }: Props) {
       <Text variant="helper" secondary style={styles.hint}>
         {t('profile.homeCountryHint')}
       </Text>
+      <Controller
+        control={control}
+        name="home"
+        render={({ field, fieldState }) => (
+          <HomeAirportField
+            value={field.value}
+            onChange={field.onChange}
+            error={fieldState.error?.message}
+          />
+        )}
+      />
     </>
   );
 }

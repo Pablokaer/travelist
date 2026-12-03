@@ -1,4 +1,4 @@
-import type { Language, ProfileForm, Theme, Units } from '@wayfarer/shared';
+import type { HomeAirport, Language, ProfileForm, Theme, Units } from '@wayfarer/shared';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import type { TFunction } from 'i18next';
 
@@ -18,6 +18,8 @@ export type Profile = {
   /** Sign-in handle shown in walk chats (D-048); null until chosen. */
   nickname: string | null;
   homeCountry: string | null;
+  /** Home city and departure airport ("When to travel?"); null until chosen. */
+  home: HomeAirport;
   language: Language;
   units: Units;
   theme: Theme;
@@ -53,12 +55,21 @@ export function countryName(country: Country | undefined, language: string) {
   return language === 'pt' ? country.name_pt : country.name_en;
 }
 
+/**
+ * The home city from its two columns; both or neither (an airport without its place reads as
+ * its code).
+ * @example homeFromRow('VCP', 'Campinas') // { iata: 'VCP', placeName: 'Campinas' }
+ */
+export function homeFromRow(iata: string | null, placeName: string | null): HomeAirport {
+  return iata ? { iata, placeName: placeName ?? iata } : null;
+}
+
 async function fetchProfile(userId: string): Promise<Profile> {
   const row = unwrap(
     await supabase
       .from('profiles')
       .select(
-        'id, display_name, nickname, home_country, language, units, theme, passport_expiry, onboarded_at, avatar_path, welcome_email_sent_at, avoid_countries, profile_nationalities(country_code)',
+        'id, display_name, nickname, home_country, home_place_name, home_airport_iata, language, units, theme, passport_expiry, onboarded_at, avatar_path, welcome_email_sent_at, avoid_countries, profile_nationalities(country_code)',
       )
       .eq('id', userId)
       .single(),
@@ -68,6 +79,7 @@ async function fetchProfile(userId: string): Promise<Profile> {
     displayName: row.display_name,
     nickname: row.nickname,
     homeCountry: row.home_country,
+    home: homeFromRow(row.home_airport_iata, row.home_place_name),
     language: row.language as Language,
     units: row.units as Units,
     theme: row.theme as Theme,
@@ -123,6 +135,8 @@ export function useSaveProfile() {
             display_name: form.displayName,
             nickname: form.nickname,
             home_country: form.homeCountry,
+            home_airport_iata: form.home?.iata ?? null,
+            home_place_name: form.home?.placeName ?? null,
             language: form.language,
             units: form.units,
             passport_expiry: form.passportExpiry,

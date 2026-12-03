@@ -287,6 +287,20 @@ Every page of the static export has its own title, description, canonical URL an
 - **Done:** `ingest --all --part K/N` (by sorted slug); the workflow ingests part `month % 3`, so each city is refreshed once a quarter in a run of about 85 minutes. Countries, visa rules and city texts stay monthly.
 - **Verified:** pipeline tests (264), the new `test_rotation.py`, bad `--part` values rejected with their value.
 
+## 2026-12-03 — Home city and airport ("When to travel?" phase 1a, D-090)
+
+- **Done:**
+  - Optional home city at sign-up, in onboarding and in Edit profile.
+  - Picked from the new `airports` table (OurAirports, 4,009 airports with scheduled service), with the departure airport changeable.
+  - New pipeline command `airports` (seed `15_airports.sql`).
+  - The plan's phase 1 is split in two: the currency preference (1b) is the next pull request.
+- **Verified:**
+  - pipeline tests (269);
+  - shared tests (154);
+  - app typecheck;
+  - the new app tests (7).
+- **Not run locally:** the new pgTAP test, `999_home_airport.test.sql`. The local Supabase did not start on this machine (the container runtime failed to start gotrue); CI runs `supabase test db`. `database.types.ts` was updated by hand for the same reason.
+
 ## Remaining (M5 and launch)
 
 - Native iOS/Android runs not verified here: this machine has no Xcode/Android SDK. Build with `expo run:ios|android` or EAS (`eas.json` included).

@@ -11,6 +11,7 @@ from collections.abc import Iterable
 from pathlib import Path
 from typing import Any
 
+from . import airports as airports_mod
 from . import attraction_texts as texts_mod
 from . import city_summaries as summaries_mod
 from . import countries as countries_mod
@@ -29,6 +30,7 @@ README_SQL = """\
 -- pipeline from committed snapshots in data-pipeline/data (regenerate offline with
 -- `python -m wayfarer_pipeline seed`):
 --   10_countries.sql    countries (Wikidata + IANA zone.tab + curated overrides)
+--   15_airports.sql     airports with scheduled service (OurAirports, public domain)
 --   20_cities.sql       launch cities (data-pipeline/cities.yaml + Wikipedia summaries)
 --   30_visa.sql         visa_requirements (passport-index-dataset, MIT)
 --   40_attractions.sql  attractions (Wikidata, OpenStreetMap, Wikipedia pageviews, Commons)
@@ -127,6 +129,24 @@ def visa_sql(rows: Iterable[dict[str, Any]]) -> str:
         for r in sorted(rows, key=lambda r: (r["passport"], r["destination"]))
     ]
     return upsert("public.visa_requirements", columns, values, conflict=["passport", "destination"])
+
+
+def airports_sql(rows: Iterable[dict[str, Any]]) -> str:
+    """Home-airport choices ("When to travel?" plan): one row per IATA code."""
+    columns = ["iata", "name", "city", "country_code", "location", "kind", "search_key"]
+    values = [
+        [
+            r["iata"],
+            r["name"],
+            r["city"],
+            r["country_code"],
+            geography_point(r["lat"], r["lng"]),
+            r["kind"],
+            r["search_key"],
+        ]
+        for r in sorted(rows, key=lambda r: r["iata"])
+    ]
+    return upsert("public.airports", columns, values, conflict=["iata"], touch_updated_at=False)
 
 
 # Wikipedia introduction and History excerpt (D-070), from data/attraction_texts.
@@ -275,6 +295,10 @@ def write_cities(config: CitiesConfig, seed_dir: Path = SEED_DIR) -> Path:
 
 def write_visa(seed_dir: Path = SEED_DIR) -> Path:
     return _write(seed_dir / "30_visa.sql", "visa", visa_sql(visa_mod.load()))
+
+
+def write_airports(seed_dir: Path = SEED_DIR) -> Path:
+    return _write(seed_dir / "15_airports.sql", "airports", airports_sql(airports_mod.load()))
 
 
 def write_people(seed_dir: Path = SEED_DIR) -> Path:

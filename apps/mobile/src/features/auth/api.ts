@@ -2,6 +2,7 @@ import * as AppleAuthentication from 'expo-apple-authentication';
 import * as Linking from 'expo-linking';
 import * as WebBrowser from 'expo-web-browser';
 import { Platform } from 'react-native';
+import type { HomeAirport } from '@wayfarer/shared';
 
 import { removeAllProfilePhotos } from '@/features/profile/avatar-api';
 import { supabase } from '@/lib/supabase';
@@ -84,13 +85,21 @@ export async function signUp(input: {
   displayName: string;
   nickname: string;
   language: string;
+  /** Optional home city ("When to travel?"); the sign-up trigger drops an unknown airport. */
+  home: HomeAirport;
 }) {
   const { data, error } = await supabase.auth.signUp({
     email: input.email,
     password: input.password,
     options: {
       emailRedirectTo: authRedirectUrl(),
-      data: { display_name: input.displayName, nickname: input.nickname, language: input.language },
+      data: {
+        display_name: input.displayName,
+        nickname: input.nickname,
+        language: input.language,
+        home_airport_iata: input.home?.iata ?? null,
+        home_place_name: input.home?.placeName ?? null,
+      },
     },
   });
   fail(error);

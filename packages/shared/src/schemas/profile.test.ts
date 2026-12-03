@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import {
+  homeAirportSchema,
   newPasswordSchema,
   nicknameSchema,
   passwordResetRequestSchema,
@@ -31,8 +32,8 @@ describe('nickname (D-048)', () => {
       email: 'n@x.io',
       password: '12345678',
     };
-    expect(signUpSchema.safeParse(signUp).success).toBe(true);
-    expect(signUpSchema.safeParse({ ...signUp, nickname: '' }).success).toBe(false);
+    expect(signUpSchema.safeParse({ ...signUp, home: null }).success).toBe(true);
+    expect(signUpSchema.safeParse({ ...signUp, home: null, nickname: '' }).success).toBe(false);
     expect(profileFormSchema.shape.nickname).toBe(nicknameSchema);
   });
 });
@@ -68,5 +69,37 @@ describe('password recovery (D-066)', () => {
       .error?.issues[0];
     expect(issue?.message).toBe('validation.passwordMismatch');
     expect(issue?.path).toEqual(['confirm']);
+  });
+});
+
+describe('home airport ("When to travel?")', () => {
+  const signUp = {
+    displayName: 'Nina',
+    nickname: 'nina_walks',
+    email: 'n@x.io',
+    password: '12345678',
+  };
+  const home = { iata: 'VCP', placeName: ' Campinas ' };
+
+  it('is optional at sign-up: null means none', () => {
+    expect(signUpSchema.parse({ ...signUp, home: null }).home).toBeNull();
+  });
+
+  it('keeps a three-letter code and a trimmed place', () => {
+    expect(homeAirportSchema.parse(home)).toEqual({ iata: 'VCP', placeName: 'Campinas' });
+    expect(signUpSchema.parse({ ...signUp, home }).home?.placeName).toBe('Campinas');
+  });
+
+  it('refuses a bad code or an empty place', () => {
+    expect(homeAirportSchema.safeParse({ ...home, iata: 'vcp' }).success).toBe(false);
+    expect(homeAirportSchema.safeParse({ ...home, iata: 'VCPX' }).success).toBe(false);
+    expect(homeAirportSchema.safeParse({ ...home, placeName: '  ' }).success).toBe(false);
+    expect(homeAirportSchema.safeParse({ ...home, placeName: 'x'.repeat(121) }).success).toBe(
+      false,
+    );
+  });
+
+  it('is part of the profile form, null allowed', () => {
+    expect(profileFormSchema.shape.home.safeParse(null).success).toBe(true);
   });
 });
