@@ -1,12 +1,12 @@
 {
   "city": "prague",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
       "wikidata_id": "Q5949",
-      "osm_id": "relation/15317899",
+      "osm_id": "way/1568419039",
       "name_en": "St. Vitus Cathedral",
       "name_pt": "Catedral de São Vito",
       "description_en": "Roman Catholic cathedral in Prague",
@@ -26,9 +26,9 @@
       "opening_hours": "Nov-Mar Mo-Sa 09:00-16:00; Nov-Mar Su 12:00-16:00; Apr-Oct Mo-Sa 09:00-17:00; Apr-Oct Su 12:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 93,
-      "sitelinks": 59,
-      "pageviews": 126903
+      "popularity": 94,
+      "sitelinks": 60,
+      "pageviews": 118559
     },
     {
       "wikidata_id": "Q12256",
@@ -52,13 +52,13 @@
       "opening_hours": "Nov-Mar 10:00-18:00; Apr-Aug 09:00-19:00; Sep-Oct 09:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 15,
-      "popularity": 79,
+      "popularity": 80,
       "sitelinks": 22,
-      "pageviews": 39395
+      "pageviews": 31053
     },
     {
       "wikidata_id": "Q23864",
-      "osm_id": "relation/3372192",
+      "osm_id": "way/176182562",
       "name_en": "Prašný most",
       "name_pt": null,
       "description_en": "former suspension bridge to Prague Castle",
@@ -104,9 +104,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 61,
+      "popularity": 65,
       "sitelinks": 22,
-      "pageviews": 8722
+      "pageviews": 8225
     },
     {
       "wikidata_id": "Q45058",
@@ -130,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 24,
+      "popularity": 33,
       "sitelinks": 11,
-      "pageviews": 392
+      "pageviews": 393
     },
     {
       "wikidata_id": "Q80272",
@@ -156,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 54,
       "sitelinks": 16,
-      "pageviews": 3259
+      "pageviews": 2926
     },
     {
       "wikidata_id": "Q80843",
@@ -182,9 +182,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 75,
-      "popularity": 53,
+      "popularity": 58,
       "sitelinks": 19,
-      "pageviews": 4491
+      "pageviews": 4108
     },
     {
       "wikidata_id": "Q118967",
@@ -208,9 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
-      "sitelinks": 22,
-      "pageviews": 10043
+      "popularity": 68,
+      "sitelinks": 23,
+      "pageviews": 9947
     },
     {
       "wikidata_id": "Q127697",
@@ -260,9 +260,35 @@
       "opening_hours": "Tu-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 35,
+      "popularity": 43,
       "sitelinks": 7,
-      "pageviews": 1033
+      "pageviews": 995
+    },
+    {
+      "wikidata_id": "Q185919",
+      "osm_id": "relation/2327531",
+      "name_en": "Divoká Šárka",
+      "name_pt": null,
+      "description_en": "nature reserve",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0984442,
+      "lng": 14.3205378,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/23.06.2012_Divoka_Sarka_Czech_%2829%29.JPG/960px-23.06.2012_Divoka_Sarka_Czech_%2829%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Iliusvla",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:23.06.2012_Divoka_Sarka_Czech_(29).JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Divoká Šárka",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 57,
+      "sitelinks": 9,
+      "pageviews": 3852
     },
     {
       "wikidata_id": "Q188112",
@@ -283,16 +309,16 @@
       "website": "https://www.nm.cz/",
       "wikipedia_en": "National Museum (Prague)",
       "wikipedia_pt": "Museu Nacional de Praga",
-      "opening_hours": null,
+      "opening_hours": "10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 75,
+      "popularity": 78,
       "sitelinks": 41,
-      "pageviews": 29644
+      "pageviews": 27304
     },
     {
       "wikidata_id": "Q193369",
-      "osm_id": "node/6815500185",
+      "osm_id": "way/1568419131",
       "name_en": "Prague Castle",
       "name_pt": "Castelo de Praga",
       "description_en": "castle complex in Prague, Czech Republic, dating from the 9th century",
@@ -309,12 +335,12 @@
       "website": "https://www.hrad.cz/",
       "wikipedia_en": "Prague Castle",
       "wikipedia_pt": "Castelo de Praga",
-      "opening_hours": "Mo-Su 06:00-21:00",
+      "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 100,
-      "sitelinks": 64,
-      "pageviews": 228470
+      "sitelinks": 66,
+      "pageviews": 205553
     },
     {
       "wikidata_id": "Q195786",
@@ -364,9 +390,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 94,
+      "popularity": 96,
       "sitelinks": 62,
-      "pageviews": 147136
+      "pageviews": 141230
     },
     {
       "wikidata_id": "Q220086",
@@ -390,9 +416,9 @@
       "opening_hours": "Jan-Feb,Nov-Dec 09:00-16:00; Mar 09:00-17:00; Apr-May,Sep-Oct 09:00-18:00; Jun-Aug 09:00-21:00; Dec 24 09:00-14:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 69,
-      "sitelinks": 27,
-      "pageviews": 17117
+      "popularity": 72,
+      "sitelinks": 28,
+      "pageviews": 15821
     },
     {
       "wikidata_id": "Q225293",
@@ -416,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 46,
       "sitelinks": 13,
-      "pageviews": 1556
+      "pageviews": 1274
     },
     {
       "wikidata_id": "Q241121",
@@ -494,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 52,
+      "popularity": 57,
       "sitelinks": 13,
-      "pageviews": 4302
+      "pageviews": 3856
     },
     {
       "wikidata_id": "Q421678",
@@ -520,9 +546,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 79,
-      "sitelinks": 39,
-      "pageviews": 39832
+      "popularity": 81,
+      "sitelinks": 40,
+      "pageviews": 36244
+    },
+    {
+      "wikidata_id": "Q427604",
+      "osm_id": "node/3857510377",
+      "name_en": "Petřín",
+      "name_pt": null,
+      "description_en": "mountain",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0816667,
+      "lng": 14.3944444,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Petrin_Praha.jpg/960px-Petrin_Praha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Ludek",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Petrin_Praha.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Petřín",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 69,
+      "sitelinks": 28,
+      "pageviews": 11945
     },
     {
       "wikidata_id": "Q438026",
@@ -546,9 +598,9 @@
       "opening_hours": "Jan 01 11:00-16:30; Jan 02-Mar 31,Oct 19-Dec 31 09:00-16:30; Apr 01-30,Sep 01-Oct 18 09:00-18:00; May 01-Aug 31 09:00-19:00; Dec 24 09:00-14:00; JH off",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 74,
+      "popularity": 76,
       "sitelinks": 29,
-      "pageviews": 27086
+      "pageviews": 23105
     },
     {
       "wikidata_id": "Q443107",
@@ -572,9 +624,9 @@
       "opening_hours": "Jan 01 11:00-17:00; Jan 02-Mar 31,Oct 19-Dec 31 09:00-17:00; Apr 01-31,Sep 01-Oct 18 09:00-18:00; May 01-Aug 31 09:00-19:00; Aug 03 11:00-19:00; Dec 24 09:00-14:00; Sa off; \"Jewish holidays\" off",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 77,
+      "popularity": 79,
       "sitelinks": 33,
-      "pageviews": 32593
+      "pageviews": 29125
     },
     {
       "wikidata_id": "Q445762",
@@ -598,9 +650,9 @@
       "opening_hours": "Nov-Feb 10:00-18:00; Mar 01-31,Oct 01-31 10:00-20:00; Apr-Sep 10:00-22:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 57,
-      "sitelinks": 10,
-      "pageviews": 6320
+      "popularity": 62,
+      "sitelinks": 11,
+      "pageviews": 6112
     },
     {
       "wikidata_id": "Q455168",
@@ -624,9 +676,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 28,
+      "popularity": 36,
       "sitelinks": 10,
-      "pageviews": 555
+      "pageviews": 512
     },
     {
       "wikidata_id": "Q455175",
@@ -650,35 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 5,
+      "popularity": 11,
       "sitelinks": 9,
-      "pageviews": 80
-    },
-    {
-      "wikidata_id": "Q455741",
-      "osm_id": "way/28517452",
-      "name_en": "Church of Saint Clemens in New Town, Prague",
-      "name_pt": null,
-      "description_en": "church",
-      "description_pt": null,
-      "category": "church",
-      "lat": 50.091999,
-      "lng": 14.428938,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/St._Klemens_Prag-Neustadt_%28Nord%29.jpg/960px-St._Klemens_Prag-Neustadt_%28Nord%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Ricardalovesmonuments",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:St._Klemens_Prag-Neustadt_(Nord).jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 3,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 51
     },
     {
       "wikidata_id": "Q474468",
@@ -702,9 +728,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 45,
       "sitelinks": 11,
-      "pageviews": 1295
+      "pageviews": 1175
     },
     {
       "wikidata_id": "Q478043",
@@ -728,9 +754,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 39,
+      "popularity": 46,
       "sitelinks": 13,
-      "pageviews": 1353
+      "pageviews": 1268
     },
     {
       "wikidata_id": "Q496259",
@@ -754,9 +780,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 55,
+      "popularity": 60,
       "sitelinks": 9,
-      "pageviews": 5504
+      "pageviews": 5061
     },
     {
       "wikidata_id": "Q517766",
@@ -780,9 +806,9 @@
       "opening_hours": "Jan 01 11:00-16:30; Jan 02-Mar 31,Oct 19-Dec 31 09:00-16:30; Apr 01-30,Sep 01-Oct 18 09:00-18:00; May 01-Aug 31 09:00-19:00; Dec 24 09:00-14:00; \"Jewish holidays\" off",
       "fee": "yes",
       "avg_visit_minutes": 20,
-      "popularity": 53,
-      "sitelinks": 20,
-      "pageviews": 4452
+      "popularity": 58,
+      "sitelinks": 22,
+      "pageviews": 3976
     },
     {
       "wikidata_id": "Q521155",
@@ -806,9 +832,9 @@
       "opening_hours": "Mo-Su 10:00-18:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 67,
+      "popularity": 74,
       "sitelinks": 24,
-      "pageviews": 14503
+      "pageviews": 18177
     },
     {
       "wikidata_id": "Q543225",
@@ -858,9 +884,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 67,
+      "popularity": 71,
       "sitelinks": 25,
-      "pageviews": 14352
+      "pageviews": 14172
     },
     {
       "wikidata_id": "Q599211",
@@ -884,9 +910,9 @@
       "opening_hours": "Jan 01 11:00-16:30; Jan 02-Mar 31,Oct 19-Dec 31 09:00-16:30; Apr 01-30,Sep 01-Oct 18 09:00-18:00; May 01-Aug 31 09:00-19:00; Dec 24 09:00-14:00; \"Jewish holidays\" off",
       "fee": "yes",
       "avg_visit_minutes": 20,
-      "popularity": 57,
+      "popularity": 62,
       "sitelinks": 14,
-      "pageviews": 6275
+      "pageviews": 5710
     },
     {
       "wikidata_id": "Q603573",
@@ -910,9 +936,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 93,
+      "popularity": 94,
       "sitelinks": 24,
-      "pageviews": 124553
+      "pageviews": 119374
     },
     {
       "wikidata_id": "Q606406",
@@ -936,9 +962,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 52,
       "sitelinks": 17,
-      "pageviews": 2595
+      "pageviews": 2354
     },
     {
       "wikidata_id": "Q608318",
@@ -962,9 +988,9 @@
       "opening_hours": "Tu-Su 10:00-13:30, 14:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 49,
       "sitelinks": 12,
-      "pageviews": 1660
+      "pageviews": 1674
     },
     {
       "wikidata_id": "Q616334",
@@ -988,16 +1014,16 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 81,
+      "popularity": 84,
       "sitelinks": 40,
-      "pageviews": 49187
+      "pageviews": 45248
     },
     {
       "wikidata_id": "Q632057",
       "osm_id": "way/27854653",
-      "name_en": "Basilika of St. Ludmila",
+      "name_en": "Basilica of St. Ludmila",
       "name_pt": null,
-      "description_en": "church",
+      "description_en": "church in Prague",
       "description_pt": null,
       "category": "church",
       "lat": 50.0752778,
@@ -1014,9 +1040,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 60,
       "sitelinks": 20,
-      "pageviews": 5398
+      "pageviews": 5096
     },
     {
       "wikidata_id": "Q707850",
@@ -1040,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 55,
+      "popularity": 60,
       "sitelinks": 15,
-      "pageviews": 5461
+      "pageviews": 4958
     },
     {
       "wikidata_id": "Q724388",
@@ -1093,8 +1119,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 100,
-      "sitelinks": 46,
-      "pageviews": 233558
+      "sitelinks": 47,
+      "pageviews": 210291
     },
     {
       "wikidata_id": "Q736790",
@@ -1144,9 +1170,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 49,
       "sitelinks": 10,
-      "pageviews": 2346
+      "pageviews": 1682
     },
     {
       "wikidata_id": "Q747287",
@@ -1170,9 +1196,9 @@
       "opening_hours": "Sa-Su, PH 09:00-17:00; Jun-Aug We, Sa-Su, PH 09:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 45,
       "sitelinks": 6,
-      "pageviews": 1372
+      "pageviews": 1180
     },
     {
       "wikidata_id": "Q813969",
@@ -1196,9 +1222,9 @@
       "opening_hours": "Mo-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 47,
       "sitelinks": 13,
-      "pageviews": 1453
+      "pageviews": 1435
     },
     {
       "wikidata_id": "Q817055",
@@ -1222,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 39,
       "sitelinks": 4,
-      "pageviews": 704
+      "pageviews": 686
     },
     {
       "wikidata_id": "Q836468",
@@ -1274,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 79,
+      "popularity": 82,
       "sitelinks": 41,
-      "pageviews": 41413
+      "pageviews": 39379
     },
     {
       "wikidata_id": "Q897419",
@@ -1326,9 +1352,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 51,
+      "popularity": 59,
       "sitelinks": 12,
-      "pageviews": 3970
+      "pageviews": 4433
     },
     {
       "wikidata_id": "Q919372",
@@ -1352,9 +1378,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 40,
       "sitelinks": 8,
-      "pageviews": 830
+      "pageviews": 749
     },
     {
       "wikidata_id": "Q932942",
@@ -1378,9 +1404,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
-      "sitelinks": 12,
-      "pageviews": 9895
+      "popularity": 67,
+      "sitelinks": 13,
+      "pageviews": 9281
     },
     {
       "wikidata_id": "Q942102",
@@ -1404,14 +1430,14 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 57,
+      "popularity": 62,
       "sitelinks": 19,
-      "pageviews": 6320
+      "pageviews": 5653
     },
     {
       "wikidata_id": "Q943385",
       "osm_id": "node/1200250404",
-      "name_en": "statue of Franz Kafka",
+      "name_en": "Statue of Franz Kafka",
       "name_pt": null,
       "description_en": "statue in Prague on the border of the Old Town and Josefov",
       "description_pt": null,
@@ -1430,9 +1456,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 68,
       "sitelinks": 16,
-      "pageviews": 12241
+      "pageviews": 10899
     },
     {
       "wikidata_id": "Q946439",
@@ -1456,9 +1482,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 52,
+      "popularity": 57,
       "sitelinks": 11,
-      "pageviews": 4302
+      "pageviews": 3629
     },
     {
       "wikidata_id": "Q949070",
@@ -1482,9 +1508,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 45,
       "sitelinks": 9,
-      "pageviews": 1221
+      "pageviews": 1180
     },
     {
       "wikidata_id": "Q956163",
@@ -1496,11 +1522,11 @@
       "category": "church",
       "lat": 50.0759,
       "lng": 14.417,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Praha_Resslova_sv._Cyril_a_Metod%C4%9Bj_2.jpg/960px-Praha_Resslova_sv._Cyril_a_Metod%C4%9Bj_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cyril_a_Metod%C4%9Bj_Resslova_4.jpg/960px-Cyril_a_Metod%C4%9Bj_Resslova_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "VitVit",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha_Resslova_sv._Cyril_a_Metod%C4%9Bj_2.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Cyril_a_Metod%C4%9Bj_Resslova_4.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Saints Cyril and Methodius Cathedral",
@@ -1508,9 +1534,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 74,
-      "sitelinks": 24,
-      "pageviews": 26988
+      "popularity": 78,
+      "sitelinks": 26,
+      "pageviews": 27286
     },
     {
       "wikidata_id": "Q956766",
@@ -1534,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 44,
       "sitelinks": 8,
-      "pageviews": 1188
+      "pageviews": 1104
     },
     {
       "wikidata_id": "Q959038",
@@ -1560,9 +1586,9 @@
       "opening_hours": "Mo-Su 10:00-18:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 53,
+      "popularity": 58,
       "sitelinks": 10,
-      "pageviews": 4380
+      "pageviews": 4104
     },
     {
       "wikidata_id": "Q959499",
@@ -1586,9 +1612,9 @@
       "opening_hours": "Sa-Su 10:00+,14:00+",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 56,
+      "popularity": 60,
       "sitelinks": 23,
-      "pageviews": 5674
+      "pageviews": 5035
     },
     {
       "wikidata_id": "Q969482",
@@ -1612,9 +1638,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 68,
+      "popularity": 72,
       "sitelinks": 33,
-      "pageviews": 16148
+      "pageviews": 15528
     },
     {
       "wikidata_id": "Q970834",
@@ -1638,9 +1664,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 62,
       "sitelinks": 14,
-      "pageviews": 5204
+      "pageviews": 6157
     },
     {
       "wikidata_id": "Q990003",
@@ -1664,9 +1690,9 @@
       "opening_hours": "Jan 01 11:00-16:30; Jan 02-Mar 31,Oct 19-Dec 31 09:00-16:30; Apr 01-30,Sep 01-Oct 18 09:00-18:00; May 01-Aug 31 09:00-19:00; Dec 24 09:00-14:00; \"Jewish holidays\" off",
       "fee": "yes",
       "avg_visit_minutes": 20,
-      "popularity": 66,
+      "popularity": 70,
       "sitelinks": 27,
-      "pageviews": 13439
+      "pageviews": 12319
     },
     {
       "wikidata_id": "Q1000684",
@@ -1687,12 +1713,12 @@
       "website": "https://opatstvi-emauzy.cz/",
       "wikipedia_en": "Emmaus Monastery",
       "wikipedia_pt": "Monastério de Emaús",
-      "opening_hours": "Nov-Apr Mo-Fr 11:00-16:00; May-Oct Mo-sa 11:00-17:00",
+      "opening_hours": "Nov-Apr Mo-Fr 11:00-16:00; May-Oct Mo-Sa 11:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 51,
+      "popularity": 57,
       "sitelinks": 19,
-      "pageviews": 3876
+      "pageviews": 3671
     },
     {
       "wikidata_id": "Q1019208",
@@ -1716,9 +1742,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 54,
       "sitelinks": 9,
-      "pageviews": 3023
+      "pageviews": 2808
     },
     {
       "wikidata_id": "Q1054763",
@@ -1742,9 +1768,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 56,
+      "popularity": 61,
       "sitelinks": 11,
-      "pageviews": 5943
+      "pageviews": 5615
     },
     {
       "wikidata_id": "Q1064659",
@@ -1768,9 +1794,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 58,
+      "popularity": 62,
       "sitelinks": 19,
-      "pageviews": 6587
+      "pageviews": 5998
     },
     {
       "wikidata_id": "Q1087723",
@@ -1820,9 +1846,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 73,
+      "popularity": 74,
       "sitelinks": 19,
-      "pageviews": 23335
+      "pageviews": 19068
+    },
+    {
+      "wikidata_id": "Q1126206",
+      "osm_id": "node/2440596144",
+      "name_en": "Letná",
+      "name_pt": null,
+      "description_en": "mountain in Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0957,
+      "lng": 14.4165,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Praha_Letn%C3%A1_1.jpg/960px-Praha_Letn%C3%A1_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "VitVit",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha_Letn%C3%A1_1.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Letná",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 60,
+      "sitelinks": 11,
+      "pageviews": 5086
     },
     {
       "wikidata_id": "Q1130137",
@@ -1846,9 +1898,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
+      "popularity": 69,
       "sitelinks": 26,
-      "pageviews": 12698
+      "pageviews": 11365
     },
     {
       "wikidata_id": "Q1164329",
@@ -1872,9 +1924,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 53,
+      "popularity": 59,
       "sitelinks": 18,
-      "pageviews": 4542
+      "pageviews": 4598
     },
     {
       "wikidata_id": "Q1165856",
@@ -1976,9 +2028,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 49,
+      "popularity": 55,
       "sitelinks": 10,
-      "pageviews": 3224
+      "pageviews": 2980
     },
     {
       "wikidata_id": "Q1296262",
@@ -2028,35 +2080,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 35,
+      "popularity": 42,
       "sitelinks": 7,
-      "pageviews": 959
-    },
-    {
-      "wikidata_id": "Q1319567",
-      "osm_id": "way/30123982",
-      "name_en": "Church of Saint Adalbert",
-      "name_pt": null,
-      "description_en": "church in New Town, Prague",
-      "description_pt": null,
-      "category": "church",
-      "lat": 50.0785743,
-      "lng": 14.4151957,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Praha%2C_Nov%C3%A9_M%C4%9Bsto%2C_kostel_svat%C3%A9ho_Vojt%C4%9Bcha.jpg/960px-Praha%2C_Nov%C3%A9_M%C4%9Bsto%2C_kostel_svat%C3%A9ho_Vojt%C4%9Bcha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Jan Polák",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha,_Nov%C3%A9_M%C4%9Bsto,_kostel_svat%C3%A9ho_Vojt%C4%9Bcha.jpg",
-      "is_unesco": false,
-      "website": "https://farnostsvvojtech.websnadno.cz/",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 3,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 865
     },
     {
       "wikidata_id": "Q1329223",
@@ -2080,9 +2106,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 51,
       "sitelinks": 13,
-      "pageviews": 2322
+      "pageviews": 2104
     },
     {
       "wikidata_id": "Q1341420",
@@ -2106,9 +2132,9 @@
       "opening_hours": "Mo-Su 10:00-19:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 46,
+      "popularity": 50,
       "sitelinks": 8,
-      "pageviews": 2510
+      "pageviews": 1907
     },
     {
       "wikidata_id": "Q1349747",
@@ -2132,9 +2158,9 @@
       "opening_hours": "Tu 10:00-20:00; We-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 49,
+      "popularity": 55,
       "sitelinks": 11,
-      "pageviews": 3286
+      "pageviews": 3050
     },
     {
       "wikidata_id": "Q1411047",
@@ -2158,9 +2184,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 56,
       "sitelinks": 14,
-      "pageviews": 4076
+      "pageviews": 3530
     },
     {
       "wikidata_id": "Q1413217",
@@ -2184,9 +2210,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 15,
-      "popularity": 76,
-      "sitelinks": 28,
-      "pageviews": 31610
+      "popularity": 78,
+      "sitelinks": 29,
+      "pageviews": 27574
     },
     {
       "wikidata_id": "Q1419555",
@@ -2210,9 +2236,9 @@
       "opening_hours": "Tu-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 68,
-      "sitelinks": 38,
-      "pageviews": 16412
+      "popularity": 72,
+      "sitelinks": 39,
+      "pageviews": 15608
     },
     {
       "wikidata_id": "Q1425881",
@@ -2236,9 +2262,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 53,
       "sitelinks": 10,
-      "pageviews": 2919
+      "pageviews": 2541
     },
     {
       "wikidata_id": "Q1430970",
@@ -2262,13 +2288,13 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 49,
       "sitelinks": 9,
-      "pageviews": 1844
+      "pageviews": 1700
     },
     {
       "wikidata_id": "Q1437065",
-      "osm_id": "relation/3372132",
+      "osm_id": "way/1568419057",
       "name_en": "St. George's Basilica",
       "name_pt": null,
       "description_en": "church in Prague, Czech Republic",
@@ -2288,9 +2314,9 @@
       "opening_hours": "Apr-Oct 09:00-17:00; Nov-Mar 09:00-16:00",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 75,
+      "popularity": 78,
       "sitelinks": 27,
-      "pageviews": 29397
+      "pageviews": 27639
     },
     {
       "wikidata_id": "Q1453427",
@@ -2314,9 +2340,9 @@
       "opening_hours": "Mo off; Tu-Sa 10:00-13:00, 15:00-17:00; Su 10:30-12:00",
       "fee": "no",
       "avg_visit_minutes": 30,
-      "popularity": 78,
+      "popularity": 80,
       "sitelinks": 38,
-      "pageviews": 35782
+      "pageviews": 31487
     },
     {
       "wikidata_id": "Q1488700",
@@ -2340,9 +2366,9 @@
       "opening_hours": "Nov-Feb 10:00-18:00; Mar,Oct 10:00-20:00; Apr-Sep 10:00-22:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 74,
+      "popularity": 78,
       "sitelinks": 28,
-      "pageviews": 26327
+      "pageviews": 25779
     },
     {
       "wikidata_id": "Q1500285",
@@ -2366,9 +2392,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 41,
+      "popularity": 48,
       "sitelinks": 6,
-      "pageviews": 1614
+      "pageviews": 1527
     },
     {
       "wikidata_id": "Q1503199",
@@ -2392,13 +2418,13 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 30,
-      "popularity": 66,
+      "popularity": 70,
       "sitelinks": 19,
-      "pageviews": 13740
+      "pageviews": 12535
     },
     {
       "wikidata_id": "Q1505384",
-      "osm_id": null,
+      "osm_id": "way/8613216",
       "name_en": "Kbely Aviation Museum",
       "name_pt": null,
       "description_en": "aviation museum at Kbely Airbase, Prague, Czech Republic",
@@ -2418,9 +2444,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 57,
       "sitelinks": 10,
-      "pageviews": 3827
+      "pageviews": 3644
     },
     {
       "wikidata_id": "Q1506384",
@@ -2496,9 +2522,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 52,
       "sitelinks": 11,
-      "pageviews": 2398
+      "pageviews": 2232
     },
     {
       "wikidata_id": "Q1514053",
@@ -2522,9 +2548,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
-      "sitelinks": 16,
-      "pageviews": 5120
+      "popularity": 59,
+      "sitelinks": 17,
+      "pageviews": 4303
     },
     {
       "wikidata_id": "Q1527610",
@@ -2543,14 +2569,14 @@
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Prag_-_Schule_St._Michael_mit_Gedenktafel_an_Albert_Schweitzer_-_%C5%A0kola_v_St_Michael_s_pam%C4%9Btn%C3%AD_deskou_na_Albert_Schweitzer,_V_jirch%C3%A1%C5%99%C3%ADch_152-14_-_panoramio.jpg",
       "is_unesco": false,
       "website": null,
-      "wikipedia_en": "St. Michael's Church in Jircháře, Prague",
+      "wikipedia_en": "Church of Saint Michael v Jirchářích",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 30,
+      "popularity": 5,
       "sitelinks": 4,
-      "pageviews": 651
+      "pageviews": 28
     },
     {
       "wikidata_id": "Q1589971",
@@ -2574,9 +2600,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 25,
+      "popularity": 34,
       "sitelinks": 4,
-      "pageviews": 426
+      "pageviews": 440
     },
     {
       "wikidata_id": "Q1594444",
@@ -2600,9 +2626,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 59,
+      "popularity": 61,
       "sitelinks": 9,
-      "pageviews": 7627
+      "pageviews": 5596
     },
     {
       "wikidata_id": "Q1599796",
@@ -2652,35 +2678,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 50,
       "sitelinks": 13,
-      "pageviews": 2035
-    },
-    {
-      "wikidata_id": "Q1710913",
-      "osm_id": null,
-      "name_en": "Židovská zahrada",
-      "name_pt": null,
-      "description_en": null,
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 50.080556,
-      "lng": 14.421111,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Praha%2C_Vladislavova%2C_%C4%8CS_dv%C5%AFr_02.jpg/960px-Praha%2C_Vladislavova%2C_%C4%8CS_dv%C5%AFr_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Daniel Baránek",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha,_Vladislavova,_%C4%8CS_dv%C5%AFr_02.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 3,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 1871
     },
     {
       "wikidata_id": "Q1723373",
@@ -2704,9 +2704,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 58,
       "sitelinks": 4,
-      "pageviews": 4663
+      "pageviews": 4248
     },
     {
       "wikidata_id": "Q1726637",
@@ -2730,9 +2730,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 47,
       "sitelinks": 6,
-      "pageviews": 1748
+      "pageviews": 1515
     },
     {
       "wikidata_id": "Q1734009",
@@ -2756,9 +2756,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 27,
+      "popularity": 35,
       "sitelinks": 7,
-      "pageviews": 490
+      "pageviews": 455
     },
     {
       "wikidata_id": "Q1742709",
@@ -2796,11 +2796,11 @@
       "category": "church",
       "lat": 50.0675906,
       "lng": 14.4216025,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Praha_kostel_PM_Na_Slupi_celek_2.jpg/960px-Praha_kostel_PM_Na_Slupi_celek_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Na_slupi_kostel_Panny_Marie_1.jpg/960px-Na_slupi_kostel_Panny_Marie_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "VitVit",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha_kostel_PM_Na_Slupi_celek_2.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Na_slupi_kostel_Panny_Marie_1.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Church of Our Lady on the Lawn",
@@ -2808,9 +2808,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 40,
       "sitelinks": 7,
-      "pageviews": 867
+      "pageviews": 769
     },
     {
       "wikidata_id": "Q1742720",
@@ -2834,9 +2834,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
-      "sitelinks": 17,
-      "pageviews": 5548
+      "popularity": 60,
+      "sitelinks": 18,
+      "pageviews": 5143
     },
     {
       "wikidata_id": "Q1742727",
@@ -2860,9 +2860,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 48,
       "sitelinks": 8,
-      "pageviews": 1789
+      "pageviews": 1565
     },
     {
       "wikidata_id": "Q1763605",
@@ -2886,9 +2886,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 48,
       "sitelinks": 10,
-      "pageviews": 1894
+      "pageviews": 1584
     },
     {
       "wikidata_id": "Q1779315",
@@ -2912,9 +2912,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 35,
+      "popularity": 41,
       "sitelinks": 9,
-      "pageviews": 983
+      "pageviews": 825
+    },
+    {
+      "wikidata_id": "Q1872009",
+      "osm_id": "way/22563859",
+      "name_en": "New Synagogue in Libeň",
+      "name_pt": null,
+      "description_en": null,
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 50.10389,
+      "lng": 14.47389,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Libenska_synagoga_2.jpg/960px-Libenska_synagoga_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "No machine-readable author provided. Slimejs assumed (based on copyright claims).",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Libenska_synagoga_2.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q1886083",
@@ -2938,9 +2964,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 60,
+      "popularity": 64,
       "sitelinks": 20,
-      "pageviews": 7811
+      "pageviews": 6931
     },
     {
       "wikidata_id": "Q1981883",
@@ -2964,9 +2990,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 58,
       "sitelinks": 13,
-      "pageviews": 4277
+      "pageviews": 4087
     },
     {
       "wikidata_id": "Q2034292",
@@ -2990,9 +3016,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 53,
+      "popularity": 59,
       "sitelinks": 18,
-      "pageviews": 4528
+      "pageviews": 4283
     },
     {
       "wikidata_id": "Q2039281",
@@ -3017,7 +3043,7 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 4,
-      "sitelinks": 5,
+      "sitelinks": 7,
       "pageviews": 0
     },
     {
@@ -3068,9 +3094,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 35,
-      "sitelinks": 5,
-      "pageviews": 999
+      "popularity": 42,
+      "sitelinks": 6,
+      "pageviews": 898
     },
     {
       "wikidata_id": "Q2139553",
@@ -3094,9 +3120,9 @@
       "opening_hours": "Mo off; Tu-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 57,
       "sitelinks": 10,
-      "pageviews": 4171
+      "pageviews": 3766
     },
     {
       "wikidata_id": "Q2244325",
@@ -3120,9 +3146,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 35,
+      "popularity": 42,
       "sitelinks": 11,
-      "pageviews": 1023
+      "pageviews": 948
     },
     {
       "wikidata_id": "Q2282608",
@@ -3146,13 +3172,13 @@
       "opening_hours": "10:00-17:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 41,
       "sitelinks": 8,
-      "pageviews": 855
+      "pageviews": 788
     },
     {
       "wikidata_id": "Q2301984",
-      "osm_id": "relation/3372133",
+      "osm_id": "way/1568419129",
       "name_en": "All Saints Church",
       "name_pt": "Igreja de Todos os Santos (Castelo de Praga)",
       "description_en": "church in Near Prague Castle, Czech Republic",
@@ -3160,11 +3186,11 @@
       "category": "church",
       "lat": 50.09074,
       "lng": 14.4023,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Kaple_vsech_svatych.jpg/960px-Kaple_vsech_svatych.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Red 81",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kaple_vsech_svatych.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kostel_V%C5%A1ech_Svat%C3%BDch_na_Pra%C5%BEsk%C3%A9m_hrad%C4%9B.jpg/960px-Kostel_V%C5%A1ech_Svat%C3%BDch_na_Pra%C5%BEsk%C3%A9m_hrad%C4%9B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Skot",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kostel_V%C5%A1ech_Svat%C3%BDch_na_Pra%C5%BEsk%C3%A9m_hrad%C4%9B.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "All Saints Church (Prague Castle)",
@@ -3172,9 +3198,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 46,
       "sitelinks": 14,
-      "pageviews": 1503
+      "pageviews": 1370
     },
     {
       "wikidata_id": "Q2322596",
@@ -3198,9 +3224,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 41,
       "sitelinks": 7,
-      "pageviews": 942
+      "pageviews": 850
     },
     {
       "wikidata_id": "Q2332231",
@@ -3224,16 +3250,16 @@
       "opening_hours": "Mo 11:00-22:00; Tu-Su 09:00-22:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 66,
-      "sitelinks": 22,
-      "pageviews": 13381
+      "popularity": 70,
+      "sitelinks": 23,
+      "pageviews": 12345
     },
     {
       "wikidata_id": "Q2334312",
       "osm_id": null,
       "name_en": "Municipal House",
       "name_pt": null,
-      "description_en": "concert hall and café in Prague, Czech RePublic",
+      "description_en": "representative historical house in Prague, Czechia",
       "description_pt": null,
       "category": "other",
       "lat": 50.08762,
@@ -3250,9 +3276,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 68,
+      "popularity": 71,
       "sitelinks": 21,
-      "pageviews": 15572
+      "pageviews": 13799
     },
     {
       "wikidata_id": "Q2340793",
@@ -3276,9 +3302,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 59,
+      "popularity": 64,
       "sitelinks": 17,
-      "pageviews": 7453
+      "pageviews": 7016
     },
     {
       "wikidata_id": "Q2420392",
@@ -3302,9 +3328,9 @@
       "opening_hours": "Mar-Oct 09:00-17:00; Nov-Jan 09:00-16:00; Feb Mo-Th 09:00-16:00; Feb Fr-Su 09:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 71,
-      "sitelinks": 25,
-      "pageviews": 20771
+      "popularity": 75,
+      "sitelinks": 26,
+      "pageviews": 19634
     },
     {
       "wikidata_id": "Q2424070",
@@ -3328,9 +3354,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 62,
       "sitelinks": 20,
-      "pageviews": 6866
+      "pageviews": 6108
     },
     {
       "wikidata_id": "Q2503978",
@@ -3354,9 +3380,9 @@
       "opening_hours": "06:00-22:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 45,
+      "popularity": 51,
       "sitelinks": 14,
-      "pageviews": 2278
+      "pageviews": 2064
     },
     {
       "wikidata_id": "Q2571867",
@@ -3368,11 +3394,11 @@
       "category": "museum",
       "lat": 50.0878515,
       "lng": 14.4300109,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Museum_of_communism_in_prague_2008-08-06.jpg/960px-Museum_of_communism_in_prague_2008-08-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Henry Mühlpfordt",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Praha_Nove_Mesto_V_celnici_4_Muzeum_komunismu.jpg/960px-Praha_Nove_Mesto_V_celnici_4_Muzeum_komunismu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "JiriMatejicek",
       "image_license": "CC BY-SA 3.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Museum_of_communism_in_prague_2008-08-06.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha_Nove_Mesto_V_celnici_4_Muzeum_komunismu.jpg",
       "is_unesco": false,
       "website": "https://www.museumofcommunism.com/",
       "wikipedia_en": "Museum of Communism, Prague",
@@ -3380,9 +3406,9 @@
       "opening_hours": "Mo-Su, PH 09:00-20:00; Dec 24 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 58,
       "sitelinks": 12,
-      "pageviews": 2783
+      "pageviews": 3903
     },
     {
       "wikidata_id": "Q2595999",
@@ -3406,9 +3432,9 @@
       "opening_hours": "Mo-Tu,Th-Su 10:00-16:00; We 12:00-17:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 62,
-      "sitelinks": 22,
-      "pageviews": 9731
+      "popularity": 66,
+      "sitelinks": 23,
+      "pageviews": 8975
     },
     {
       "wikidata_id": "Q2661974",
@@ -3432,9 +3458,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 64,
       "sitelinks": 15,
-      "pageviews": 7604
+      "pageviews": 7209
     },
     {
       "wikidata_id": "Q2667987",
@@ -3458,9 +3484,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 72,
+      "popularity": 75,
       "sitelinks": 15,
-      "pageviews": 22321
+      "pageviews": 20778
     },
     {
       "wikidata_id": "Q2672457",
@@ -3562,9 +3588,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 63,
-      "sitelinks": 22,
-      "pageviews": 10847
+      "popularity": 68,
+      "sitelinks": 24,
+      "pageviews": 10246
     },
     {
       "wikidata_id": "Q2937484",
@@ -3588,9 +3614,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 47,
       "sitelinks": 9,
-      "pageviews": 1465
+      "pageviews": 1422
     },
     {
       "wikidata_id": "Q3094615",
@@ -3614,9 +3640,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 22,
+      "popularity": 28,
       "sitelinks": 6,
-      "pageviews": 323
+      "pageviews": 243
     },
     {
       "wikidata_id": "Q3175128",
@@ -3640,9 +3666,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 53,
       "sitelinks": 16,
-      "pageviews": 2751
+      "pageviews": 2564
     },
     {
       "wikidata_id": "Q3333173",
@@ -3666,9 +3692,9 @@
       "opening_hours": "We-Su 10:00-18:00",
       "fee": "no",
       "avg_visit_minutes": 20,
-      "popularity": 69,
+      "popularity": 73,
       "sitelinks": 14,
-      "pageviews": 16777
+      "pageviews": 16292
     },
     {
       "wikidata_id": "Q3480881",
@@ -3692,13 +3718,13 @@
       "opening_hours": "Mo-Su 10:00-23:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 79,
+      "popularity": 82,
       "sitelinks": 13,
-      "pageviews": 39038
+      "pageviews": 37949
     },
     {
       "wikidata_id": "Q3487047",
-      "osm_id": "relation/3367922",
+      "osm_id": "way/1568419064",
       "name_en": "Chapel of the Holy Cross",
       "name_pt": null,
       "description_en": "chapel in Prague, Czech Republic",
@@ -3744,9 +3770,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
-      "sitelinks": 8,
-      "pageviews": 3547
+      "popularity": 56,
+      "sitelinks": 9,
+      "pageviews": 3238
     },
     {
       "wikidata_id": "Q3490678",
@@ -3770,9 +3796,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 56,
+      "popularity": 61,
       "sitelinks": 8,
-      "pageviews": 5740
+      "pageviews": 5563
     },
     {
       "wikidata_id": "Q3490873",
@@ -3796,9 +3822,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 32,
+      "popularity": 40,
       "sitelinks": 9,
-      "pageviews": 801
+      "pageviews": 769
     },
     {
       "wikidata_id": "Q3497632",
@@ -3822,9 +3848,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 62,
       "sitelinks": 13,
-      "pageviews": 6660
+      "pageviews": 6160
     },
     {
       "wikidata_id": "Q3498498",
@@ -3848,9 +3874,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
-      "sitelinks": 11,
-      "pageviews": 2882
+      "popularity": 53,
+      "sitelinks": 12,
+      "pageviews": 2645
     },
     {
       "wikidata_id": "Q3499497",
@@ -3874,14 +3900,14 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 71,
+      "popularity": 74,
       "sitelinks": 16,
-      "pageviews": 20758
+      "pageviews": 18649
     },
     {
       "wikidata_id": "Q3500353",
       "osm_id": "way/29169022",
-      "name_en": "Church of Saint Joseph (Malá Strana)",
+      "name_en": "Church of Saint Joseph",
       "name_pt": null,
       "description_en": "church building in Malá Strana, Czech Republic",
       "description_pt": null,
@@ -3901,7 +3927,7 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 4,
-      "sitelinks": 5,
+      "sitelinks": 6,
       "pageviews": 0
     },
     {
@@ -3926,9 +3952,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 46,
+      "popularity": 52,
       "sitelinks": 11,
-      "pageviews": 2570
+      "pageviews": 2304
     },
     {
       "wikidata_id": "Q3500624",
@@ -3952,9 +3978,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 62,
+      "popularity": 66,
       "sitelinks": 11,
-      "pageviews": 9389
+      "pageviews": 8806
+    },
+    {
+      "wikidata_id": "Q3501077",
+      "osm_id": null,
+      "name_en": "Kampa Island",
+      "name_pt": null,
+      "description_en": "island on Vltava river, Prague, Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0872222,
+      "lng": 14.4086111,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kampa5.jpg/960px-Kampa5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Chmee2",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kampa5.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Kampa Island",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 64,
+      "sitelinks": 14,
+      "pageviews": 7173
     },
     {
       "wikidata_id": "Q3502698",
@@ -3978,9 +4030,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 49,
       "sitelinks": 7,
-      "pageviews": 1986
+      "pageviews": 1755
     },
     {
       "wikidata_id": "Q3503371",
@@ -4056,13 +4108,13 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 51,
       "sitelinks": 9,
-      "pageviews": 2273
+      "pageviews": 2135
     },
     {
       "wikidata_id": "Q3506740",
-      "osm_id": "relation/3367848",
+      "osm_id": "way/1568419075",
       "name_en": "Daliborka",
       "name_pt": null,
       "description_en": "fortified tower in Prague Castle",
@@ -4103,14 +4155,40 @@
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Kostel_svateho_Michaela_Archandela_2012.JPG",
       "is_unesco": false,
       "website": null,
-      "wikipedia_en": "Church of Saint Michael the Archangel in Prague",
+      "wikipedia_en": "Church of Saint Michael the Archangel, Prague",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
-      "sitelinks": 6,
-      "pageviews": 1182
+      "popularity": 7,
+      "sitelinks": 7,
+      "pageviews": 35
+    },
+    {
+      "wikidata_id": "Q3509511",
+      "osm_id": "way/102685206",
+      "name_en": "Dětský Island",
+      "name_pt": null,
+      "description_en": "island on Vltava in Prague",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0783333,
+      "lng": 14.4091667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Detsky_ostrov_1.jpg/960px-Detsky_ostrov_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Jvs",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Detsky_ostrov_1.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Dětský Island",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 39,
+      "sitelinks": 9,
+      "pageviews": 673
     },
     {
       "wikidata_id": "Q3509534",
@@ -4134,9 +4212,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 39,
       "sitelinks": 10,
-      "pageviews": 842
+      "pageviews": 671
+    },
+    {
+      "wikidata_id": "Q3509915",
+      "osm_id": null,
+      "name_en": "Slovanský ostrov",
+      "name_pt": null,
+      "description_en": "island in Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0796694,
+      "lng": 14.4124667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slovansk%C3%BD_ostrov_a_Masarykovo_n%C3%A1b%C5%99e%C5%BE%C3%AD.jpg/960px-Slovansk%C3%BD_ostrov_a_Masarykovo_n%C3%A1b%C5%99e%C5%BE%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "cs:ŠJů",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Slovansk%C3%BD_ostrov_a_Masarykovo_n%C3%A1b%C5%99e%C5%BE%C3%AD.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 7,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q3511566",
@@ -4186,9 +4290,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 37,
+      "popularity": 43,
       "sitelinks": 4,
-      "pageviews": 1129
+      "pageviews": 978
     },
     {
       "wikidata_id": "Q3512067",
@@ -4238,9 +4342,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 53,
       "sitelinks": 6,
-      "pageviews": 2703
+      "pageviews": 2576
+    },
+    {
+      "wikidata_id": "Q3564060",
+      "osm_id": "relation/2327413",
+      "name_en": "Prokop valley",
+      "name_pt": null,
+      "description_en": "recreational area in southwestern Prague, Czechia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0333333,
+      "lng": 14.3666667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/PR_Prokopsk%C3%A9_%C3%BAdol%C3%AD.jpg/960px-PR_Prokopsk%C3%A9_%C3%BAdol%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Prazak",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:PR_Prokopsk%C3%A9_%C3%BAdol%C3%AD.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Prokop Valley",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 42,
+      "sitelinks": 4,
+      "pageviews": 897
     },
     {
       "wikidata_id": "Q3564622",
@@ -4264,9 +4394,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 65,
       "sitelinks": 12,
-      "pageviews": 8572
+      "pageviews": 7997
     },
     {
       "wikidata_id": "Q3566053",
@@ -4290,9 +4420,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 38,
       "sitelinks": 5,
-      "pageviews": 702
+      "pageviews": 646
     },
     {
       "wikidata_id": "Q3566112",
@@ -4342,9 +4472,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 52,
       "sitelinks": 12,
-      "pageviews": 2657
+      "pageviews": 2360
     },
     {
       "wikidata_id": "Q3935927",
@@ -4368,7 +4498,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 21,
+      "popularity": 30,
       "sitelinks": 4,
       "pageviews": 299
     },
@@ -4394,9 +4524,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 45,
       "sitelinks": 11,
-      "pageviews": 1154
+      "pageviews": 1167
+    },
+    {
+      "wikidata_id": "Q4222939",
+      "osm_id": "relation/2327559",
+      "name_en": "Klánovice Forest",
+      "name_pt": null,
+      "description_en": "forest in Prague",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0854,
+      "lng": 14.6857,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Praha%2C_%C3%9Ajezd_nad_Lesy%2C_Kl%C3%A1novick%C3%BD_les%2C_slunce_a_stromy.JPG/960px-Praha%2C_%C3%9Ajezd_nad_Lesy%2C_Kl%C3%A1novick%C3%BD_les%2C_slunce_a_stromy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my personal gallery .",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha,_%C3%9Ajezd_nad_Lesy,_Kl%C3%A1novick%C3%BD_les,_slunce_a_stromy.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Klánovice Forest",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 49,
+      "sitelinks": 4,
+      "pageviews": 1791
     },
     {
       "wikidata_id": "Q4267446",
@@ -4420,9 +4576,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 27,
+      "popularity": 35,
       "sitelinks": 7,
-      "pageviews": 515
+      "pageviews": 451
     },
     {
       "wikidata_id": "Q4306202",
@@ -4446,9 +4602,9 @@
       "opening_hours": "Mo-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 61,
       "sitelinks": 16,
-      "pageviews": 6391
+      "pageviews": 5479
     },
     {
       "wikidata_id": "Q4501082",
@@ -4473,7 +4629,7 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 4,
-      "sitelinks": 5,
+      "sitelinks": 6,
       "pageviews": 0
     },
     {
@@ -4498,9 +4654,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 44,
       "sitelinks": 8,
-      "pageviews": 1068
+      "pageviews": 1064
     },
     {
       "wikidata_id": "Q6280203",
@@ -4524,9 +4680,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 36,
+      "popularity": 44,
       "sitelinks": 4,
-      "pageviews": 1122
+      "pageviews": 1047
     },
     {
       "wikidata_id": "Q6703646",
@@ -4550,9 +4706,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 49,
+      "popularity": 58,
       "sitelinks": 4,
-      "pageviews": 3134
+      "pageviews": 3990
     },
     {
       "wikidata_id": "Q6770716",
@@ -4585,7 +4741,7 @@
       "osm_id": "relation/14183302",
       "name_en": "Vinohrady Cemetery",
       "name_pt": "Cemitério Vinohrady",
-      "description_en": "cemetery in Vinohrady, Prague, Czech Republic",
+      "description_en": "cemetery in Vinohrady, Czech Republic",
       "description_pt": null,
       "category": "landmark",
       "lat": 50.0763,
@@ -4602,9 +4758,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 57,
       "sitelinks": 9,
-      "pageviews": 3827
+      "pageviews": 3641
     },
     {
       "wikidata_id": "Q7058833",
@@ -4654,13 +4810,13 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 50,
       "sitelinks": 12,
-      "pageviews": 2078
+      "pageviews": 1980
     },
     {
       "wikidata_id": "Q7264767",
-      "osm_id": "relation/15317885",
+      "osm_id": "way/1568419031",
       "name_en": "Písek Gate",
       "name_pt": null,
       "description_en": "City gate in Prague-Hradčany, Czech Republic",
@@ -4680,13 +4836,13 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 47,
       "sitelinks": 9,
-      "pageviews": 1660
+      "pageviews": 1458
     },
     {
       "wikidata_id": "Q7479717",
-      "osm_id": "relation/3367566",
+      "osm_id": "way/1568419103",
       "name_en": "Mihulka",
       "name_pt": null,
       "description_en": null,
@@ -4732,9 +4888,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 57,
+      "popularity": 61,
       "sitelinks": 5,
-      "pageviews": 6061
+      "pageviews": 5644
+    },
+    {
+      "wikidata_id": "Q8738498",
+      "osm_id": "relation/2331233",
+      "name_en": "Ponds of Hostivice",
+      "name_pt": null,
+      "description_en": "protected area in Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.071,
+      "lng": 14.249,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hr%C3%A1z_Litovick%C3%A9ho_rybn%C3%ADka.JPG/960px-Hr%C3%A1z_Litovick%C3%A9ho_rybn%C3%ADka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Andy.vac",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hr%C3%A1z_Litovick%C3%A9ho_rybn%C3%ADka.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Hostivice Ponds",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 27,
+      "sitelinks": 5,
+      "pageviews": 224
     },
     {
       "wikidata_id": "Q9166380",
@@ -4758,9 +4940,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 35,
+      "popularity": 43,
       "sitelinks": 7,
-      "pageviews": 1036
+      "pageviews": 967
     },
     {
       "wikidata_id": "Q9193438",
@@ -4784,9 +4966,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 17,
+      "popularity": 25,
       "sitelinks": 4,
-      "pageviews": 226
+      "pageviews": 186
     },
     {
       "wikidata_id": "Q9336836",
@@ -4810,9 +4992,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 71,
       "sitelinks": 6,
-      "pageviews": 14443
+      "pageviews": 13181
     },
     {
       "wikidata_id": "Q9350012",
@@ -4837,7 +5019,7 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 4,
-      "sitelinks": 5,
+      "sitelinks": 6,
       "pageviews": 0
     },
     {
@@ -4850,11 +5032,11 @@
       "category": "church",
       "lat": 50.0909,
       "lng": 14.401,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Korunni_komora_dvere.JPG/960px-Korunni_komora_dvere.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Pajast",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Korunni_komora_dvere.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Saint_Wenceslas_Chapel_%28St._Vitus_Cathedral%29_04.jpg/960px-Saint_Wenceslas_Chapel_%28St._Vitus_Cathedral%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Skot",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Saint_Wenceslas_Chapel_(St._Vitus_Cathedral)_04.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
@@ -4862,9 +5044,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 40,
       "sitelinks": 6,
-      "pageviews": 881
+      "pageviews": 743
     },
     {
       "wikidata_id": "Q10419743",
@@ -4914,9 +5096,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 40,
       "sitelinks": 7,
-      "pageviews": 834
+      "pageviews": 751
     },
     {
       "wikidata_id": "Q10854575",
@@ -4940,9 +5122,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 51,
+      "popularity": 59,
       "sitelinks": 5,
-      "pageviews": 3881
+      "pageviews": 4453
     },
     {
       "wikidata_id": "Q10857133",
@@ -4992,9 +5174,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 9,
+      "popularity": 26,
       "sitelinks": 4,
-      "pageviews": 110
+      "pageviews": 195
     },
     {
       "wikidata_id": "Q10968666",
@@ -5101,6 +5283,58 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q11347608",
+      "osm_id": null,
+      "name_en": "Štvanice",
+      "name_pt": null,
+      "description_en": "Island in Prague",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0958167,
+      "lng": 14.4380306,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ostrov_%C5%A0tvanice_a_vesla%C5%99sk%C3%BD_kan%C3%A1l.jpg/960px-Ostrov_%C5%A0tvanice_a_vesla%C5%99sk%C3%BD_kan%C3%A1l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "petr1868",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Ostrov_%C5%A0tvanice_a_vesla%C5%99sk%C3%BD_kan%C3%A1l.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Štvanice",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 52,
+      "sitelinks": 8,
+      "pageviews": 2389
+    },
+    {
+      "wikidata_id": "Q11726354",
+      "osm_id": "relation/2327195",
+      "name_en": "Cholupická bažantnice",
+      "name_pt": null,
+      "description_en": "protected area in Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 49.9825,
+      "lng": 14.4589,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Praha%2C_Cholupice%2C_Cholupick%C3%A1_ba%C5%BEantnice_IV.JPG/960px-Praha%2C_Cholupice%2C_Cholupick%C3%A1_ba%C5%BEantnice_IV.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my personal gallery .",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha,_Cholupice,_Cholupick%C3%A1_ba%C5%BEantnice_IV.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q11735222",
       "osm_id": "way/395230762",
       "name_en": "Rotunda of the Finding of the Holy Cross",
@@ -5122,9 +5356,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 39,
-      "sitelinks": 8,
-      "pageviews": 1340
+      "popularity": 46,
+      "sitelinks": 9,
+      "pageviews": 1265
     },
     {
       "wikidata_id": "Q11741392",
@@ -5148,9 +5382,61 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 42,
       "sitelinks": 7,
-      "pageviews": 1097
+      "pageviews": 900
+    },
+    {
+      "wikidata_id": "Q11773935",
+      "osm_id": null,
+      "name_en": "Císařská louka",
+      "name_pt": null,
+      "description_en": "island in Prague, Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.057778,
+      "lng": 14.413889,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cisarska_louka.jpg/960px-Cisarska_louka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Jvs",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Cisarska_louka.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 6,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q11773946",
+      "osm_id": null,
+      "name_en": "Císařský Ostrov",
+      "name_pt": null,
+      "description_en": "island in Prague, Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.1125861,
+      "lng": 14.4212806,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Cisarsky_ostrov_panorama_2.jpg/960px-Cisarsky_ostrov_panorama_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Jvs",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Cisarsky_ostrov_panorama_2.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 7,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q11785801",
@@ -5174,9 +5460,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 41,
       "sitelinks": 10,
-      "pageviews": 857
+      "pageviews": 815
     },
     {
       "wikidata_id": "Q11785802",
@@ -5200,9 +5486,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 50,
       "sitelinks": 12,
-      "pageviews": 1891
+      "pageviews": 1917
     },
     {
       "wikidata_id": "Q11787128",
@@ -5226,9 +5512,9 @@
       "opening_hours": "Tu-Su 09:00-12:00, 13:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 32,
+      "popularity": 39,
       "sitelinks": 8,
-      "pageviews": 769
+      "pageviews": 709
     },
     {
       "wikidata_id": "Q11863274",
@@ -5283,6 +5569,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q11884108",
+      "osm_id": null,
+      "name_en": "Veslařský ostrov",
+      "name_pt": null,
+      "description_en": "island on the Vltava river in Prague",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0547222,
+      "lng": 14.4169444,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Veslarsky_ostrov_z_Vysehradu.jpg/960px-Veslarsky_ostrov_z_Vysehradu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Jvs",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Veslarsky_ostrov_z_Vysehradu.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q11903374",
       "osm_id": "way/455314025",
       "name_en": "Vinohrady Water Tower",
@@ -5304,9 +5616,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
-      "sitelinks": 5,
-      "pageviews": 855
+      "popularity": 41,
+      "sitelinks": 6,
+      "pageviews": 802
     },
     {
       "wikidata_id": "Q11942935",
@@ -5330,9 +5642,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 13,
+      "popularity": 19,
       "sitelinks": 4,
-      "pageviews": 163
+      "pageviews": 107
+    },
+    {
+      "wikidata_id": "Q11991502",
+      "osm_id": null,
+      "name_en": "Vítkov",
+      "name_pt": null,
+      "description_en": "hill in Prague, Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.089167,
+      "lng": 14.452222,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/V%C3%ADtkov.jpg/960px-V%C3%ADtkov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Ondřej Kořínek",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:V%C3%ADtkov.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 5,
+      "sitelinks": 11,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q11996973",
@@ -5356,9 +5694,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 57,
+      "popularity": 64,
       "sitelinks": 7,
-      "pageviews": 6257
+      "pageviews": 6922
     },
     {
       "wikidata_id": "Q12017758",
@@ -5382,9 +5720,9 @@
       "opening_hours": "07:00-22:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 38,
-      "sitelinks": 4,
-      "pageviews": 1304
+      "popularity": 47,
+      "sitelinks": 5,
+      "pageviews": 1418
     },
     {
       "wikidata_id": "Q12018046",
@@ -5408,9 +5746,9 @@
       "opening_hours": "Mo-Su 11:00-19:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 28,
+      "popularity": 34,
       "sitelinks": 4,
-      "pageviews": 554
+      "pageviews": 424
     },
     {
       "wikidata_id": "Q12019297",
@@ -5486,9 +5824,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 26,
+      "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 469
+      "pageviews": 401
     },
     {
       "wikidata_id": "Q12021004",
@@ -5512,9 +5850,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 28,
+      "popularity": 34,
       "sitelinks": 4,
-      "pageviews": 531
+      "pageviews": 425
     },
     {
       "wikidata_id": "Q12021228",
@@ -5564,9 +5902,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 32,
+      "popularity": 39,
       "sitelinks": 5,
-      "pageviews": 790
+      "pageviews": 676
     },
     {
       "wikidata_id": "Q12028858",
@@ -5616,9 +5954,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 51,
       "sitelinks": 5,
-      "pageviews": 2389
+      "pageviews": 2173
     },
     {
       "wikidata_id": "Q12030508",
@@ -5643,7 +5981,7 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 4,
-      "sitelinks": 6,
+      "sitelinks": 7,
       "pageviews": 0
     },
     {
@@ -5669,7 +6007,7 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 4,
-      "sitelinks": 5,
+      "sitelinks": 6,
       "pageviews": 0
     },
     {
@@ -5694,9 +6032,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
-      "sitelinks": 7,
-      "pageviews": 807
+      "popularity": 40,
+      "sitelinks": 8,
+      "pageviews": 722
     },
     {
       "wikidata_id": "Q12030736",
@@ -5720,9 +6058,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 49,
       "sitelinks": 10,
-      "pageviews": 1882
+      "pageviews": 1751
     },
     {
       "wikidata_id": "Q12030796",
@@ -5747,7 +6085,7 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 4,
-      "sitelinks": 5,
+      "sitelinks": 6,
       "pageviews": 0
     },
     {
@@ -5773,7 +6111,7 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 4,
-      "sitelinks": 6,
+      "sitelinks": 7,
       "pageviews": 0
     },
     {
@@ -5798,9 +6136,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 29,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 600
+      "pageviews": 532
     },
     {
       "wikidata_id": "Q12031009",
@@ -5850,9 +6188,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 56,
       "sitelinks": 5,
-      "pageviews": 4160
+      "pageviews": 3426
     },
     {
       "wikidata_id": "Q12032748",
@@ -5876,9 +6214,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 50,
       "sitelinks": 4,
-      "pageviews": 1983
+      "pageviews": 1843
     },
     {
       "wikidata_id": "Q12032852",
@@ -5928,9 +6266,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 38,
+      "popularity": 45,
       "sitelinks": 6,
-      "pageviews": 1326
+      "pageviews": 1242
     },
     {
       "wikidata_id": "Q12033471",
@@ -5954,9 +6292,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 43,
+      "popularity": 49,
       "sitelinks": 6,
-      "pageviews": 1996
+      "pageviews": 1796
+    },
+    {
+      "wikidata_id": "Q12034511",
+      "osm_id": "node/285435050",
+      "name_en": "Ládví",
+      "name_pt": null,
+      "description_en": "mountain in Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.136944,
+      "lng": 14.466111,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Z_roztylsk%C3%A9ho_valu%2C_sm%C4%9Br_Vinohrady%2C_L%C3%A1dv%C3%AD.jpg/960px-Z_roztylsk%C3%A9ho_valu%2C_sm%C4%9Br_Vinohrady%2C_L%C3%A1dv%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "ŠJů ( cs:ŠJů )",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Z_roztylsk%C3%A9ho_valu,_sm%C4%9Br_Vinohrady,_L%C3%A1dv%C3%AD.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 7,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q12034557",
@@ -6011,6 +6375,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q12035023",
+      "osm_id": "way/88827045",
+      "name_en": "château d'eau de Malá Strana",
+      "name_pt": null,
+      "description_en": null,
+      "description_pt": null,
+      "category": "monument",
+      "lat": 50.0761221,
+      "lng": 14.4093039,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Malostransk%C3%A1_vod%C3%A1rensk%C3%A1_v%C4%9B%C5%BE_%2801%29.jpg/960px-Malostransk%C3%A1_vod%C3%A1rensk%C3%A1_v%C4%9B%C5%BE_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "cs:ŠJů",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Malostransk%C3%A1_vod%C3%A1rensk%C3%A1_v%C4%9B%C5%BE_(01).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q12035568",
       "osm_id": "relation/3366617",
       "name_en": "Mariánské náměstí",
@@ -6032,9 +6422,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 43,
       "sitelinks": 7,
-      "pageviews": 1360
+      "pageviews": 971
+    },
+    {
+      "wikidata_id": "Q12038458",
+      "osm_id": "relation/2331486",
+      "name_en": "Modřany Gully",
+      "name_pt": null,
+      "description_en": "protected area in Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.0016,
+      "lng": 14.4432,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Les_u_potoka_v_Mod%C5%99ansk%C3%A9_rokli.JPG/960px-Les_u_potoka_v_Mod%C5%99ansk%C3%A9_rokli.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Milenovm",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Les_u_potoka_v_Mod%C5%99ansk%C3%A9_rokli.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Modřany Gully",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 26,
+      "sitelinks": 5,
+      "pageviews": 205
     },
     {
       "wikidata_id": "Q12039018",
@@ -6058,9 +6474,9 @@
       "opening_hours": "Tu-Su 09:00-20:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 51,
       "sitelinks": 8,
-      "pageviews": 2244
+      "pageviews": 2146
     },
     {
       "wikidata_id": "Q12039154",
@@ -6084,9 +6500,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 51,
       "sitelinks": 16,
-      "pageviews": 2117
+      "pageviews": 2024
     },
     {
       "wikidata_id": "Q12039272",
@@ -6136,9 +6552,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 46,
       "sitelinks": 7,
-      "pageviews": 1320
+      "pageviews": 1264
     },
     {
       "wikidata_id": "Q12041087",
@@ -6188,9 +6604,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 55,
       "sitelinks": 10,
-      "pageviews": 3561
+      "pageviews": 3137
     },
     {
       "wikidata_id": "Q12041622",
@@ -6214,9 +6630,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 45,
       "sitelinks": 5,
-      "pageviews": 1673
+      "pageviews": 1218
     },
     {
       "wikidata_id": "Q12042817",
@@ -6292,9 +6708,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 12,
+      "popularity": 30,
       "sitelinks": 5,
-      "pageviews": 149
+      "pageviews": 291
     },
     {
       "wikidata_id": "Q12043620",
@@ -6318,9 +6734,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 56,
+      "popularity": 58,
       "sitelinks": 9,
-      "pageviews": 5958
+      "pageviews": 4028
     },
     {
       "wikidata_id": "Q12043646",
@@ -6344,9 +6760,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 66,
       "sitelinks": 8,
-      "pageviews": 8267
+      "pageviews": 8515
     },
     {
       "wikidata_id": "Q12046320",
@@ -6370,9 +6786,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 50,
       "sitelinks": 6,
-      "pageviews": 2405
+      "pageviews": 1989
     },
     {
       "wikidata_id": "Q12046321",
@@ -6396,9 +6812,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 45,
       "sitelinks": 5,
-      "pageviews": 1242
+      "pageviews": 1206
     },
     {
       "wikidata_id": "Q12046330",
@@ -6422,13 +6838,13 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 43,
       "sitelinks": 4,
-      "pageviews": 967
+      "pageviews": 981
     },
     {
       "wikidata_id": "Q12048755",
-      "osm_id": "relation/3372129",
+      "osm_id": "way/1568419060",
       "name_en": "Rajská zahrada",
       "name_pt": null,
       "description_en": "garden in Prague, Czech Republic",
@@ -6474,9 +6890,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 50,
       "sitelinks": 7,
-      "pageviews": 2165
+      "pageviews": 1846
     },
     {
       "wikidata_id": "Q12049842",
@@ -6552,9 +6968,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 41,
+      "popularity": 47,
       "sitelinks": 7,
-      "pageviews": 1622
+      "pageviews": 1498
     },
     {
       "wikidata_id": "Q12051062",
@@ -6578,9 +6994,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 31,
+      "popularity": 38,
       "sitelinks": 5,
-      "pageviews": 698
+      "pageviews": 603
     },
     {
       "wikidata_id": "Q12051372",
@@ -6604,9 +7020,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 18,
+      "popularity": 27,
       "sitelinks": 4,
-      "pageviews": 241
+      "pageviews": 227
     },
     {
       "wikidata_id": "Q12055205",
@@ -6630,9 +7046,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 54,
       "sitelinks": 6,
-      "pageviews": 3084
+      "pageviews": 2768
     },
     {
       "wikidata_id": "Q12055208",
@@ -6656,9 +7072,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 26,
+      "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 474
+      "pageviews": 395
     },
     {
       "wikidata_id": "Q12055474",
@@ -6682,9 +7098,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 51,
       "sitelinks": 4,
-      "pageviews": 2239
+      "pageviews": 2023
+    },
+    {
+      "wikidata_id": "Q12057039",
+      "osm_id": "way/5032533",
+      "name_en": "Střelecký island",
+      "name_pt": null,
+      "description_en": "Island in the Vltava in Prague, Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.081125,
+      "lng": 14.4100667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/St%C5%99eleck%C3%BD_ostrov%2C_schodi%C5%A1t%C4%9B_z_mostu_Legi%C3%AD.jpg/960px-St%C5%99eleck%C3%BD_ostrov%2C_schodi%C5%A1t%C4%9B_z_mostu_Legi%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "ŠJů ( cs:ŠJů )",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:St%C5%99eleck%C3%BD_ostrov,_schodi%C5%A1t%C4%9B_z_mostu_Legi%C3%AD.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Střelecký Island",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 50,
+      "sitelinks": 8,
+      "pageviews": 1923
     },
     {
       "wikidata_id": "Q12058930",
@@ -6708,9 +7150,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 51,
+      "popularity": 55,
       "sitelinks": 12,
-      "pageviews": 3802
+      "pageviews": 3207
     },
     {
       "wikidata_id": "Q12059724",
@@ -6734,9 +7176,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 42,
       "sitelinks": 10,
-      "pageviews": 1042
+      "pageviews": 939
     },
     {
       "wikidata_id": "Q12130541",
@@ -6760,9 +7202,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 23,
+      "popularity": 29,
       "sitelinks": 8,
-      "pageviews": 377
+      "pageviews": 275
     },
     {
       "wikidata_id": "Q12138435",
@@ -6786,9 +7228,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 23,
+      "popularity": 31,
       "sitelinks": 5,
-      "pageviews": 354
+      "pageviews": 329
     },
     {
       "wikidata_id": "Q13222298",
@@ -6812,9 +7254,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 55,
       "sitelinks": 11,
-      "pageviews": 3404
+      "pageviews": 3020
+    },
+    {
+      "wikidata_id": "Q15123956",
+      "osm_id": "node/2455732393",
+      "name_en": "Bílá hora",
+      "name_pt": "Montanha Branca",
+      "description_en": "hill in the Czech Republic",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 50.07861,
+      "lng": 14.31944,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Boji%C5%A1t%C4%9B_B%C3%ADl%C3%A1_hora.jpg/960px-Boji%C5%A1t%C4%9B_B%C3%ADl%C3%A1_hora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Ondřej Kořínek",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Boji%C5%A1t%C4%9B_B%C3%ADl%C3%A1_hora.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 5,
+      "sitelinks": 9,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q15204959",
@@ -6838,9 +7306,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 40,
       "sitelinks": 4,
-      "pageviews": 806
+      "pageviews": 716
     },
     {
       "wikidata_id": "Q15631173",
@@ -6857,58 +7325,6 @@
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_Malt%C3%A9zsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 4,
-      "sitelinks": 5,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q16920765",
-      "osm_id": null,
-      "name_en": "New Royal Palace",
-      "name_pt": null,
-      "description_en": "part of the Prague Castle",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 50.0901625,
-      "lng": 14.3986917,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Czech-03780_-_New_Royal_Palace_%2832174738644%29.jpg/960px-Czech-03780_-_New_Royal_Palace_%2832174738644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Dennis G. Jarvis",
-      "image_license": "CC BY-SA 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Czech-03780_-_New_Royal_Palace_(32174738644).jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 4,
-      "sitelinks": 5,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q16946911",
-      "osm_id": "relation/3367715",
-      "name_en": "New White Tower",
-      "name_pt": null,
-      "description_en": "tower of Prague Castle",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 50.0919444,
-      "lng": 14.4033333,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Pra%C5%BEsk%C3%BD_hrad%2C_B%C3%ADl%C3%A1_v%C4%9B%C5%BE.jpg/960px-Pra%C5%BEsk%C3%BD_hrad%2C_B%C3%ADl%C3%A1_v%C4%9B%C5%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Skot",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad,_B%C3%ADl%C3%A1_v%C4%9B%C5%BE.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
@@ -6942,9 +7358,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 65,
       "sitelinks": 4,
-      "pageviews": 8652
+      "pageviews": 8142
     },
     {
       "wikidata_id": "Q17315980",
@@ -6968,9 +7384,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 52,
       "sitelinks": 5,
-      "pageviews": 2833
+      "pageviews": 2321
     },
     {
       "wikidata_id": "Q21150771",
@@ -6994,9 +7410,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 50,
       "sitelinks": 5,
-      "pageviews": 2109
+      "pageviews": 2000
     },
     {
       "wikidata_id": "Q21396247",
@@ -7020,9 +7436,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 49,
       "sitelinks": 6,
-      "pageviews": 1786
+      "pageviews": 1718
     },
     {
       "wikidata_id": "Q21534356",
@@ -7046,9 +7462,9 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 924
+      "pageviews": 783
     },
     {
       "wikidata_id": "Q21704580",
@@ -7072,35 +7488,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 24,
+      "popularity": 33,
       "sitelinks": 6,
-      "pageviews": 411
-    },
-    {
-      "wikidata_id": "Q21716076",
-      "osm_id": "way/316518919",
-      "name_en": "František Palacký Monument, Prague",
-      "name_pt": null,
-      "description_en": "sculpture in Prague, Czech Republic",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.0730258,
-      "lng": 14.4148179,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Frantisek_Palacky_monument_%28global%29.JPG/960px-Frantisek_Palacky_monument_%28global%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Rémi Diligent",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Frantisek_Palacky_monument_(global).JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "František Palacký Monument, Prague",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 37,
-      "sitelinks": 4,
-      "pageviews": 1197
+      "pageviews": 396
     },
     {
       "wikidata_id": "Q21716081",
@@ -7124,295 +7514,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 30,
+      "popularity": 37,
       "sitelinks": 5,
-      "pageviews": 655
-    },
-    {
-      "wikidata_id": "Q23073298",
-      "osm_id": "node/354684455",
-      "name_en": "Memorial of the Second Resistance Movement",
-      "name_pt": null,
-      "description_en": null,
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.09023,
-      "lng": 14.41094,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Prague_Praha_2014_Holmstad_krigsmonument_war_monument.jpg/960px-Prague_Praha_2014_Holmstad_krigsmonument_war_monument.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Øyvind Holmstad",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_krigsmonument_war_monument.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Memorial of the Second Resistance Movement",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 44,
-      "sitelinks": 4,
-      "pageviews": 2187
-    },
-    {
-      "wikidata_id": "Q23929396",
-      "osm_id": "node/1714896919",
-      "name_en": "Statue of Lutgardis",
-      "name_pt": null,
-      "description_en": "statue on Charles Bridge",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.086845,
-      "lng": 14.4085239,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Karl%C5%AFv_most_socha_a_v%C4%9B%C5%BE.jpg/960px-Karl%C5%AFv_most_socha_a_v%C4%9B%C5%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "VitVit",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_socha_a_v%C4%9B%C5%BE.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Statue of Lutgardis, Charles Bridge",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 37,
-      "sitelinks": 4,
-      "pageviews": 1143
-    },
-    {
-      "wikidata_id": "Q24971118",
-      "osm_id": "node/1200812876",
-      "name_en": "Ctirad and Šárka",
-      "name_pt": null,
-      "description_en": null,
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.063767,
-      "lng": 14.418279,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Pevnost_Vy%C5%A1ehrad%2C_Praha_2-Vy%C5%A1ehrad_-_Ctirad_a_%C5%A0%C3%A1rka.JPG/960px-Pevnost_Vy%C5%A1ehrad%2C_Praha_2-Vy%C5%A1ehrad_-_Ctirad_a_%C5%A0%C3%A1rka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Michal Kmínek",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pevnost_Vy%C5%A1ehrad,_Praha_2-Vy%C5%A1ehrad_-_Ctirad_a_%C5%A0%C3%A1rka.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Ctirad and Šárka",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 44,
-      "sitelinks": 4,
-      "pageviews": 2149
-    },
-    {
-      "wikidata_id": "Q24971154",
-      "osm_id": "node/660103120",
-      "name_en": "Devil's Column",
-      "name_pt": null,
-      "description_en": "stone formation in Prague, Czech Republic",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.0643528,
-      "lng": 14.4190361,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Devil_s_column_Vysehrad_Prague_CZ_836.jpg/960px-Devil_s_column_Vysehrad_Prague_CZ_836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "No machine-readable author provided. Miaow Miaow assumed (based on copyright claims).",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Devil_s_column_Vysehrad_Prague_CZ_836.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Devil's Column",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 43,
-      "sitelinks": 4,
-      "pageviews": 1968
-    },
-    {
-      "wikidata_id": "Q24971282",
-      "osm_id": "node/1326770692",
-      "name_en": "Statue of Anthony of Padua, Charles Bridge",
-      "name_pt": null,
-      "description_en": "Statue in Prague, Czech Republic",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.0866667,
-      "lng": 14.4097222,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Praha%2C_Karl%C5%AFv_most%2C_Statue_of_Saint_Anthony_of_Padua_on_Charles_Bridge_DC12021.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_author": "Aw58",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha,_Karl%C5%AFv_most,_Statue_of_Saint_Anthony_of_Padua_on_Charles_Bridge_DC12021.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Statue of Anthony of Padua, Charles Bridge",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 30,
-      "sitelinks": 4,
-      "pageviews": 658
-    },
-    {
-      "wikidata_id": "Q24971289",
-      "osm_id": "node/1714896915",
-      "name_en": "Statue of Philip Benizi de Damiani, Charles Bridge",
-      "name_pt": null,
-      "description_en": "sculpture in Prague",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.087017,
-      "lng": 14.40814,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Praha%2C_Karl%C5%AFv_most%2C_Svat%C3%BD_Filip_Benicius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_author": "Aw58",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha,_Karl%C5%AFv_most,_Svat%C3%BD_Filip_Benicius.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Statue of Philip Benizi de Damiani, Charles Bridge",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 21,
-      "sitelinks": 4,
-      "pageviews": 314
-    },
-    {
-      "wikidata_id": "Q24971404",
-      "osm_id": "node/1714896924",
-      "name_en": "Statue of Adalbert of Prague, Charles Bridge",
-      "name_pt": null,
-      "description_en": "Statue in Prague, Czech Republic",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.086911,
-      "lng": 14.408111,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Karl%C5%AFv_most_socha_a_Hrad_2.jpg/960px-Karl%C5%AFv_most_socha_a_Hrad_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "VitVit",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_socha_a_Hrad_2.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Statue of Adalbert of Prague, Charles Bridge",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 30,
-      "sitelinks": 4,
-      "pageviews": 679
-    },
-    {
-      "wikidata_id": "Q24971405",
-      "osm_id": "node/1346673301",
-      "name_en": "Statue of Bruncvík, Charles Bridge",
-      "name_pt": null,
-      "description_en": "Statue in Prague, Czech Republic",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.08659,
-      "lng": 14.40935,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Praha_2005-09-15_Charles_Bridge.jpg/960px-Praha_2005-09-15_Charles_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Patrick-Emil Zörner (Paddy)",
-      "image_license": "CC BY-SA 2.0 de",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Praha_2005-09-15_Charles_Bridge.jpg",
-      "is_unesco": false,
-      "website": "http://www.kralovskacesta.cz/cs/prohlidka/objekty/socha-bruncvika.html",
-      "wikipedia_en": "Statue of Bruncvík, Charles Bridge",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 49,
-      "sitelinks": 4,
-      "pageviews": 3099
-    },
-    {
-      "wikidata_id": "Q24971406",
-      "osm_id": "node/1326696034",
-      "name_en": "Statue of Francis Borgia, Charles Bridge",
-      "name_pt": null,
-      "description_en": "Statue in Prague, Czech Republic",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.08649,
-      "lng": 14.41063,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Charles_Bridge_St_Francis_Borgias.jpg/960px-Charles_Bridge_St_Francis_Borgias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Zp",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Francis_Borgias.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Statue of Francis Borgia, Charles Bridge",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 34,
-      "sitelinks": 4,
-      "pageviews": 882
-    },
-    {
-      "wikidata_id": "Q24971416",
-      "osm_id": "node/1326694419",
-      "name_en": "Statue of Saint Christopher, Charles Bridge",
-      "name_pt": null,
-      "description_en": "Statue in Prague, Czech Republic",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.086457,
-      "lng": 14.41104,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Statue_of_Saint_Christopher_on_Charles_Bridge%2C_2014-03-06.jpg/960px-Statue_of_Saint_Christopher_on_Charles_Bridge%2C_2014-03-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Sage Ross",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Saint_Christopher_on_Charles_Bridge,_2014-03-06.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Statue of Saint Christopher, Charles Bridge",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 37,
-      "sitelinks": 4,
-      "pageviews": 1207
-    },
-    {
-      "wikidata_id": "Q24971564",
-      "osm_id": "node/1326746379",
-      "name_en": "Calvary, Charles Bridge",
-      "name_pt": null,
-      "description_en": "sculpture in Prague, Czech Republic",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.086444,
-      "lng": 14.412351,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/K%C5%99%C3%AD%C5%BE_na_Karlov%C4%9B_most%C4%9B-2.jpg/960px-K%C5%99%C3%AD%C5%BE_na_Karlov%C4%9B_most%C4%9B-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "VitVit",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:K%C5%99%C3%AD%C5%BE_na_Karlov%C4%9B_most%C4%9B-2.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Calvary, Charles Bridge",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 58,
-      "sitelinks": 4,
-      "pageviews": 6875
+      "pageviews": 582
     },
     {
       "wikidata_id": "Q25834941",
@@ -7436,9 +7540,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 25,
+      "popularity": 33,
       "sitelinks": 5,
-      "pageviews": 433
+      "pageviews": 372
     },
     {
       "wikidata_id": "Q26237877",
@@ -7462,61 +7566,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 24,
+      "popularity": 32,
       "sitelinks": 5,
-      "pageviews": 395
-    },
-    {
-      "wikidata_id": "Q26237879",
-      "osm_id": "node/1719924591",
-      "name_en": "Statue of John the Baptist, Maltézské Square",
-      "name_pt": null,
-      "description_en": "Statue in Prague, Czech Republic",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.086363,
-      "lng": 14.405135,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Malt%C3%A9zsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_souso%C5%A1%C3%AD_Jana_K%C5%99titele.jpg/960px-Malt%C3%A9zsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_souso%C5%A1%C3%AD_Jana_K%C5%99titele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "ŠJů ( cs:ŠJů )",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Malt%C3%A9zsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_souso%C5%A1%C3%AD_Jana_K%C5%99titele.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Statue of John the Baptist, Maltézské Square",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 24,
-      "sitelinks": 4,
-      "pageviews": 382
-    },
-    {
-      "wikidata_id": "Q26237885",
-      "osm_id": "node/1239560373",
-      "name_en": "Statue of Bedřich Smetana",
-      "name_pt": null,
-      "description_en": "statue in Prague, Czech Republic",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.085335,
-      "lng": 14.412924,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Bed%C5%99ich_Smetana_monument.jpg/960px-Bed%C5%99ich_Smetana_monument.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "High Contrast",
-      "image_license": "CC BY 3.0 de",
-      "image_license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Bed%C5%99ich_Smetana_monument.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Statue of Bedřich Smetana, Prague",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 34,
-      "sitelinks": 4,
-      "pageviews": 914
+      "pageviews": 369
     },
     {
       "wikidata_id": "Q26678611",
@@ -7540,9 +7592,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 52,
       "sitelinks": 6,
-      "pageviews": 2386
+      "pageviews": 2393
     },
     {
       "wikidata_id": "Q26689587",
@@ -7566,9 +7618,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 24,
+      "popularity": 33,
       "sitelinks": 5,
-      "pageviews": 407
+      "pageviews": 401
     },
     {
       "wikidata_id": "Q27949246",
@@ -7592,35 +7644,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 43,
       "sitelinks": 5,
-      "pageviews": 1056
-    },
-    {
-      "wikidata_id": "Q28402333",
-      "osm_id": "relation/13480459",
-      "name_en": "Kampa Park",
-      "name_pt": null,
-      "description_en": "park in Czech Republic",
-      "description_pt": null,
-      "category": "park",
-      "lat": 50.08395,
-      "lng": 14.40767,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Park_Kampa%2C_od_%C5%98%C3%AD%C4%8Dn%C3%AD.jpg/960px-Park_Kampa%2C_od_%C5%98%C3%AD%C4%8Dn%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "ŠJů",
-      "image_license": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Park_Kampa,_od_%C5%98%C3%AD%C4%8Dn%C3%AD.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Kampa Park",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 45,
-      "popularity": 31,
-      "sitelinks": 4,
-      "pageviews": 725
+      "pageviews": 1023
     },
     {
       "wikidata_id": "Q29169058",
@@ -7641,12 +7667,12 @@
       "website": "https://www.quadrio.cz/socha-franze-kafky",
       "wikipedia_en": "Head of Franz Kafka",
       "wikipedia_pt": null,
-      "opening_hours": "08:00-21:00",
+      "opening_hours": "Mo-Su 08:00-21:00",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 79,
+      "popularity": 82,
       "sitelinks": 15,
-      "pageviews": 40551
+      "pageviews": 38976
     },
     {
       "wikidata_id": "Q38036678",
@@ -7670,9 +7696,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 25,
+      "popularity": 30,
       "sitelinks": 5,
-      "pageviews": 429
+      "pageviews": 294
     },
     {
       "wikidata_id": "Q45258951",
@@ -7696,35 +7722,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 48,
       "sitelinks": 6,
-      "pageviews": 1907
-    },
-    {
-      "wikidata_id": "Q52460948",
-      "osm_id": null,
-      "name_en": "Babies",
-      "name_pt": null,
-      "description_en": "sculptures by Czech artist David Černý",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 50.0808333,
-      "lng": 14.4513889,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/David_%C4%8Cern%C3%BD_miniko.jpg/960px-David_%C4%8Cern%C3%BD_miniko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "VitVit",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:David_%C4%8Cern%C3%BD_miniko.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Babies (Černý)",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 72,
-      "sitelinks": 4,
-      "pageviews": 22786
+      "pageviews": 1578
     },
     {
       "wikidata_id": "Q96482839",
@@ -7748,9 +7748,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 48,
+      "popularity": 53,
       "sitelinks": 15,
-      "pageviews": 2887
+      "pageviews": 2572
     },
     {
       "wikidata_id": "Q98398922",
@@ -7774,13 +7774,13 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 63,
       "sitelinks": 11,
-      "pageviews": 6798
+      "pageviews": 6249
     },
     {
       "wikidata_id": "Q133407895",
-      "osm_id": null,
+      "osm_id": "node/14101344575",
       "name_en": "Mucha Museum",
       "name_pt": null,
       "description_en": "Museum in Prague",
@@ -7797,12 +7797,12 @@
       "website": "https://mucha.eu/",
       "wikipedia_en": "Mucha Museum (Savarin Palace)",
       "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
+      "opening_hours": "Mo-Su 10:00-18:00",
+      "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 52,
       "sitelinks": 5,
-      "pageviews": 2773
+      "pageviews": 2390
     }
   ]
 }

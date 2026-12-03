@@ -1,7 +1,7 @@
 {
   "city": "bonito",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 65,
+      "popularity": 62,
       "sitelinks": 13,
-      "pageviews": 3325
+      "pageviews": 3165
     },
     {
       "wikidata_id": "Q18483110",
@@ -54,7 +54,7 @@
       "avg_visit_minutes": 20,
       "popularity": 5,
       "sitelinks": 2,
-      "pageviews": 459
+      "pageviews": 448
     },
     {
       "wikidata_id": "Q22687920",
@@ -78,9 +78,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 55,
       "sitelinks": 5,
-      "pageviews": 2619
+      "pageviews": 2479
     },
     {
       "wikidata_id": "Q41496224",
@@ -106,7 +106,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 2,
-      "pageviews": 10613
+      "pageviews": 11644
     }
   ]
 }

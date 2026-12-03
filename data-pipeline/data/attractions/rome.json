@@ -1,7 +1,7 @@
 {
   "city": "rome",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,7 @@
       "avg_visit_minutes": 30,
       "popularity": 89,
       "sitelinks": 90,
-      "pageviews": 464953
+      "pageviews": 445611
     },
     {
       "wikidata_id": "Q5786",
@@ -53,8 +53,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 75,
-      "sitelinks": 49,
-      "pageviews": 127385
+      "sitelinks": 50,
+      "pageviews": 117720
     },
     {
       "wikidata_id": "Q10285",
@@ -80,7 +80,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 148,
-      "pageviews": 1333088
+      "pageviews": 1252996
     },
     {
       "wikidata_id": "Q12512",
@@ -105,34 +105,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 94,
-      "sitelinks": 130,
-      "pageviews": 764260
-    },
-    {
-      "wikidata_id": "Q27333",
-      "osm_id": "way/149715286",
-      "name_en": "Campo Santo Teutonico",
-      "name_pt": "Campo Santo Teutonico",
-      "description_en": "cemetery in Rome",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 41.9013889,
-      "lng": 12.4544444,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Campo_Santo_von_der_Kuppel_der_Peterskirche.jpg/960px-Campo_Santo_von_der_Kuppel_der_Peterskirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Burkhard Mücke",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Campo_Santo_von_der_Kuppel_der_Peterskirche.jpg",
-      "is_unesco": false,
-      "website": "https://www.camposantoteutonico.va/",
-      "wikipedia_en": "Teutonic Cemetery",
-      "wikipedia_pt": "Campo Santo Teutonico",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 51,
-      "sitelinks": 15,
-      "pageviews": 13857
+      "sitelinks": 133,
+      "pageviews": 712518
     },
     {
       "wikidata_id": "Q27426",
@@ -156,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 56,
+      "popularity": 57,
       "sitelinks": 20,
-      "pageviews": 21935
+      "pageviews": 22488
     },
     {
       "wikidata_id": "Q28303",
@@ -184,7 +158,7 @@
       "avg_visit_minutes": 20,
       "popularity": 62,
       "sitelinks": 36,
-      "pageviews": 39401
+      "pageviews": 36775
     },
     {
       "wikidata_id": "Q34921",
@@ -208,9 +182,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 61,
       "sitelinks": 22,
-      "pageviews": 33049
+      "pageviews": 31875
+    },
+    {
+      "wikidata_id": "Q34925",
+      "osm_id": null,
+      "name_en": "Capitoline Hill",
+      "name_pt": "Monte Capitolino",
+      "description_en": "one of the seven hills of Rome, Italy",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.8933333,
+      "lng": 12.4830556,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Aracoeli-fachada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Ricardo André Frantz ( User:Tetraktys )",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Aracoeli-fachada.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Capitoline Hill",
+      "wikipedia_pt": "Monte Capitolino",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 74,
+      "sitelinks": 69,
+      "pageviews": 109053
     },
     {
       "wikidata_id": "Q42003",
@@ -234,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 50,
-      "sitelinks": 32,
-      "pageviews": 12517
+      "popularity": 49,
+      "sitelinks": 34,
+      "pageviews": 11111
     },
     {
       "wikidata_id": "Q63785",
@@ -260,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 26,
-      "pageviews": 11663
+      "pageviews": 11839
     },
     {
       "wikidata_id": "Q64103",
@@ -288,7 +288,7 @@
       "avg_visit_minutes": 75,
       "popularity": 44,
       "sitelinks": 21,
-      "pageviews": 6880
+      "pageviews": 6511
     },
     {
       "wikidata_id": "Q83425",
@@ -312,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 72,
+      "popularity": 71,
       "sitelinks": 66,
-      "pageviews": 96231
+      "pageviews": 87246
     },
     {
       "wikidata_id": "Q84090",
@@ -338,9 +338,9 @@
       "opening_hours": "Mo-Su 07:00-18:30",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 86,
-      "sitelinks": 62,
-      "pageviews": 354912
+      "popularity": 83,
+      "sitelinks": 63,
+      "pageviews": 255533
     },
     {
       "wikidata_id": "Q99309",
@@ -366,7 +366,7 @@
       "avg_visit_minutes": 30,
       "popularity": 97,
       "sitelinks": 81,
-      "pageviews": 1035707
+      "pageviews": 954551
     },
     {
       "wikidata_id": "Q145093",
@@ -390,9 +390,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 80,
+      "popularity": 81,
       "sitelinks": 60,
-      "pageviews": 207849
+      "pageviews": 205491
     },
     {
       "wikidata_id": "Q162353",
@@ -418,7 +418,7 @@
       "avg_visit_minutes": 20,
       "popularity": 61,
       "sitelinks": 38,
-      "pageviews": 35027
+      "pageviews": 33171
     },
     {
       "wikidata_id": "Q180212",
@@ -440,11 +440,11 @@
       "wikipedia_en": "Roman Forum",
       "wikipedia_pt": "Fórum Romano",
       "opening_hours": null,
-      "fee": null,
+      "fee": "yes",
       "avg_visit_minutes": 20,
       "popularity": 82,
       "sitelinks": 72,
-      "pageviews": 242272
+      "pageviews": 227172
     },
     {
       "wikidata_id": "Q182955",
@@ -469,8 +469,8 @@
       "fee": "yes",
       "avg_visit_minutes": 90,
       "popularity": 74,
-      "sitelinks": 64,
-      "pageviews": 118000
+      "sitelinks": 65,
+      "pageviews": 109287
     },
     {
       "wikidata_id": "Q185382",
@@ -496,7 +496,7 @@
       "avg_visit_minutes": 20,
       "popularity": 90,
       "sitelinks": 68,
-      "pageviews": 526344
+      "pageviews": 471096
     },
     {
       "wikidata_id": "Q186282",
@@ -520,9 +520,9 @@
       "opening_hours": "Mo-Su 07:00-19:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 82,
+      "popularity": 81,
       "sitelinks": 58,
-      "pageviews": 239289
+      "pageviews": 208001
     },
     {
       "wikidata_id": "Q192784",
@@ -546,9 +546,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 76,
+      "popularity": 77,
       "sitelinks": 56,
-      "pageviews": 147354
+      "pageviews": 141784
+    },
+    {
+      "wikidata_id": "Q194103",
+      "osm_id": null,
+      "name_en": "Aventine Hill",
+      "name_pt": "Aventino",
+      "description_en": "one of the seven hills of Rome, Italy",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.8833333,
+      "lng": 12.4833333,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ripa_-_Aventino_-_CavalieriDiMalta.JPG/960px-Ripa_-_Aventino_-_CavalieriDiMalta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "user:Lalupa",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Ripa_-_Aventino_-_CavalieriDiMalta.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Aventine Hill",
+      "wikipedia_pt": "Aventino",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 65,
+      "sitelinks": 54,
+      "pageviews": 49995
     },
     {
       "wikidata_id": "Q195660",
@@ -573,8 +599,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 52,
-      "sitelinks": 19,
-      "pageviews": 15175
+      "sitelinks": 20,
+      "pageviews": 14189
     },
     {
       "wikidata_id": "Q200642",
@@ -600,7 +626,7 @@
       "avg_visit_minutes": 90,
       "popularity": 80,
       "sitelinks": 63,
-      "pageviews": 203206
+      "pageviews": 193086
     },
     {
       "wikidata_id": "Q207808",
@@ -626,7 +652,59 @@
       "avg_visit_minutes": 20,
       "popularity": 82,
       "sitelinks": 52,
-      "pageviews": 238342
+      "pageviews": 230597
+    },
+    {
+      "wikidata_id": "Q207896",
+      "osm_id": null,
+      "name_en": "Quirinal Hill",
+      "name_pt": "Monte Quirinal",
+      "description_en": "one of the seven hills of Rome, Italy",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.9011111,
+      "lng": 12.4883333,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Quirinal.palace.in.rome.arp.jpg/960px-Quirinal.palace.in.rome.arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Adrian Pingstone ( Arpingstone )",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Quirinal.palace.in.rome.arp.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Quirinal Hill",
+      "wikipedia_pt": "Monte Quirinal",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 55,
+      "sitelinks": 53,
+      "pageviews": 18434
+    },
+    {
+      "wikidata_id": "Q211233",
+      "osm_id": null,
+      "name_en": "Esquiline Hill",
+      "name_pt": "Monte Esquilino",
+      "description_en": "one of the seven hills of Rome, Italy",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.8955556,
+      "lng": 12.4966667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/A_handbook_of_Rome_and_the_Campagna_%281899%29_%2814762604401%29.jpg/960px-A_handbook_of_Rome_and_the_Campagna_%281899%29_%2814762604401%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Internet Archive Book Images",
+      "image_license": "No restrictions",
+      "image_license_url": "https://www.flickr.com/commons/usage/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:A_handbook_of_Rome_and_the_Campagna_(1899)_(14762604401).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Esquiline Hill",
+      "wikipedia_pt": "Monte Esquilino",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 54,
+      "sitelinks": 52,
+      "pageviews": 17661
     },
     {
       "wikidata_id": "Q211295",
@@ -652,7 +730,59 @@
       "avg_visit_minutes": 20,
       "popularity": 62,
       "sitelinks": 47,
-      "pageviews": 38380
+      "pageviews": 36577
+    },
+    {
+      "wikidata_id": "Q216085",
+      "osm_id": null,
+      "name_en": "Viminal Hill",
+      "name_pt": "Viminal",
+      "description_en": "one of the seven hills of Rome, Italy",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.8991667,
+      "lng": 12.4941667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Baths_of_Diocletian-Antmoose1.jpg/960px-Baths_of_Diocletian-Antmoose1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": null,
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Baths_of_Diocletian-Antmoose1.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Viminal Hill",
+      "wikipedia_pt": "Viminal",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 45,
+      "sitelinks": 45,
+      "pageviews": 7189
+    },
+    {
+      "wikidata_id": "Q216104",
+      "osm_id": null,
+      "name_en": "Caelian Hill",
+      "name_pt": "Célio",
+      "description_en": "one of the seven hills of Rome, Italy",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.8835875,
+      "lng": 12.4949923,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Caelian_Hill.jpg/960px-Caelian_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Roundtheworld",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Caelian_Hill.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Caelian Hill",
+      "wikipedia_pt": "Célio",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 55,
+      "sitelinks": 45,
+      "pageviews": 18675
     },
     {
       "wikidata_id": "Q216568",
@@ -676,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 52,
       "sitelinks": 37,
-      "pageviews": 18352
+      "pageviews": 14513
     },
     {
       "wikidata_id": "Q223079",
@@ -704,7 +834,7 @@
       "avg_visit_minutes": 75,
       "popularity": 73,
       "sitelinks": 53,
-      "pageviews": 110966
+      "pageviews": 102677
     },
     {
       "wikidata_id": "Q231699",
@@ -728,14 +858,14 @@
       "opening_hours": "07:00-18:30",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 79,
+      "popularity": 78,
       "sitelinks": 58,
-      "pageviews": 196036
+      "pageviews": 161827
     },
     {
       "wikidata_id": "Q235242",
       "osm_id": "node/10578527910",
-      "name_en": "Pietà (Michelangelo)",
+      "name_en": "Pietà",
       "name_pt": "Pietà",
       "description_en": "sculpture by Michelangelo",
       "description_pt": "escultura de Michelangelo",
@@ -754,9 +884,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 91,
-      "sitelinks": 56,
-      "pageviews": 601949
+      "popularity": 92,
+      "sitelinks": 57,
+      "pageviews": 592269
     },
     {
       "wikidata_id": "Q249973",
@@ -782,7 +912,7 @@
       "avg_visit_minutes": 30,
       "popularity": 47,
       "sitelinks": 18,
-      "pageviews": 9194
+      "pageviews": 8956
     },
     {
       "wikidata_id": "Q265384",
@@ -806,9 +936,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 66,
+      "popularity": 67,
       "sitelinks": 39,
-      "pageviews": 57551
+      "pageviews": 55982
     },
     {
       "wikidata_id": "Q267971",
@@ -834,7 +964,7 @@
       "avg_visit_minutes": 20,
       "popularity": 47,
       "sitelinks": 29,
-      "pageviews": 9978
+      "pageviews": 9060
     },
     {
       "wikidata_id": "Q272777",
@@ -852,15 +982,15 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Tivoli_-_Wall_of_the_Poikile_of_Hadrian%27s_Villa_(Villa_Adriana)_-_2019.jpg",
       "is_unesco": true,
-      "website": "http://www.villaadriana.beniculturali.it",
+      "website": "https://villae.cultura.gov.it/",
       "wikipedia_en": "Hadrian's Villa",
       "wikipedia_pt": "Vila Adriana",
       "opening_hours": null,
       "fee": "10.00 EUR",
       "avg_visit_minutes": 90,
-      "popularity": 71,
+      "popularity": 70,
       "sitelinks": 52,
-      "pageviews": 86458
+      "pageviews": 79172
     },
     {
       "wikidata_id": "Q278579",
@@ -886,7 +1016,7 @@
       "avg_visit_minutes": 20,
       "popularity": 49,
       "sitelinks": 29,
-      "pageviews": 11510
+      "pageviews": 10646
     },
     {
       "wikidata_id": "Q281330",
@@ -912,7 +1042,7 @@
       "avg_visit_minutes": 90,
       "popularity": 64,
       "sitelinks": 37,
-      "pageviews": 45441
+      "pageviews": 43965
     },
     {
       "wikidata_id": "Q283650",
@@ -924,11 +1054,11 @@
       "category": "landmark",
       "lat": 41.8888889,
       "lng": 12.4811111,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Temple_of_Portunus_Rome_2.jpg/960px-Temple_of_Portunus_Rome_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Torquatus",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Forum_Boarium_plan.svg/960px-Forum_Boarium_plan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Joël Thibault",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Portunus_Rome_2.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Forum_Boarium_plan.svg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Forum Boarium",
@@ -938,7 +1068,7 @@
       "avg_visit_minutes": 20,
       "popularity": 55,
       "sitelinks": 29,
-      "pageviews": 20151
+      "pageviews": 19032
     },
     {
       "wikidata_id": "Q285196",
@@ -964,7 +1094,7 @@
       "avg_visit_minutes": 20,
       "popularity": 53,
       "sitelinks": 19,
-      "pageviews": 16558
+      "pageviews": 15828
     },
     {
       "wikidata_id": "Q287041",
@@ -990,7 +1120,33 @@
       "avg_visit_minutes": 20,
       "popularity": 50,
       "sitelinks": 17,
-      "pageviews": 12942
+      "pageviews": 11396
+    },
+    {
+      "wikidata_id": "Q303001",
+      "osm_id": null,
+      "name_en": "Janiculum",
+      "name_pt": "Janículo",
+      "description_en": "hill in western Rome",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.8916667,
+      "lng": 12.4611111,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Janiculum.jpg/960px-Janiculum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": null,
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Janiculum.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Janiculum",
+      "wikipedia_pt": "Janículo",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 58,
+      "sitelinks": 32,
+      "pageviews": 24543
     },
     {
       "wikidata_id": "Q318660",
@@ -1016,7 +1172,7 @@
       "avg_visit_minutes": 30,
       "popularity": 58,
       "sitelinks": 36,
-      "pageviews": 26136
+      "pageviews": 24718
     },
     {
       "wikidata_id": "Q333906",
@@ -1042,11 +1198,11 @@
       "avg_visit_minutes": 90,
       "popularity": 69,
       "sitelinks": 46,
-      "pageviews": 73690
+      "pageviews": 69221
     },
     {
       "wikidata_id": "Q338523",
-      "osm_id": null,
+      "osm_id": "node/7012887885",
       "name_en": "Accademia di San Luca",
       "name_pt": "Academia de São Lucas",
       "description_en": "Italian association of artists in Rome",
@@ -1063,12 +1219,12 @@
       "website": "https://accademiasanluca.it/",
       "wikipedia_en": "Accademia di San Luca",
       "wikipedia_pt": "Academia de São Lucas",
-      "opening_hours": null,
-      "fee": null,
+      "opening_hours": "Mo-Sa 09:00-18:00",
+      "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 44,
+      "popularity": 43,
       "sitelinks": 22,
-      "pageviews": 6882
+      "pageviews": 6265
     },
     {
       "wikidata_id": "Q352799",
@@ -1094,7 +1250,7 @@
       "avg_visit_minutes": 20,
       "popularity": 55,
       "sitelinks": 20,
-      "pageviews": 19771
+      "pageviews": 18456
     },
     {
       "wikidata_id": "Q369075",
@@ -1119,8 +1275,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 49,
-      "sitelinks": 36,
-      "pageviews": 11362
+      "sitelinks": 37,
+      "pageviews": 11273
     },
     {
       "wikidata_id": "Q370350",
@@ -1145,8 +1301,8 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 62,
-      "sitelinks": 22,
-      "pageviews": 37003
+      "sitelinks": 23,
+      "pageviews": 35780
     },
     {
       "wikidata_id": "Q371921",
@@ -1172,7 +1328,7 @@
       "avg_visit_minutes": 30,
       "popularity": 65,
       "sitelinks": 33,
-      "pageviews": 53234
+      "pageviews": 49731
     },
     {
       "wikidata_id": "Q380530",
@@ -1198,7 +1354,7 @@
       "avg_visit_minutes": 20,
       "popularity": 55,
       "sitelinks": 35,
-      "pageviews": 20527
+      "pageviews": 19481
     },
     {
       "wikidata_id": "Q385910",
@@ -1224,7 +1380,7 @@
       "avg_visit_minutes": 30,
       "popularity": 61,
       "sitelinks": 28,
-      "pageviews": 34875
+      "pageviews": 32664
     },
     {
       "wikidata_id": "Q408623",
@@ -1250,7 +1406,7 @@
       "avg_visit_minutes": 20,
       "popularity": 75,
       "sitelinks": 43,
-      "pageviews": 133265
+      "pageviews": 125497
     },
     {
       "wikidata_id": "Q426372",
@@ -1276,7 +1432,7 @@
       "avg_visit_minutes": 20,
       "popularity": 60,
       "sitelinks": 31,
-      "pageviews": 32890
+      "pageviews": 30703
     },
     {
       "wikidata_id": "Q430792",
@@ -1300,9 +1456,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
+      "popularity": 64,
       "sitelinks": 30,
-      "pageviews": 43525
+      "pageviews": 41807
     },
     {
       "wikidata_id": "Q431062",
@@ -1326,9 +1482,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 57,
       "sitelinks": 22,
-      "pageviews": 25518
+      "pageviews": 23440
     },
     {
       "wikidata_id": "Q463400",
@@ -1354,7 +1510,7 @@
       "avg_visit_minutes": 20,
       "popularity": 73,
       "sitelinks": 47,
-      "pageviews": 105616
+      "pageviews": 98455
     },
     {
       "wikidata_id": "Q465762",
@@ -1367,7 +1523,7 @@
       "lat": 41.8920528,
       "lng": 12.5003111,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Laoco%C3%B6n_and_his_sons_group.jpg/960px-Laoco%C3%B6n_and_his_sons_group.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC0",
       "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Laoco%C3%B6n_and_his_sons_group.jpg",
@@ -1378,35 +1534,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 79,
+      "popularity": 80,
       "sitelinks": 47,
-      "pageviews": 197012
-    },
-    {
-      "wikidata_id": "Q475012",
-      "osm_id": "node/1791417716",
-      "name_en": "Amphitheatrum Castrense",
-      "name_pt": "Anfiteatro Castrense",
-      "description_en": "Roman amphitheatre in Rome, Italy",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 41.8875,
-      "lng": 12.515,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Esquilino_-_Anfiteatro_Castrense_1000921.JPG/960px-Esquilino_-_Anfiteatro_Castrense_1000921.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Lalupa",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Esquilino_-_Anfiteatro_Castrense_1000921.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Amphitheatrum Castrense",
-      "wikipedia_pt": "Anfiteatro Castrense",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 39,
-      "sitelinks": 16,
-      "pageviews": 4703
+      "pageviews": 191166
     },
     {
       "wikidata_id": "Q478642",
@@ -1432,7 +1562,7 @@
       "avg_visit_minutes": 20,
       "popularity": 60,
       "sitelinks": 29,
-      "pageviews": 31462
+      "pageviews": 29002
     },
     {
       "wikidata_id": "Q486382",
@@ -1458,7 +1588,7 @@
       "avg_visit_minutes": 90,
       "popularity": 83,
       "sitelinks": 58,
-      "pageviews": 262638
+      "pageviews": 249371
     },
     {
       "wikidata_id": "Q498557",
@@ -1482,9 +1612,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 58,
       "sitelinks": 17,
-      "pageviews": 24944
+      "pageviews": 24193
     },
     {
       "wikidata_id": "Q502098",
@@ -1508,9 +1638,9 @@
       "opening_hours": "Tu-Su 10:00-19:15",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 73,
+      "popularity": 74,
       "sitelinks": 43,
-      "pageviews": 112422
+      "pageviews": 106608
     },
     {
       "wikidata_id": "Q506234",
@@ -1534,9 +1664,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 80,
+      "popularity": 81,
       "sitelinks": 43,
-      "pageviews": 205840
+      "pageviews": 206419
     },
     {
       "wikidata_id": "Q517374",
@@ -1560,9 +1690,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 41,
+      "popularity": 42,
       "sitelinks": 20,
-      "pageviews": 5326
+      "pageviews": 5459
     },
     {
       "wikidata_id": "Q518832",
@@ -1588,7 +1718,33 @@
       "avg_visit_minutes": 20,
       "popularity": 53,
       "sitelinks": 27,
-      "pageviews": 16154
+      "pageviews": 15731
+    },
+    {
+      "wikidata_id": "Q523026",
+      "osm_id": null,
+      "name_en": "historic centre of Rome",
+      "name_pt": null,
+      "description_en": "world heritage site",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 41.899,
+      "lng": 12.47,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/20140803_Rome_View_from_Janiculum_0286.jpg/960px-20140803_Rome_View_from_Janiculum_0286.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Jakub Hałun",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:20140803_Rome_View_from_Janiculum_0286.jpg",
+      "is_unesco": true,
+      "website": null,
+      "wikipedia_en": "Historic district of Rome",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 41,
+      "sitelinks": 21,
+      "pageviews": 5091
     },
     {
       "wikidata_id": "Q529806",
@@ -1614,33 +1770,7 @@
       "avg_visit_minutes": 75,
       "popularity": 51,
       "sitelinks": 20,
-      "pageviews": 13438
-    },
-    {
-      "wikidata_id": "Q531989",
-      "osm_id": "node/9362375705",
-      "name_en": "Angel of Grief",
-      "name_pt": "Angel of Grief",
-      "description_en": "sculpture",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 41.876072,
-      "lng": 12.479535,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Emelyn_Story_Tomba_%28Cimitero_Acattolico_Roma%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_author": "LuciusCommons",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Emelyn_Story_Tomba_(Cimitero_Acattolico_Roma).jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Angel of Grief",
-      "wikipedia_pt": "Angel of Grief",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 61,
-      "sitelinks": 15,
-      "pageviews": 33953
+      "pageviews": 12499
     },
     {
       "wikidata_id": "Q542070",
@@ -1666,7 +1796,33 @@
       "avg_visit_minutes": 30,
       "popularity": 64,
       "sitelinks": 42,
-      "pageviews": 47385
+      "pageviews": 44773
+    },
+    {
+      "wikidata_id": "Q545404",
+      "osm_id": null,
+      "name_en": "Tiber Island",
+      "name_pt": "Ilha Tiberina",
+      "description_en": "island of the Tiber river in the center of Rome",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.8908333,
+      "lng": 12.4772222,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Isola_Tiberina_2014.JPG/960px-Isola_Tiberina_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Livioandronico2013",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Isola_Tiberina_2014.JPG",
+      "is_unesco": false,
+      "website": "https://www.isolatiberina.org",
+      "wikipedia_en": "Tiber Island",
+      "wikipedia_pt": "Ilha Tiberina",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 59,
+      "sitelinks": 35,
+      "pageviews": 27342
     },
     {
       "wikidata_id": "Q546141",
@@ -1690,9 +1846,9 @@
       "opening_hours": "07:00-12:45,16:00-18:45",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 56,
       "sitelinks": 18,
-      "pageviews": 20154
+      "pageviews": 21502
     },
     {
       "wikidata_id": "Q546419",
@@ -1713,12 +1869,12 @@
       "website": "https://www.catacombe.org/",
       "wikipedia_en": "Catacombs of San Sebastiano",
       "wikipedia_pt": "Catacumbas de São Sebastião",
-      "opening_hours": "9:30-17:30",
+      "opening_hours": "09:30-17:30",
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 51,
       "sitelinks": 16,
-      "pageviews": 13614
+      "pageviews": 12772
     },
     {
       "wikidata_id": "Q548608",
@@ -1744,7 +1900,7 @@
       "avg_visit_minutes": 20,
       "popularity": 41,
       "sitelinks": 23,
-      "pageviews": 5411
+      "pageviews": 4991
     },
     {
       "wikidata_id": "Q549998",
@@ -1770,7 +1926,7 @@
       "avg_visit_minutes": 20,
       "popularity": 49,
       "sitelinks": 32,
-      "pageviews": 11283
+      "pageviews": 10588
     },
     {
       "wikidata_id": "Q550215",
@@ -1795,8 +1951,8 @@
       "fee": null,
       "avg_visit_minutes": 45,
       "popularity": 53,
-      "sitelinks": 25,
-      "pageviews": 16220
+      "sitelinks": 26,
+      "pageviews": 15397
     },
     {
       "wikidata_id": "Q568194",
@@ -1822,7 +1978,7 @@
       "avg_visit_minutes": 20,
       "popularity": 54,
       "sitelinks": 16,
-      "pageviews": 17916
+      "pageviews": 16795
     },
     {
       "wikidata_id": "Q568342",
@@ -1848,7 +2004,7 @@
       "avg_visit_minutes": 20,
       "popularity": 52,
       "sitelinks": 34,
-      "pageviews": 15547
+      "pageviews": 14470
     },
     {
       "wikidata_id": "Q569253",
@@ -1873,8 +2029,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 64,
-      "sitelinks": 32,
-      "pageviews": 45211
+      "sitelinks": 33,
+      "pageviews": 43017
     },
     {
       "wikidata_id": "Q571088",
@@ -1898,9 +2054,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 19,
-      "pageviews": 6724
+      "pageviews": 6582
     },
     {
       "wikidata_id": "Q576929",
@@ -1924,9 +2080,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 61,
       "sitelinks": 28,
-      "pageviews": 33479
+      "pageviews": 31597
     },
     {
       "wikidata_id": "Q580555",
@@ -1947,12 +2103,12 @@
       "website": null,
       "wikipedia_en": "Arch of Janus",
       "wikipedia_pt": "Arco de Jano",
-      "opening_hours": "Sa 10:00-14:00; 2022 Mar: Su[-1] 16:00-20:00",
+      "opening_hours": "Sa 10:00-14:00",
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 45,
       "sitelinks": 23,
-      "pageviews": 7626
+      "pageviews": 7714
     },
     {
       "wikidata_id": "Q586329",
@@ -1978,7 +2134,7 @@
       "avg_visit_minutes": 20,
       "popularity": 45,
       "sitelinks": 22,
-      "pageviews": 8271
+      "pageviews": 7633
     },
     {
       "wikidata_id": "Q586468",
@@ -2004,7 +2160,7 @@
       "avg_visit_minutes": 20,
       "popularity": 69,
       "sitelinks": 32,
-      "pageviews": 74837
+      "pageviews": 69718
     },
     {
       "wikidata_id": "Q588377",
@@ -2028,9 +2184,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 27,
-      "pageviews": 9606
+      "pageviews": 9469
     },
     {
       "wikidata_id": "Q592244",
@@ -2056,7 +2212,7 @@
       "avg_visit_minutes": 30,
       "popularity": 61,
       "sitelinks": 35,
-      "pageviews": 35514
+      "pageviews": 33473
     },
     {
       "wikidata_id": "Q599035",
@@ -2080,20 +2236,20 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 54,
       "sitelinks": 27,
-      "pageviews": 15548
+      "pageviews": 16534
     },
     {
       "wikidata_id": "Q599302",
       "osm_id": null,
       "name_en": "Column of Antoninus Pius",
       "name_pt": "Coluna de Antonino Pio",
-      "description_en": "Honorific column devoted to Roman emperor Antoninus Pius",
+      "description_en": "honorific column devoted to Roman emperor Antoninus Pius",
       "description_pt": null,
       "category": "monument",
-      "lat": 41.9016667,
-      "lng": 12.4761111,
+      "lat": 41.9015504,
+      "lng": 12.4774211,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Musei_vaticani_-_base_colonna_antonina_01106.JPG/960px-Musei_vaticani_-_base_colonna_antonina_01106.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "Lalupa",
       "image_license": "CC BY-SA 3.0",
@@ -2108,7 +2264,7 @@
       "avg_visit_minutes": 20,
       "popularity": 44,
       "sitelinks": 21,
-      "pageviews": 7080
+      "pageviews": 6620
     },
     {
       "wikidata_id": "Q605721",
@@ -2132,9 +2288,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 75,
+      "popularity": 45,
       "sitelinks": 20,
-      "pageviews": 131518
+      "pageviews": 7634
     },
     {
       "wikidata_id": "Q609293",
@@ -2158,9 +2314,9 @@
       "opening_hours": "Mo-Su 09:30-17:50",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 58,
+      "popularity": 59,
       "sitelinks": 29,
-      "pageviews": 27754
+      "pageviews": 26262
     },
     {
       "wikidata_id": "Q616271",
@@ -2186,7 +2342,7 @@
       "avg_visit_minutes": 30,
       "popularity": 54,
       "sitelinks": 28,
-      "pageviews": 18095
+      "pageviews": 16879
     },
     {
       "wikidata_id": "Q619135",
@@ -2210,9 +2366,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 67,
       "sitelinks": 37,
-      "pageviews": 64993
+      "pageviews": 59637
     },
     {
       "wikidata_id": "Q622438",
@@ -2238,33 +2394,7 @@
       "avg_visit_minutes": 75,
       "popularity": 73,
       "sitelinks": 37,
-      "pageviews": 109895
-    },
-    {
-      "wikidata_id": "Q622909",
-      "osm_id": "relation/11077947",
-      "name_en": "Aqua Alexandrina",
-      "name_pt": "Água Alexandrina",
-      "description_en": "Roman aqueduct in the city of Rome",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 41.90817,
-      "lng": 12.504491,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Aqua_Alexandrina_02.jpg/960px-Aqua_Alexandrina_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Chris 73",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Aqua_Alexandrina_02.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Aqua Alexandrina",
-      "wikipedia_pt": "Água Alexandrina",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 40,
-      "sitelinks": 19,
-      "pageviews": 4775
+      "pageviews": 102557
     },
     {
       "wikidata_id": "Q622930",
@@ -2290,7 +2420,7 @@
       "avg_visit_minutes": 20,
       "popularity": 56,
       "sitelinks": 25,
-      "pageviews": 22442
+      "pageviews": 21339
     },
     {
       "wikidata_id": "Q622943",
@@ -2314,9 +2444,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 49,
       "sitelinks": 22,
-      "pageviews": 10586
+      "pageviews": 10342
     },
     {
       "wikidata_id": "Q622956",
@@ -2342,7 +2472,7 @@
       "avg_visit_minutes": 20,
       "popularity": 44,
       "sitelinks": 16,
-      "pageviews": 7099
+      "pageviews": 6614
     },
     {
       "wikidata_id": "Q623612",
@@ -2368,7 +2498,7 @@
       "avg_visit_minutes": 90,
       "popularity": 70,
       "sitelinks": 41,
-      "pageviews": 78531
+      "pageviews": 75497
     },
     {
       "wikidata_id": "Q625149",
@@ -2394,33 +2524,7 @@
       "avg_visit_minutes": 90,
       "popularity": 73,
       "sitelinks": 48,
-      "pageviews": 103242
-    },
-    {
-      "wikidata_id": "Q625312",
-      "osm_id": "relation/18341565",
-      "name_en": "Villa Gregoriana",
-      "name_pt": "Villa Gregoriana",
-      "description_en": "historic nature park in Tivoli, Italy",
-      "description_pt": null,
-      "category": "park",
-      "lat": 41.965556,
-      "lng": 12.801389,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Detail_from_the_Villa_Gregoriana%2C_2015-05-19-4.jpg/960px-Detail_from_the_Villa_Gregoriana%2C_2015-05-19-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Self-photographed , photo by Szilas",
-      "image_license": "CC0",
-      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Detail_from_the_Villa_Gregoriana,_2015-05-19-4.jpg",
-      "is_unesco": false,
-      "website": "http://www.visitfai.it/parcovillagregoriana/?lang=eng",
-      "wikipedia_en": "Villa Gregoriana",
-      "wikipedia_pt": "Villa Gregoriana",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 45,
-      "popularity": 42,
-      "sitelinks": 15,
-      "pageviews": 6130
+      "pageviews": 98246
     },
     {
       "wikidata_id": "Q638283",
@@ -2444,9 +2548,9 @@
       "opening_hours": "Mo-Fr 09:30-12:45,14:30-18:30; Sa 09:30-12:15,14:30-18:30; Su 11:30-12:45,14:30-18:30",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 60,
+      "popularity": 61,
       "sitelinks": 35,
-      "pageviews": 32924
+      "pageviews": 31506
     },
     {
       "wikidata_id": "Q640092",
@@ -2472,7 +2576,7 @@
       "avg_visit_minutes": 20,
       "popularity": 50,
       "sitelinks": 29,
-      "pageviews": 12571
+      "pageviews": 11778
     },
     {
       "wikidata_id": "Q645181",
@@ -2498,7 +2602,7 @@
       "avg_visit_minutes": 20,
       "popularity": 63,
       "sitelinks": 24,
-      "pageviews": 43829
+      "pageviews": 40600
     },
     {
       "wikidata_id": "Q647919",
@@ -2524,33 +2628,33 @@
       "avg_visit_minutes": 75,
       "popularity": 48,
       "sitelinks": 20,
-      "pageviews": 10432
+      "pageviews": 10269
     },
     {
-      "wikidata_id": "Q655114",
-      "osm_id": "way/81741055",
-      "name_en": "Church of St. Alphonsus Liguori",
-      "name_pt": "Sant'Alfonso di Liguori all'Esquilino",
-      "description_en": "church",
-      "description_pt": "igreja em Roma, Itália",
-      "category": "church",
-      "lat": 41.895815,
-      "lng": 12.500328,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Sant%27Alfonso_de_Liguori_-_esterno.jpg/960px-Sant%27Alfonso_de_Liguori_-_esterno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Sant'Alfonso de Liguori",
-      "image_license": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Sant%27Alfonso_de_Liguori_-_esterno.jpg",
+      "wikidata_id": "Q648679",
+      "osm_id": null,
+      "name_en": "Lake Nemi",
+      "name_pt": "Lago Nemi",
+      "description_en": "crater lake in Italy situated 25 km southeast of Rome",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.7122222,
+      "lng": 12.7025,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Panoramica_del_Lago_di_Nemi.jpg/960px-Panoramica_del_Lago_di_Nemi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Livioandronico2013",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Panoramica_del_Lago_di_Nemi.jpg",
       "is_unesco": false,
-      "website": "https://www.perpetuosoccorso.it/",
-      "wikipedia_en": "St. Alphonsus Liguori Church, Rome",
-      "wikipedia_pt": "Sant'Alfonso di Liguori all'Esquilino",
-      "opening_hours": "Sep-May Su-Fr 06:45-19:00; Sep-May Sa 06:45-12:00,15:00-19:00; Jun-Aug 06:45-12:00,16:00-19:00",
+      "website": null,
+      "wikipedia_en": "Lake Nemi",
+      "wikipedia_pt": "Lago Nemi",
+      "opening_hours": null,
       "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 41,
-      "sitelinks": 15,
-      "pageviews": 5286
+      "avg_visit_minutes": 90,
+      "popularity": 55,
+      "sitelinks": 38,
+      "pageviews": 19654
     },
     {
       "wikidata_id": "Q655470",
@@ -2576,7 +2680,7 @@
       "avg_visit_minutes": 20,
       "popularity": 71,
       "sitelinks": 36,
-      "pageviews": 85772
+      "pageviews": 82307
     },
     {
       "wikidata_id": "Q658051",
@@ -2600,9 +2704,9 @@
       "opening_hours": "Oct-Mar 08:15-18:00; Apr-Sep 08:15-19:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
+      "popularity": 56,
       "sitelinks": 27,
-      "pageviews": 23575
+      "pageviews": 21581
     },
     {
       "wikidata_id": "Q659138",
@@ -2628,14 +2732,14 @@
       "avg_visit_minutes": 20,
       "popularity": 61,
       "sitelinks": 36,
-      "pageviews": 34297
+      "pageviews": 32248
     },
     {
       "wikidata_id": "Q667124",
       "osm_id": null,
       "name_en": "Augustus of Prima Porta",
       "name_pt": "Augusto de Prima Porta",
-      "description_en": "Ancient Roman sculpture of the emperor Augustus",
+      "description_en": "ancient Roman sculpture of the emperor Augustus",
       "description_pt": null,
       "category": "monument",
       "lat": 41.90646,
@@ -2654,7 +2758,7 @@
       "avg_visit_minutes": 20,
       "popularity": 76,
       "sitelinks": 30,
-      "pageviews": 139205
+      "pageviews": 136534
     },
     {
       "wikidata_id": "Q672752",
@@ -2680,7 +2784,7 @@
       "avg_visit_minutes": 20,
       "popularity": 40,
       "sitelinks": 20,
-      "pageviews": 4927
+      "pageviews": 4868
     },
     {
       "wikidata_id": "Q675513",
@@ -2706,7 +2810,7 @@
       "avg_visit_minutes": 30,
       "popularity": 54,
       "sitelinks": 26,
-      "pageviews": 18618
+      "pageviews": 16522
     },
     {
       "wikidata_id": "Q676074",
@@ -2732,7 +2836,7 @@
       "avg_visit_minutes": 20,
       "popularity": 64,
       "sitelinks": 20,
-      "pageviews": 45141
+      "pageviews": 43928
     },
     {
       "wikidata_id": "Q677935",
@@ -2756,9 +2860,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 63,
       "sitelinks": 40,
-      "pageviews": 39938
+      "pageviews": 37980
     },
     {
       "wikidata_id": "Q678313",
@@ -2782,9 +2886,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 67,
-      "sitelinks": 35,
-      "pageviews": 59520
+      "popularity": 66,
+      "sitelinks": 36,
+      "pageviews": 53237
     },
     {
       "wikidata_id": "Q679665",
@@ -2810,7 +2914,7 @@
       "avg_visit_minutes": 20,
       "popularity": 52,
       "sitelinks": 17,
-      "pageviews": 15507
+      "pageviews": 14680
     },
     {
       "wikidata_id": "Q680971",
@@ -2834,9 +2938,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 19,
-      "pageviews": 6859
+      "pageviews": 6539
     },
     {
       "wikidata_id": "Q685940",
@@ -2860,9 +2964,9 @@
       "opening_hours": "07:30-19:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 63,
+      "popularity": 62,
       "sitelinks": 35,
-      "pageviews": 42019
+      "pageviews": 36618
     },
     {
       "wikidata_id": "Q686911",
@@ -2886,9 +2990,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 46,
       "sitelinks": 26,
-      "pageviews": 9619
+      "pageviews": 8133
+    },
+    {
+      "wikidata_id": "Q692719",
+      "osm_id": null,
+      "name_en": "Monte Mario",
+      "name_pt": "Monte Mário",
+      "description_en": "hill in Rome",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.925,
+      "lng": 12.4516667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Roma-monte_mario.jpg/960px-Roma-monte_mario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": null,
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Roma-monte_mario.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Monte Mario",
+      "wikipedia_pt": "Monte Mário",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 47,
+      "sitelinks": 21,
+      "pageviews": 8894
     },
     {
       "wikidata_id": "Q719794",
@@ -2912,9 +3042,9 @@
       "opening_hours": "Oct-Jun Mo-Fr 07:30-12:30,16:30-19:30; Oct-Jun Sa 07:30-12:30,16:30-20:00; Oct-Jun Su 08:30-13:30,16:30-20:00; Jul-Sep Mo-Fr 07:30-12:00,17:00-19:30; Jul-Sep Sa 07:30-12:00,17:00-20:00; Jul-Sep Su 08:30-12:00,17:00-20:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 69,
-      "sitelinks": 40,
-      "pageviews": 70898
+      "popularity": 68,
+      "sitelinks": 42,
+      "pageviews": 64316
     },
     {
       "wikidata_id": "Q723887",
@@ -2938,9 +3068,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 78,
+      "popularity": 79,
       "sitelinks": 43,
-      "pageviews": 176544
+      "pageviews": 176387
     },
     {
       "wikidata_id": "Q725404",
@@ -2952,11 +3082,11 @@
       "category": "museum",
       "lat": 41.8763889,
       "lng": 12.4808333,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Piramide_Cestia.jpg/960px-Piramide_Cestia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Livioandronico2013",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Piramide_Cestia.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pyramide_564.jpg/960px-Pyramide_564.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Tyrhénienne",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pyramide_564.jpg",
       "is_unesco": false,
       "website": "https://www.coopculture.it/heritage.cfm?id=59#",
       "wikipedia_en": "Pyramid of Cestius",
@@ -2966,7 +3096,7 @@
       "avg_visit_minutes": 90,
       "popularity": 69,
       "sitelinks": 35,
-      "pageviews": 76998
+      "pageviews": 68684
     },
     {
       "wikidata_id": "Q729490",
@@ -2991,8 +3121,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 71,
-      "sitelinks": 33,
-      "pageviews": 86003
+      "sitelinks": 34,
+      "pageviews": 81742
     },
     {
       "wikidata_id": "Q731284",
@@ -3018,7 +3148,7 @@
       "avg_visit_minutes": 20,
       "popularity": 47,
       "sitelinks": 25,
-      "pageviews": 9707
+      "pageviews": 9135
     },
     {
       "wikidata_id": "Q733890",
@@ -3043,8 +3173,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 58,
-      "sitelinks": 26,
-      "pageviews": 27375
+      "sitelinks": 27,
+      "pageviews": 24188
     },
     {
       "wikidata_id": "Q733893",
@@ -3070,7 +3200,7 @@
       "avg_visit_minutes": 20,
       "popularity": 69,
       "sitelinks": 28,
-      "pageviews": 71815
+      "pageviews": 68227
     },
     {
       "wikidata_id": "Q734903",
@@ -3096,7 +3226,7 @@
       "avg_visit_minutes": 20,
       "popularity": 40,
       "sitelinks": 24,
-      "pageviews": 5136
+      "pageviews": 4671
     },
     {
       "wikidata_id": "Q738214",
@@ -3121,8 +3251,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 56,
-      "sitelinks": 36,
-      "pageviews": 22115
+      "sitelinks": 37,
+      "pageviews": 20321
     },
     {
       "wikidata_id": "Q741051",
@@ -3147,8 +3277,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 72,
-      "sitelinks": 34,
-      "pageviews": 101768
+      "sitelinks": 35,
+      "pageviews": 94111
     },
     {
       "wikidata_id": "Q746063",
@@ -3166,7 +3296,7 @@
       "image_license_url": null,
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Villa_d%27Este_01.jpg",
       "is_unesco": true,
-      "website": "http://www.villadestetivoli.info",
+      "website": "https://villae.cultura.gov.it/",
       "wikipedia_en": "Villa d'Este",
       "wikipedia_pt": "Villa d'Este",
       "opening_hours": null,
@@ -3174,7 +3304,7 @@
       "avg_visit_minutes": 90,
       "popularity": 67,
       "sitelinks": 47,
-      "pageviews": 63343
+      "pageviews": 57951
     },
     {
       "wikidata_id": "Q746102",
@@ -3200,7 +3330,7 @@
       "avg_visit_minutes": 20,
       "popularity": 67,
       "sitelinks": 37,
-      "pageviews": 59667
+      "pageviews": 58909
     },
     {
       "wikidata_id": "Q746721",
@@ -3224,9 +3354,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 62,
       "sitelinks": 36,
-      "pageviews": 36608
+      "pageviews": 35376
     },
     {
       "wikidata_id": "Q748459",
@@ -3250,9 +3380,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 44,
       "sitelinks": 18,
-      "pageviews": 7565
+      "pageviews": 7070
     },
     {
       "wikidata_id": "Q751318",
@@ -3278,7 +3408,7 @@
       "avg_visit_minutes": 90,
       "popularity": 50,
       "sitelinks": 27,
-      "pageviews": 12678
+      "pageviews": 11774
     },
     {
       "wikidata_id": "Q752555",
@@ -3304,7 +3434,7 @@
       "avg_visit_minutes": 20,
       "popularity": 54,
       "sitelinks": 33,
-      "pageviews": 18025
+      "pageviews": 17364
     },
     {
       "wikidata_id": "Q753791",
@@ -3328,9 +3458,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
+      "popularity": 64,
       "sitelinks": 40,
-      "pageviews": 44201
+      "pageviews": 42138
     },
     {
       "wikidata_id": "Q755454",
@@ -3356,7 +3486,7 @@
       "avg_visit_minutes": 20,
       "popularity": 43,
       "sitelinks": 19,
-      "pageviews": 6789
+      "pageviews": 5997
     },
     {
       "wikidata_id": "Q766487",
@@ -3380,9 +3510,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 24,
-      "pageviews": 50981
+      "pageviews": 51466
     },
     {
       "wikidata_id": "Q770797",
@@ -3408,7 +3538,7 @@
       "avg_visit_minutes": 20,
       "popularity": 54,
       "sitelinks": 33,
-      "pageviews": 18769
+      "pageviews": 17306
     },
     {
       "wikidata_id": "Q770847",
@@ -3432,9 +3562,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 75,
+      "popularity": 76,
       "sitelinks": 40,
-      "pageviews": 133038
+      "pageviews": 130425
     },
     {
       "wikidata_id": "Q774654",
@@ -3458,9 +3588,9 @@
       "opening_hours": "Oct-Feb 07:00-18:00; Apr-Aug 07:00-21:00; Mar 07:00-20:00; Sep 07:00-20:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 55,
+      "popularity": 54,
       "sitelinks": 17,
-      "pageviews": 19283
+      "pageviews": 17949
     },
     {
       "wikidata_id": "Q781417",
@@ -3486,7 +3616,7 @@
       "avg_visit_minutes": 75,
       "popularity": 58,
       "sitelinks": 25,
-      "pageviews": 25771
+      "pageviews": 24800
     },
     {
       "wikidata_id": "Q781595",
@@ -3510,9 +3640,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 63,
       "sitelinks": 26,
-      "pageviews": 39025
+      "pageviews": 38103
     },
     {
       "wikidata_id": "Q786489",
@@ -3536,9 +3666,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 52,
       "sitelinks": 24,
-      "pageviews": 15916
+      "pageviews": 14909
     },
     {
       "wikidata_id": "Q823685",
@@ -3563,8 +3693,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 66,
-      "sitelinks": 35,
-      "pageviews": 55620
+      "sitelinks": 36,
+      "pageviews": 51915
     },
     {
       "wikidata_id": "Q824997",
@@ -3590,7 +3720,7 @@
       "avg_visit_minutes": 20,
       "popularity": 67,
       "sitelinks": 39,
-      "pageviews": 61571
+      "pageviews": 57005
     },
     {
       "wikidata_id": "Q826635",
@@ -3615,8 +3745,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 57,
-      "sitelinks": 15,
-      "pageviews": 24124
+      "sitelinks": 16,
+      "pageviews": 21768
     },
     {
       "wikidata_id": "Q828143",
@@ -3640,9 +3770,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 48,
       "sitelinks": 28,
-      "pageviews": 11122
+      "pageviews": 10246
     },
     {
       "wikidata_id": "Q831361",
@@ -3668,7 +3798,7 @@
       "avg_visit_minutes": 30,
       "popularity": 52,
       "sitelinks": 26,
-      "pageviews": 15202
+      "pageviews": 14517
     },
     {
       "wikidata_id": "Q831467",
@@ -3694,7 +3824,7 @@
       "avg_visit_minutes": 20,
       "popularity": 40,
       "sitelinks": 19,
-      "pageviews": 4978
+      "pageviews": 4673
     },
     {
       "wikidata_id": "Q836108",
@@ -3712,7 +3842,7 @@
       "image_license_url": "https://creativecommons.org/licenses/by/2.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Baths_of_Diocletian-Antmoose1.jpg",
       "is_unesco": false,
-      "website": null,
+      "website": "https://museonazionaleromano.it/terme-di-diocleziano/",
       "wikipedia_en": "Baths of Diocletian",
       "wikipedia_pt": "Termas de Diocleciano",
       "opening_hours": null,
@@ -3720,7 +3850,7 @@
       "avg_visit_minutes": 20,
       "popularity": 65,
       "sitelinks": 32,
-      "pageviews": 50150
+      "pageviews": 46718
     },
     {
       "wikidata_id": "Q841388",
@@ -3746,14 +3876,14 @@
       "avg_visit_minutes": 20,
       "popularity": 61,
       "sitelinks": 26,
-      "pageviews": 34864
+      "pageviews": 34492
     },
     {
       "wikidata_id": "Q841506",
       "osm_id": "node/1440405490",
       "name_en": "Galleria Borghese",
       "name_pt": "Galleria Borghese",
-      "description_en": "Art museum in Rome, Italy",
+      "description_en": "art museum in Rome, Italy",
       "description_pt": null,
       "category": "museum",
       "lat": 41.91421,
@@ -3772,7 +3902,7 @@
       "avg_visit_minutes": 90,
       "popularity": 71,
       "sitelinks": 47,
-      "pageviews": 89966
+      "pageviews": 84761
     },
     {
       "wikidata_id": "Q846559",
@@ -3798,7 +3928,7 @@
       "avg_visit_minutes": 30,
       "popularity": 42,
       "sitelinks": 23,
-      "pageviews": 5875
+      "pageviews": 5356
     },
     {
       "wikidata_id": "Q848386",
@@ -3824,7 +3954,7 @@
       "avg_visit_minutes": 75,
       "popularity": 59,
       "sitelinks": 38,
-      "pageviews": 30474
+      "pageviews": 28219
     },
     {
       "wikidata_id": "Q848394",
@@ -3850,7 +3980,7 @@
       "avg_visit_minutes": 75,
       "popularity": 69,
       "sitelinks": 39,
-      "pageviews": 74805
+      "pageviews": 70119
     },
     {
       "wikidata_id": "Q849241",
@@ -3876,14 +4006,40 @@
       "avg_visit_minutes": 20,
       "popularity": 57,
       "sitelinks": 33,
-      "pageviews": 23338
+      "pageviews": 22267
+    },
+    {
+      "wikidata_id": "Q849448",
+      "osm_id": "way/15800929",
+      "name_en": "Lake Albano",
+      "name_pt": "Lago Albano",
+      "description_en": "lake south of Rome, Italy",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.7474,
+      "lng": 12.669,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lago_Albano_%E2%80%A2_Lake_Albano_%2846805866261%29.jpg/960px-Lago_Albano_%E2%80%A2_Lake_Albano_%2846805866261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Sonse",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lago_Albano_%E2%80%A2_Lake_Albano_(46805866261).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Lake Albano",
+      "wikipedia_pt": "Lago Albano",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 57,
+      "sitelinks": 37,
+      "pageviews": 23057
     },
     {
       "wikidata_id": "Q856968",
       "osm_id": "relation/1841081",
       "name_en": "Forum of Caesar",
       "name_pt": "Fórum de César",
-      "description_en": "The Forum of Caesar, also known by the Latin Forum Iulium or Forum Julium, Forum Caesaris, was a forum built by Julius Caesar near the Forum Romanum in Rome in 46 BC.",
+      "description_en": "Forum of Caesar, also known by the Latin Forum Iulium or Forum Julium, Forum Caesaris, was a forum built by Julius Caesar near the Forum Romanum in Rome in 46 BC.",
       "description_pt": null,
       "category": "landmark",
       "lat": 41.894008,
@@ -3902,7 +4058,7 @@
       "avg_visit_minutes": 20,
       "popularity": 51,
       "sitelinks": 31,
-      "pageviews": 13224
+      "pageviews": 12499
     },
     {
       "wikidata_id": "Q863593",
@@ -3928,7 +4084,7 @@
       "avg_visit_minutes": 30,
       "popularity": 62,
       "sitelinks": 36,
-      "pageviews": 37475
+      "pageviews": 35910
     },
     {
       "wikidata_id": "Q867329",
@@ -3953,8 +4109,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 61,
-      "sitelinks": 34,
-      "pageviews": 34073
+      "sitelinks": 36,
+      "pageviews": 31516
     },
     {
       "wikidata_id": "Q869513",
@@ -3980,7 +4136,7 @@
       "avg_visit_minutes": 30,
       "popularity": 61,
       "sitelinks": 35,
-      "pageviews": 35228
+      "pageviews": 32266
     },
     {
       "wikidata_id": "Q870476",
@@ -4004,9 +4160,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 62,
       "sitelinks": 37,
-      "pageviews": 36689
+      "pageviews": 34686
     },
     {
       "wikidata_id": "Q874832",
@@ -4030,9 +4186,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 61,
       "sitelinks": 38,
-      "pageviews": 39377
+      "pageviews": 33816
     },
     {
       "wikidata_id": "Q907387",
@@ -4056,9 +4212,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 64,
       "sitelinks": 33,
-      "pageviews": 39856
+      "pageviews": 44429
     },
     {
       "wikidata_id": "Q908472",
@@ -4082,9 +4238,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 51,
+      "popularity": 50,
       "sitelinks": 16,
-      "pageviews": 13215
+      "pageviews": 12052
     },
     {
       "wikidata_id": "Q916963",
@@ -4108,9 +4264,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 53,
       "sitelinks": 22,
-      "pageviews": 17686
+      "pageviews": 15138
     },
     {
       "wikidata_id": "Q919456",
@@ -4134,9 +4290,9 @@
       "opening_hours": "Mar Su[-1]-Oct Su[-1] -1 day: Tu-Su 10:00-13:00,15:30-18:30; Oct Su[-1]-Mar Su[-1] -1 day: Tu-Su 10:00-13:00,14:00-17:00; Dec 25,Jan 01 off; easter off; 2025 Jan 06-20 off",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 49,
       "sitelinks": 24,
-      "pageviews": 12660
+      "pageviews": 11249
     },
     {
       "wikidata_id": "Q927222",
@@ -4160,9 +4316,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 42,
       "sitelinks": 17,
-      "pageviews": 6658
+      "pageviews": 5732
     },
     {
       "wikidata_id": "Q936296",
@@ -4187,8 +4343,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 45,
-      "sitelinks": 20,
-      "pageviews": 8173
+      "sitelinks": 21,
+      "pageviews": 7541
     },
     {
       "wikidata_id": "Q944688",
@@ -4214,7 +4370,7 @@
       "avg_visit_minutes": 20,
       "popularity": 52,
       "sitelinks": 25,
-      "pageviews": 15432
+      "pageviews": 14664
     },
     {
       "wikidata_id": "Q944814",
@@ -4238,9 +4394,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 71,
-      "sitelinks": 34,
-      "pageviews": 91866
+      "popularity": 72,
+      "sitelinks": 35,
+      "pageviews": 88411
     },
     {
       "wikidata_id": "Q945850",
@@ -4264,14 +4420,14 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 71,
+      "popularity": 72,
       "sitelinks": 28,
-      "pageviews": 89478
+      "pageviews": 89372
     },
     {
       "wikidata_id": "Q947037",
       "osm_id": "way/1371637706",
-      "name_en": "piazza Barberini",
+      "name_en": "Piazza Barberini",
       "name_pt": "Piazza Barberini",
       "description_en": "square in Rome, Italy",
       "description_pt": null,
@@ -4292,7 +4448,7 @@
       "avg_visit_minutes": 20,
       "popularity": 44,
       "sitelinks": 27,
-      "pageviews": 7499
+      "pageviews": 6752
     },
     {
       "wikidata_id": "Q958448",
@@ -4317,8 +4473,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 47,
-      "sitelinks": 23,
-      "pageviews": 9740
+      "sitelinks": 24,
+      "pageviews": 9139
     },
     {
       "wikidata_id": "Q963671",
@@ -4344,7 +4500,7 @@
       "avg_visit_minutes": 20,
       "popularity": 57,
       "sitelinks": 19,
-      "pageviews": 24333
+      "pageviews": 23363
     },
     {
       "wikidata_id": "Q972881",
@@ -4370,7 +4526,7 @@
       "avg_visit_minutes": 30,
       "popularity": 43,
       "sitelinks": 20,
-      "pageviews": 6646
+      "pageviews": 6118
     },
     {
       "wikidata_id": "Q983774",
@@ -4382,11 +4538,11 @@
       "category": "monument",
       "lat": 41.9043611,
       "lng": 12.4944167,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Fontana_dell%27Acqua_Felice_%28Rome%29.jpg/960px-Fontana_dell%27Acqua_Felice_%28Rome%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Architas",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Fontana_del_Mos%C3%A8.jpg/960px-Fontana_del_Mos%C3%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Carlo Dani",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Fontana_dell%27Acqua_Felice_(Rome).jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Fontana_del_Mos%C3%A8.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Fontana dell'Acqua Felice",
@@ -4396,7 +4552,7 @@
       "avg_visit_minutes": 20,
       "popularity": 46,
       "sitelinks": 24,
-      "pageviews": 8468
+      "pageviews": 7908
     },
     {
       "wikidata_id": "Q1012797",
@@ -4421,8 +4577,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 74,
-      "sitelinks": 50,
-      "pageviews": 114683
+      "sitelinks": 49,
+      "pageviews": 112064
     },
     {
       "wikidata_id": "Q1027069",
@@ -4443,12 +4599,12 @@
       "website": "https://www.catacombesancallisto.it/",
       "wikipedia_en": "Catacomb of Callixtus",
       "wikipedia_pt": "Catacumbas de Calisto",
-      "opening_hours": "Th-Tu,PH 09:00-12:00,14:00-17:00; Jan 01 off; easter off; Dec 25 off, 2025 Jan 15-2025 Feb 12 off",
+      "opening_hours": "Th-Tu,PH 09:00-12:00,14:00-17:00; Jan 01 off; easter off; Dec 25 off",
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 63,
-      "sitelinks": 24,
-      "pageviews": 43102
+      "sitelinks": 25,
+      "pageviews": 40140
     },
     {
       "wikidata_id": "Q1034868",
@@ -4474,7 +4630,7 @@
       "avg_visit_minutes": 30,
       "popularity": 53,
       "sitelinks": 17,
-      "pageviews": 17267
+      "pageviews": 16197
     },
     {
       "wikidata_id": "Q1035634",
@@ -4500,7 +4656,7 @@
       "avg_visit_minutes": 20,
       "popularity": 71,
       "sitelinks": 25,
-      "pageviews": 86284
+      "pageviews": 86894
     },
     {
       "wikidata_id": "Q1049836",
@@ -4524,9 +4680,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 59,
+      "popularity": 60,
       "sitelinks": 24,
-      "pageviews": 29198
+      "pageviews": 29160
     },
     {
       "wikidata_id": "Q1050350",
@@ -4551,8 +4707,34 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 50,
-      "sitelinks": 31,
-      "pageviews": 12644
+      "sitelinks": 32,
+      "pageviews": 11484
+    },
+    {
+      "wikidata_id": "Q1053000",
+      "osm_id": null,
+      "name_en": "Vatican Hill",
+      "name_pt": "Colina do Vaticano",
+      "description_en": "hill in Rome that is the location of St. Peter's Basilica",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 41.9036111,
+      "lng": 12.4502778,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Vatican_hill.jpg/960px-Vatican_hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Workshop of Pieter van Aelst / After Raphael",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Vatican_hill.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Vatican Hill",
+      "wikipedia_pt": "Colina do Vaticano",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 65,
+      "sitelinks": 36,
+      "pageviews": 47953
     },
     {
       "wikidata_id": "Q1058475",
@@ -4578,7 +4760,7 @@
       "avg_visit_minutes": 75,
       "popularity": 47,
       "sitelinks": 18,
-      "pageviews": 9561
+      "pageviews": 8722
     },
     {
       "wikidata_id": "Q1081921",
@@ -4604,7 +4786,7 @@
       "avg_visit_minutes": 30,
       "popularity": 48,
       "sitelinks": 17,
-      "pageviews": 10684
+      "pageviews": 9465
     },
     {
       "wikidata_id": "Q1090910",
@@ -4630,7 +4812,7 @@
       "avg_visit_minutes": 75,
       "popularity": 70,
       "sitelinks": 18,
-      "pageviews": 79611
+      "pageviews": 73057
     },
     {
       "wikidata_id": "Q1091640",
@@ -4656,7 +4838,7 @@
       "avg_visit_minutes": 30,
       "popularity": 51,
       "sitelinks": 23,
-      "pageviews": 14341
+      "pageviews": 13358
     },
     {
       "wikidata_id": "Q1092967",
@@ -4682,7 +4864,7 @@
       "avg_visit_minutes": 20,
       "popularity": 45,
       "sitelinks": 20,
-      "pageviews": 7760
+      "pageviews": 7514
     },
     {
       "wikidata_id": "Q1107945",
@@ -4708,7 +4890,7 @@
       "avg_visit_minutes": 30,
       "popularity": 43,
       "sitelinks": 20,
-      "pageviews": 6762
+      "pageviews": 6052
     },
     {
       "wikidata_id": "Q1114231",
@@ -4734,7 +4916,7 @@
       "avg_visit_minutes": 20,
       "popularity": 55,
       "sitelinks": 32,
-      "pageviews": 19598
+      "pageviews": 18505
     },
     {
       "wikidata_id": "Q1114895",
@@ -4760,7 +4942,7 @@
       "avg_visit_minutes": 20,
       "popularity": 52,
       "sitelinks": 23,
-      "pageviews": 15051
+      "pageviews": 14650
     },
     {
       "wikidata_id": "Q1123879",
@@ -4786,7 +4968,7 @@
       "avg_visit_minutes": 75,
       "popularity": 63,
       "sitelinks": 32,
-      "pageviews": 42330
+      "pageviews": 41006
     },
     {
       "wikidata_id": "Q1126723",
@@ -4798,11 +4980,11 @@
       "category": "museum",
       "lat": 41.8936111,
       "lng": 12.4675,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Loggia_of_Psyche_%28Villa_Farnesina%2C_Rome%29.jpg/960px-Loggia_of_Psyche_%28Villa_Farnesina%2C_Rome%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Paris Orlando",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%CE%92%CE%AF%CE%BB%CE%B1_%CE%A6%CE%B1%CF%81%CE%BD%CE%B5%CE%B6%CE%AF%CE%BD%CE%B1_2025-10-12_6129.jpg/960px-%CE%92%CE%AF%CE%BB%CE%B1_%CE%A6%CE%B1%CF%81%CE%BD%CE%B5%CE%B6%CE%AF%CE%BD%CE%B1_2025-10-12_6129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "C messier",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Loggia_of_Psyche_(Villa_Farnesina,_Rome).jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:%CE%92%CE%AF%CE%BB%CE%B1_%CE%A6%CE%B1%CF%81%CE%BD%CE%B5%CE%B6%CE%AF%CE%BD%CE%B1_2025-10-12_6129.jpg",
       "is_unesco": false,
       "website": "http://www.villafarnesina.it",
       "wikipedia_en": "Villa Farnesina",
@@ -4810,9 +4992,9 @@
       "opening_hours": "Mo-Sa 09:00-14:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 56,
       "sitelinks": 35,
-      "pageviews": 23948
+      "pageviews": 21365
     },
     {
       "wikidata_id": "Q1127325",
@@ -4838,7 +5020,7 @@
       "avg_visit_minutes": 20,
       "popularity": 57,
       "sitelinks": 36,
-      "pageviews": 23634
+      "pageviews": 23131
     },
     {
       "wikidata_id": "Q1133288",
@@ -4864,7 +5046,7 @@
       "avg_visit_minutes": 20,
       "popularity": 65,
       "sitelinks": 31,
-      "pageviews": 51024
+      "pageviews": 47939
     },
     {
       "wikidata_id": "Q1135392",
@@ -4890,7 +5072,7 @@
       "avg_visit_minutes": 90,
       "popularity": 54,
       "sitelinks": 35,
-      "pageviews": 19054
+      "pageviews": 17083
     },
     {
       "wikidata_id": "Q1136614",
@@ -4916,7 +5098,7 @@
       "avg_visit_minutes": 75,
       "popularity": 60,
       "sitelinks": 34,
-      "pageviews": 32771
+      "pageviews": 30250
     },
     {
       "wikidata_id": "Q1137391",
@@ -4928,11 +5110,11 @@
       "category": "church",
       "lat": 41.889444,
       "lng": 12.469722,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Roma_-_Basilica_di_Santa_Maria_in_Trastevere_20231228-02.jpg/960px-Roma_-_Basilica_di_Santa_Maria_in_Trastevere_20231228-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Pymouss",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Roma_-_Basilica_di_Santa_Maria_in_Trastevere_20231228-02.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/01_Santa_Maria_in_Trastevere_Facade.jpg/960px-01_Santa_Maria_in_Trastevere_Facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "NateBergin",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:01_Santa_Maria_in_Trastevere_Facade.jpg",
       "is_unesco": false,
       "website": "http://www.diocesidiroma.it/phpenti/ente/?ID=2",
       "wikipedia_en": "Santa Maria in Trastevere",
@@ -4940,16 +5122,16 @@
       "opening_hours": "Mo-Su 07:30-20:30",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 33,
-      "pageviews": 53382
+      "pageviews": 50612
     },
     {
       "wikidata_id": "Q1144512",
       "osm_id": null,
       "name_en": "Curia Hostilia",
       "name_pt": "Cúria Hostília",
-      "description_en": "archeological site in Italy",
+      "description_en": "one of the original senate houses or \"curiae\" of the Roman Republic",
       "description_pt": null,
       "category": "landmark",
       "lat": 41.8930556,
@@ -4966,9 +5148,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 54,
       "sitelinks": 26,
-      "pageviews": 15881
+      "pageviews": 17190
     },
     {
       "wikidata_id": "Q1144514",
@@ -4992,9 +5174,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 68,
       "sitelinks": 29,
-      "pageviews": 60262
+      "pageviews": 62338
     },
     {
       "wikidata_id": "Q1187723",
@@ -5019,8 +5201,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 56,
-      "sitelinks": 19,
-      "pageviews": 21443
+      "sitelinks": 20,
+      "pageviews": 20790
     },
     {
       "wikidata_id": "Q1192577",
@@ -5045,8 +5227,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 63,
-      "sitelinks": 27,
-      "pageviews": 43826
+      "sitelinks": 28,
+      "pageviews": 40585
     },
     {
       "wikidata_id": "Q1202365",
@@ -5072,7 +5254,7 @@
       "avg_visit_minutes": 20,
       "popularity": 51,
       "sitelinks": 26,
-      "pageviews": 13985
+      "pageviews": 12440
     },
     {
       "wikidata_id": "Q1203458",
@@ -5098,7 +5280,7 @@
       "avg_visit_minutes": 90,
       "popularity": 60,
       "sitelinks": 26,
-      "pageviews": 31959
+      "pageviews": 30587
     },
     {
       "wikidata_id": "Q1217302",
@@ -5124,7 +5306,7 @@
       "avg_visit_minutes": 20,
       "popularity": 42,
       "sitelinks": 18,
-      "pageviews": 6074
+      "pageviews": 5840
     },
     {
       "wikidata_id": "Q1219688",
@@ -5148,9 +5330,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 44,
       "sitelinks": 16,
-      "pageviews": 7933
+      "pageviews": 7070
     },
     {
       "wikidata_id": "Q1226760",
@@ -5176,7 +5358,7 @@
       "avg_visit_minutes": 30,
       "popularity": 43,
       "sitelinks": 19,
-      "pageviews": 6624
+      "pageviews": 6150
     },
     {
       "wikidata_id": "Q1229008",
@@ -5202,7 +5384,7 @@
       "avg_visit_minutes": 30,
       "popularity": 58,
       "sitelinks": 32,
-      "pageviews": 25746
+      "pageviews": 24176
     },
     {
       "wikidata_id": "Q1229125",
@@ -5226,9 +5408,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 19,
-      "pageviews": 5832
+      "pageviews": 4882
     },
     {
       "wikidata_id": "Q1231749",
@@ -5254,7 +5436,7 @@
       "avg_visit_minutes": 20,
       "popularity": 43,
       "sitelinks": 21,
-      "pageviews": 6295
+      "pageviews": 5930
     },
     {
       "wikidata_id": "Q1232346",
@@ -5280,7 +5462,7 @@
       "avg_visit_minutes": 20,
       "popularity": 43,
       "sitelinks": 19,
-      "pageviews": 6487
+      "pageviews": 6196
     },
     {
       "wikidata_id": "Q1232467",
@@ -5306,7 +5488,7 @@
       "avg_visit_minutes": 20,
       "popularity": 46,
       "sitelinks": 16,
-      "pageviews": 8656
+      "pageviews": 8370
     },
     {
       "wikidata_id": "Q1232473",
@@ -5330,9 +5512,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 54,
       "sitelinks": 20,
-      "pageviews": 19208
+      "pageviews": 17433
     },
     {
       "wikidata_id": "Q1234193",
@@ -5357,8 +5539,8 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 46,
-      "sitelinks": 20,
-      "pageviews": 8699
+      "sitelinks": 21,
+      "pageviews": 8330
     },
     {
       "wikidata_id": "Q1234405",
@@ -5382,9 +5564,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
-      "sitelinks": 24,
-      "pageviews": 49831
+      "popularity": 67,
+      "sitelinks": 25,
+      "pageviews": 55652
     },
     {
       "wikidata_id": "Q1234446",
@@ -5408,9 +5590,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 51,
       "sitelinks": 20,
-      "pageviews": 15593
+      "pageviews": 13568
     },
     {
       "wikidata_id": "Q1235116",
@@ -5435,8 +5617,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 61,
-      "sitelinks": 22,
-      "pageviews": 35937
+      "sitelinks": 23,
+      "pageviews": 34059
     },
     {
       "wikidata_id": "Q1236860",
@@ -5461,8 +5643,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 50,
-      "sitelinks": 20,
-      "pageviews": 13166
+      "sitelinks": 21,
+      "pageviews": 12001
     },
     {
       "wikidata_id": "Q1241207",
@@ -5486,9 +5668,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 52,
       "sitelinks": 27,
-      "pageviews": 14145
+      "pageviews": 13874
     },
     {
       "wikidata_id": "Q1241278",
@@ -5512,9 +5694,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 23,
-      "pageviews": 11586
+      "pageviews": 11376
     },
     {
       "wikidata_id": "Q1258576",
@@ -5540,7 +5722,7 @@
       "avg_visit_minutes": 30,
       "popularity": 55,
       "sitelinks": 28,
-      "pageviews": 19455
+      "pageviews": 18010
     },
     {
       "wikidata_id": "Q1266234",
@@ -5566,7 +5748,7 @@
       "avg_visit_minutes": 30,
       "popularity": 50,
       "sitelinks": 23,
-      "pageviews": 12166
+      "pageviews": 11908
     },
     {
       "wikidata_id": "Q1275123",
@@ -5592,7 +5774,7 @@
       "avg_visit_minutes": 90,
       "popularity": 51,
       "sitelinks": 18,
-      "pageviews": 13696
+      "pageviews": 12856
     },
     {
       "wikidata_id": "Q1289781",
@@ -5618,7 +5800,7 @@
       "avg_visit_minutes": 20,
       "popularity": 66,
       "sitelinks": 20,
-      "pageviews": 58155
+      "pageviews": 52457
     },
     {
       "wikidata_id": "Q1324617",
@@ -5642,9 +5824,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 26,
-      "pageviews": 13148
+      "pageviews": 12649
     },
     {
       "wikidata_id": "Q1333433",
@@ -5669,8 +5851,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 82,
-      "sitelinks": 41,
-      "pageviews": 240530
+      "sitelinks": 42,
+      "pageviews": 234413
     },
     {
       "wikidata_id": "Q1338582",
@@ -5694,9 +5876,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 56,
-      "sitelinks": 26,
-      "pageviews": 21285
+      "popularity": 52,
+      "sitelinks": 27,
+      "pageviews": 14242
     },
     {
       "wikidata_id": "Q1354667",
@@ -5722,7 +5904,7 @@
       "avg_visit_minutes": 30,
       "popularity": 51,
       "sitelinks": 25,
-      "pageviews": 14161
+      "pageviews": 13188
     },
     {
       "wikidata_id": "Q1424095",
@@ -5735,7 +5917,7 @@
       "lat": 41.9008019,
       "lng": 12.4742598,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sant%27Agostino%2C_Rome.jpg/960px-Sant%27Agostino%2C_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC0",
       "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Sant%27Agostino,_Rome.jpg",
@@ -5748,7 +5930,7 @@
       "avg_visit_minutes": 30,
       "popularity": 57,
       "sitelinks": 25,
-      "pageviews": 25360
+      "pageviews": 22374
     },
     {
       "wikidata_id": "Q1435809",
@@ -5760,11 +5942,11 @@
       "category": "monument",
       "lat": 41.88875,
       "lng": 12.4641667,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fontanone_dell%27Acqua_Paola.jpg/960px-Fontanone_dell%27Acqua_Paola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Labicanense",
-      "image_license": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Fontanone_dell%27Acqua_Paola.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Fontana_dell%27Acqua_Paola_-_Rome%2C_Italy_2024-03-03.jpg/960px-Fontana_dell%27Acqua_Paola_-_Rome%2C_Italy_2024-03-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Ryan Hodnett",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Fontana_dell%27Acqua_Paola_-_Rome,_Italy_2024-03-03.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Fontana dell'Acqua Paola",
@@ -5774,7 +5956,7 @@
       "avg_visit_minutes": 20,
       "popularity": 51,
       "sitelinks": 16,
-      "pageviews": 13693
+      "pageviews": 13094
     },
     {
       "wikidata_id": "Q1444766",
@@ -5798,9 +5980,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
-      "sitelinks": 16,
-      "pageviews": 70426
+      "popularity": 69,
+      "sitelinks": 17,
+      "pageviews": 71721
     },
     {
       "wikidata_id": "Q1456939",
@@ -5826,7 +6008,7 @@
       "avg_visit_minutes": 20,
       "popularity": 52,
       "sitelinks": 28,
-      "pageviews": 14620
+      "pageviews": 13786
     },
     {
       "wikidata_id": "Q1457351",
@@ -5852,7 +6034,7 @@
       "avg_visit_minutes": 20,
       "popularity": 49,
       "sitelinks": 16,
-      "pageviews": 11160
+      "pageviews": 10839
     },
     {
       "wikidata_id": "Q1465674",
@@ -5876,9 +6058,9 @@
       "opening_hours": "Mo-Sa 07:30-19:00; Su 11:30-18:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 66,
-      "sitelinks": 29,
-      "pageviews": 57570
+      "popularity": 65,
+      "sitelinks": 30,
+      "pageviews": 49913
     },
     {
       "wikidata_id": "Q1479873",
@@ -5899,12 +6081,12 @@
       "website": "http://www.vicariatusurbis.org/?page_id=188&ID=860",
       "wikipedia_en": "Santa Cecilia in Trastevere",
       "wikipedia_pt": "Igreja de Santa Cecília no Trastevere",
-      "opening_hours": "Mo-Sa 10:00-12:30, 16:30-18:00; Su,PH 11:30-12:30",
+      "opening_hours": "Mo-Sa 10:00-12:30,16:30-18:00; Su,PH 11:30-12:30",
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 60,
       "sitelinks": 29,
-      "pageviews": 33082
+      "pageviews": 30099
     },
     {
       "wikidata_id": "Q1479910",
@@ -5928,9 +6110,9 @@
       "opening_hours": "Sep-Jul Tu-Sa 10:00-13:00,16:00-18:00; Sep-Jul Su 10:00-13:00,16:00-20:00; Aug 16:00-20:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 25,
-      "pageviews": 6208
+      "pageviews": 5919
     },
     {
       "wikidata_id": "Q1492387",
@@ -5954,9 +6136,9 @@
       "opening_hours": "Tu-Su 08:30-19:30; Mo off; Jan 01 off; Dec 25 off",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 49,
       "sitelinks": 28,
-      "pageviews": 13403
+      "pageviews": 11178
     },
     {
       "wikidata_id": "Q1501204",
@@ -5980,9 +6162,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 59,
       "sitelinks": 19,
-      "pageviews": 27408
+      "pageviews": 28639
     },
     {
       "wikidata_id": "Q1514683",
@@ -6008,7 +6190,7 @@
       "avg_visit_minutes": 30,
       "popularity": 51,
       "sitelinks": 26,
-      "pageviews": 13657
+      "pageviews": 13455
     },
     {
       "wikidata_id": "Q1515300",
@@ -6034,7 +6216,7 @@
       "avg_visit_minutes": 30,
       "popularity": 54,
       "sitelinks": 23,
-      "pageviews": 17704
+      "pageviews": 16655
     },
     {
       "wikidata_id": "Q1515307",
@@ -6060,7 +6242,7 @@
       "avg_visit_minutes": 30,
       "popularity": 45,
       "sitelinks": 22,
-      "pageviews": 8016
+      "pageviews": 7161
     },
     {
       "wikidata_id": "Q1515316",
@@ -6086,7 +6268,7 @@
       "avg_visit_minutes": 30,
       "popularity": 48,
       "sitelinks": 20,
-      "pageviews": 10610
+      "pageviews": 10028
     },
     {
       "wikidata_id": "Q1526417",
@@ -6110,9 +6292,9 @@
       "opening_hours": "Mo-Sa 09:00-11:30",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 59,
-      "sitelinks": 22,
-      "pageviews": 28034
+      "popularity": 58,
+      "sitelinks": 23,
+      "pageviews": 24857
     },
     {
       "wikidata_id": "Q1536044",
@@ -6136,9 +6318,9 @@
       "opening_hours": "Mo,We-Sa 06:30-12:45,15:15-19:30; Tu 06:30-12:45,15:15-15:30,17:00-19:30; Su 06:45-12:00,15:30-19:30",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
-      "sitelinks": 22,
-      "pageviews": 10287
+      "popularity": 47,
+      "sitelinks": 23,
+      "pageviews": 9257
     },
     {
       "wikidata_id": "Q1540716",
@@ -6156,7 +6338,7 @@
       "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Sepolcro_degli_Scipioni_001_Entrata.jpg",
       "is_unesco": false,
-      "website": null,
+      "website": "https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/sepolcro_degli_scipioni",
       "wikipedia_en": "Tomb of the Scipios",
       "wikipedia_pt": "Túmulo dos Cipiões",
       "opening_hours": null,
@@ -6164,7 +6346,7 @@
       "avg_visit_minutes": 20,
       "popularity": 55,
       "sitelinks": 18,
-      "pageviews": 20162
+      "pageviews": 18921
     },
     {
       "wikidata_id": "Q1540920",
@@ -6190,7 +6372,7 @@
       "avg_visit_minutes": 90,
       "popularity": 49,
       "sitelinks": 23,
-      "pageviews": 11594
+      "pageviews": 10976
     },
     {
       "wikidata_id": "Q1541068",
@@ -6216,7 +6398,7 @@
       "avg_visit_minutes": 20,
       "popularity": 68,
       "sitelinks": 21,
-      "pageviews": 67044
+      "pageviews": 65779
     },
     {
       "wikidata_id": "Q1548485",
@@ -6240,35 +6422,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 53,
       "sitelinks": 22,
-      "pageviews": 17474
-    },
-    {
-      "wikidata_id": "Q1568136",
-      "osm_id": "way/203947126",
-      "name_en": "San Bernardo alle Terme",
-      "name_pt": "San Bernardo alle Terme",
-      "description_en": "church in Rome, Italy",
-      "description_pt": null,
-      "category": "church",
-      "lat": 41.9036111,
-      "lng": 12.4944444,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/San_Bernardo_alle_Terme_%28Rome%29_-_Front.jpg/960px-San_Bernardo_alle_Terme_%28Rome%29_-_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Architas",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:San_Bernardo_alle_Terme_(Rome)_-_Front.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "San Bernardo alle Terme",
-      "wikipedia_pt": "San Bernardo alle Terme",
-      "opening_hours": "Mo-Fr 06:00-12:00,16:00-18:15; Sa-Su 09:00-12:30,16:00-18:15",
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 40,
-      "sitelinks": 25,
-      "pageviews": 4841
+      "pageviews": 16241
     },
     {
       "wikidata_id": "Q1579529",
@@ -6292,9 +6448,9 @@
       "opening_hours": "Sep-Jul 07:45-19:00; Aug 18:00-19:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 21,
-      "pageviews": 5886
+      "pageviews": 5345
     },
     {
       "wikidata_id": "Q1586946",
@@ -6320,7 +6476,7 @@
       "avg_visit_minutes": 30,
       "popularity": 44,
       "sitelinks": 22,
-      "pageviews": 7195
+      "pageviews": 6777
     },
     {
       "wikidata_id": "Q1590891",
@@ -6344,9 +6500,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 59,
       "sitelinks": 17,
-      "pageviews": 27237
+      "pageviews": 26251
     },
     {
       "wikidata_id": "Q1625428",
@@ -6370,9 +6526,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 48,
       "sitelinks": 21,
-      "pageviews": 11003
+      "pageviews": 10248
     },
     {
       "wikidata_id": "Q1629700",
@@ -6398,7 +6554,7 @@
       "avg_visit_minutes": 30,
       "popularity": 46,
       "sitelinks": 25,
-      "pageviews": 8891
+      "pageviews": 7979
     },
     {
       "wikidata_id": "Q1631593",
@@ -6423,8 +6579,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 58,
-      "sitelinks": 26,
-      "pageviews": 26724
+      "sitelinks": 28,
+      "pageviews": 24673
     },
     {
       "wikidata_id": "Q1631620",
@@ -6448,9 +6604,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 47,
       "sitelinks": 24,
-      "pageviews": 12150
+      "pageviews": 9031
     },
     {
       "wikidata_id": "Q1631638",
@@ -6476,7 +6632,7 @@
       "avg_visit_minutes": 30,
       "popularity": 45,
       "sitelinks": 22,
-      "pageviews": 8183
+      "pageviews": 7319
     },
     {
       "wikidata_id": "Q1632777",
@@ -6502,7 +6658,7 @@
       "avg_visit_minutes": 90,
       "popularity": 41,
       "sitelinks": 21,
-      "pageviews": 5386
+      "pageviews": 5090
     },
     {
       "wikidata_id": "Q1636207",
@@ -6527,8 +6683,8 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 45,
-      "sitelinks": 21,
-      "pageviews": 8221
+      "sitelinks": 22,
+      "pageviews": 7634
     },
     {
       "wikidata_id": "Q1636696",
@@ -6554,7 +6710,7 @@
       "avg_visit_minutes": 30,
       "popularity": 50,
       "sitelinks": 24,
-      "pageviews": 12225
+      "pageviews": 11886
     },
     {
       "wikidata_id": "Q1663278",
@@ -6579,8 +6735,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 45,
-      "sitelinks": 17,
-      "pageviews": 7892
+      "sitelinks": 18,
+      "pageviews": 7596
     },
     {
       "wikidata_id": "Q1717939",
@@ -6606,14 +6762,14 @@
       "avg_visit_minutes": 20,
       "popularity": 61,
       "sitelinks": 18,
-      "pageviews": 33905
+      "pageviews": 34051
     },
     {
       "wikidata_id": "Q1728619",
       "osm_id": null,
       "name_en": "Capitoline Venus",
       "name_pt": "Vênus Capitolina",
-      "description_en": "statue",
+      "description_en": "ancient Roman marble statue in the Capitoline Museums",
       "description_pt": null,
       "category": "monument",
       "lat": 41.8936111,
@@ -6630,9 +6786,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
-      "sitelinks": 19,
-      "pageviews": 16811
+      "popularity": 54,
+      "sitelinks": 20,
+      "pageviews": 16538
     },
     {
       "wikidata_id": "Q1755046",
@@ -6658,7 +6814,7 @@
       "avg_visit_minutes": 75,
       "popularity": 54,
       "sitelinks": 20,
-      "pageviews": 17674
+      "pageviews": 16651
     },
     {
       "wikidata_id": "Q1755418",
@@ -6684,7 +6840,7 @@
       "avg_visit_minutes": 30,
       "popularity": 49,
       "sitelinks": 23,
-      "pageviews": 11811
+      "pageviews": 10815
     },
     {
       "wikidata_id": "Q1760057",
@@ -6709,34 +6865,8 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 46,
-      "sitelinks": 18,
-      "pageviews": 8603
-    },
-    {
-      "wikidata_id": "Q1785234",
-      "osm_id": "way/60616315",
-      "name_en": "Santa Maria in Via",
-      "name_pt": "Santa Maria in Via",
-      "description_en": "church building in Rome, Italy",
-      "description_pt": null,
-      "category": "church",
-      "lat": 41.9016667,
-      "lng": 12.4816667,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Santa_Maria_in_Via_-_facciata.jpg/960px-Santa_Maria_in_Via_-_facciata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Castro Pretorio",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Via_-_facciata.jpg",
-      "is_unesco": false,
-      "website": "http://www.santamariainvia.eu",
-      "wikipedia_en": "Santa Maria in Via",
-      "wikipedia_pt": "Basílica de Santa Maria em Via",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 39,
-      "sitelinks": 18,
-      "pageviews": 4713
+      "sitelinks": 19,
+      "pageviews": 7872
     },
     {
       "wikidata_id": "Q1789776",
@@ -6762,7 +6892,7 @@
       "avg_visit_minutes": 20,
       "popularity": 56,
       "sitelinks": 33,
-      "pageviews": 21941
+      "pageviews": 19814
     },
     {
       "wikidata_id": "Q1809794",
@@ -6786,9 +6916,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 49,
       "sitelinks": 22,
-      "pageviews": 10899
+      "pageviews": 10508
     },
     {
       "wikidata_id": "Q1817386",
@@ -6801,7 +6931,7 @@
       "lat": 41.9000722,
       "lng": 12.4767222,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Chiesa_di_Santa_Maria_Maddalena_Roma.jpg/960px-Chiesa_di_Santa_Maria_Maddalena_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC0",
       "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Maria_Maddalena_Roma.jpg",
@@ -6814,7 +6944,7 @@
       "avg_visit_minutes": 30,
       "popularity": 44,
       "sitelinks": 16,
-      "pageviews": 6984
+      "pageviews": 7040
     },
     {
       "wikidata_id": "Q1881229",
@@ -6840,7 +6970,7 @@
       "avg_visit_minutes": 90,
       "popularity": 58,
       "sitelinks": 25,
-      "pageviews": 25510
+      "pageviews": 23889
     },
     {
       "wikidata_id": "Q1886229",
@@ -6864,9 +6994,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 22,
-      "pageviews": 6841
+      "pageviews": 6760
     },
     {
       "wikidata_id": "Q1887973",
@@ -6878,11 +7008,11 @@
       "category": "church",
       "lat": 41.89599,
       "lng": 12.46915,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Regola_-_SantaMaria_di_Monserrato_00442-5.JPG/960px-Regola_-_SantaMaria_di_Monserrato_00442-5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "user:Lalupa",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Regola_-_SantaMaria_di_Monserrato_00442-5.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Regola_-_s_M_Monserrato_facciata_1050556.JPG/960px-Regola_-_s_M_Monserrato_facciata_1050556.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Lalupa",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Regola_-_s_M_Monserrato_facciata_1050556.JPG",
       "is_unesco": false,
       "website": "http://www.vicariatusurbis.org/Ente.asp?ID=890",
       "wikipedia_en": "Santa Maria in Monserrato degli Spagnoli",
@@ -6890,9 +7020,9 @@
       "opening_hours": "Mo-Sa 08:30-13:00,15:30-18:30; Su,PH 10:00-12:00,15:30-18:30",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 18,
-      "pageviews": 11957
+      "pageviews": 11350
     },
     {
       "wikidata_id": "Q1890176",
@@ -6916,9 +7046,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 53,
       "sitelinks": 20,
-      "pageviews": 13958
+      "pageviews": 15466
     },
     {
       "wikidata_id": "Q1924755",
@@ -6942,9 +7072,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 47,
       "sitelinks": 17,
-      "pageviews": 13725
+      "pageviews": 8861
     },
     {
       "wikidata_id": "Q1964646",
@@ -6968,9 +7098,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 42,
-      "sitelinks": 16,
-      "pageviews": 6053
+      "popularity": 43,
+      "sitelinks": 17,
+      "pageviews": 6045
     },
     {
       "wikidata_id": "Q1971299",
@@ -6996,7 +7126,7 @@
       "avg_visit_minutes": 90,
       "popularity": 60,
       "sitelinks": 21,
-      "pageviews": 31172
+      "pageviews": 29232
     },
     {
       "wikidata_id": "Q1989744",
@@ -7021,8 +7151,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 76,
-      "sitelinks": 34,
-      "pageviews": 140899
+      "sitelinks": 35,
+      "pageviews": 135435
     },
     {
       "wikidata_id": "Q2000387",
@@ -7048,7 +7178,7 @@
       "avg_visit_minutes": 45,
       "popularity": 46,
       "sitelinks": 16,
-      "pageviews": 8806
+      "pageviews": 8051
     },
     {
       "wikidata_id": "Q2030809",
@@ -7074,7 +7204,7 @@
       "avg_visit_minutes": 30,
       "popularity": 44,
       "sitelinks": 20,
-      "pageviews": 7020
+      "pageviews": 6498
     },
     {
       "wikidata_id": "Q2031901",
@@ -7100,7 +7230,7 @@
       "avg_visit_minutes": 30,
       "popularity": 50,
       "sitelinks": 20,
-      "pageviews": 12754
+      "pageviews": 11598
     },
     {
       "wikidata_id": "Q2031943",
@@ -7112,11 +7242,11 @@
       "category": "palace",
       "lat": 41.896687,
       "lng": 12.471521,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Parione_-_palazzo_Riario_o_Cancelleria_nuova_1628.JPG/960px-Parione_-_palazzo_Riario_o_Cancelleria_nuova_1628.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "user:Lalupa",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Parione_-_palazzo_Riario_o_Cancelleria_nuova_1628.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Palazzo_della_Cancelleria-1.jpg/960px-Palazzo_della_Cancelleria-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Hugo DK",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Palazzo_della_Cancelleria-1.jpg",
       "is_unesco": true,
       "website": null,
       "wikipedia_en": "Palazzo della Cancelleria",
@@ -7126,7 +7256,7 @@
       "avg_visit_minutes": 75,
       "popularity": 52,
       "sitelinks": 22,
-      "pageviews": 14580
+      "pageviews": 13763
     },
     {
       "wikidata_id": "Q2037271",
@@ -7150,9 +7280,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 60,
       "sitelinks": 17,
-      "pageviews": 34708
+      "pageviews": 29866
     },
     {
       "wikidata_id": "Q2039903",
@@ -7178,7 +7308,7 @@
       "avg_visit_minutes": 30,
       "popularity": 41,
       "sitelinks": 18,
-      "pageviews": 5650
+      "pageviews": 5110
     },
     {
       "wikidata_id": "Q2047548",
@@ -7204,7 +7334,7 @@
       "avg_visit_minutes": 75,
       "popularity": 61,
       "sitelinks": 33,
-      "pageviews": 35093
+      "pageviews": 33725
     },
     {
       "wikidata_id": "Q2047593",
@@ -7230,7 +7360,7 @@
       "avg_visit_minutes": 75,
       "popularity": 47,
       "sitelinks": 18,
-      "pageviews": 9532
+      "pageviews": 9240
     },
     {
       "wikidata_id": "Q2060055",
@@ -7256,59 +7386,7 @@
       "avg_visit_minutes": 30,
       "popularity": 42,
       "sitelinks": 19,
-      "pageviews": 5708
-    },
-    {
-      "wikidata_id": "Q2095195",
-      "osm_id": "way/157407146",
-      "name_en": "Santa Maria ai Monti",
-      "name_pt": "Santa Maria ai Monti",
-      "description_en": "titular church in Rome",
-      "description_pt": null,
-      "category": "church",
-      "lat": 41.89466,
-      "lng": 12.49061,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Santa_Maria_ai_Monti_-_Esterno.jpg/960px-Santa_Maria_ai_Monti_-_Esterno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Fiat 500e",
-      "image_license": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Santa_Maria_ai_Monti_-_Esterno.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Santa Maria ai Monti",
-      "wikipedia_pt": "Igreja de Santa Maria em Monti",
-      "opening_hours": "07:30-22:00",
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 44,
-      "sitelinks": 16,
-      "pageviews": 6987
-    },
-    {
-      "wikidata_id": "Q2104896",
-      "osm_id": "way/1186701885",
-      "name_en": "Porta San Giovanni",
-      "name_pt": "Porta San Giovanni",
-      "description_en": "building in Rome, Italy",
-      "description_pt": null,
-      "category": "castle",
-      "lat": 41.8858333,
-      "lng": 12.5091667,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Porta_San_Giovanni_Roma_2.JPG/960px-Porta_San_Giovanni_Roma_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "LPLT",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Porta_San_Giovanni_Roma_2.JPG",
-      "is_unesco": false,
-      "website": "http://www.sovraintendenzaroma.it/",
-      "wikipedia_en": "Porta San Giovanni (Rome)",
-      "wikipedia_pt": "Porta San Giovanni (Roma)",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 90,
-      "popularity": 43,
-      "sitelinks": 16,
-      "pageviews": 6771
+      "pageviews": 5476
     },
     {
       "wikidata_id": "Q2140145",
@@ -7334,7 +7412,7 @@
       "avg_visit_minutes": 30,
       "popularity": 47,
       "sitelinks": 19,
-      "pageviews": 9166
+      "pageviews": 9002
     },
     {
       "wikidata_id": "Q2145580",
@@ -7360,7 +7438,7 @@
       "avg_visit_minutes": 30,
       "popularity": 44,
       "sitelinks": 20,
-      "pageviews": 7311
+      "pageviews": 6903
     },
     {
       "wikidata_id": "Q2158200",
@@ -7386,33 +7464,7 @@
       "avg_visit_minutes": 20,
       "popularity": 77,
       "sitelinks": 18,
-      "pageviews": 150055
-    },
-    {
-      "wikidata_id": "Q2223492",
-      "osm_id": "way/106115053",
-      "name_en": "Santi Nereo e Achilleo",
-      "name_pt": "Santi Nereo e Achilleo",
-      "description_en": "church building in Rome, Italy",
-      "description_pt": null,
-      "category": "church",
-      "lat": 41.8802222,
-      "lng": 12.4947778,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/SSNEREO.jpg/960px-SSNEREO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "RealRome",
-      "image_license": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:SSNEREO.jpg",
-      "is_unesco": false,
-      "website": "https://vallicella.org",
-      "wikipedia_en": "Santi Nereo e Achilleo",
-      "wikipedia_pt": "Igreja dos Santos Nereu e Aquileu",
-      "opening_hours": "Sa 10:00-12:00",
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 40,
-      "sitelinks": 16,
-      "pageviews": 4901
+      "pageviews": 145929
     },
     {
       "wikidata_id": "Q2266081",
@@ -7438,7 +7490,7 @@
       "avg_visit_minutes": 90,
       "popularity": 55,
       "sitelinks": 28,
-      "pageviews": 20559
+      "pageviews": 18825
     },
     {
       "wikidata_id": "Q2352789",
@@ -7462,9 +7514,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 80,
+      "popularity": 81,
       "sitelinks": 26,
-      "pageviews": 206124
+      "pageviews": 222628
     },
     {
       "wikidata_id": "Q2439030",
@@ -7488,9 +7540,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 69,
       "sitelinks": 21,
-      "pageviews": 68362
+      "pageviews": 67860
     },
     {
       "wikidata_id": "Q2459870",
@@ -7514,9 +7566,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 22,
-      "pageviews": 12899
+      "pageviews": 12562
     },
     {
       "wikidata_id": "Q2462868",
@@ -7542,7 +7594,7 @@
       "avg_visit_minutes": 20,
       "popularity": 60,
       "sitelinks": 18,
-      "pageviews": 32886
+      "pageviews": 29771
     },
     {
       "wikidata_id": "Q2517648",
@@ -7568,7 +7620,7 @@
       "avg_visit_minutes": 75,
       "popularity": 48,
       "sitelinks": 21,
-      "pageviews": 10214
+      "pageviews": 9956
     },
     {
       "wikidata_id": "Q2519438",
@@ -7592,9 +7644,9 @@
       "opening_hours": "09:00-19:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 47,
       "sitelinks": 20,
-      "pageviews": 10617
+      "pageviews": 8802
     },
     {
       "wikidata_id": "Q2533316",
@@ -7620,33 +7672,7 @@
       "avg_visit_minutes": 30,
       "popularity": 45,
       "sitelinks": 17,
-      "pageviews": 7561
-    },
-    {
-      "wikidata_id": "Q2547165",
-      "osm_id": "relation/13427102",
-      "name_en": "Torre delle Milizie",
-      "name_pt": "Torre delle Milizie",
-      "description_en": "fortified tower in Rome, Italy",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 41.895936,
-      "lng": 12.486665,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mercati_di_traiano%2C_torre_delle_milizie.JPG/960px-Mercati_di_traiano%2C_torre_delle_milizie.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Sailko",
-      "image_license": "CC BY 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Mercati_di_traiano,_torre_delle_milizie.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Torre delle Milizie",
-      "wikipedia_pt": "Torre delle Milizie",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 50,
-      "sitelinks": 16,
-      "pageviews": 12722
+      "pageviews": 7210
     },
     {
       "wikidata_id": "Q2739100",
@@ -7658,11 +7684,11 @@
       "category": "palace",
       "lat": 41.7471,
       "lng": 12.6503,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Castel_Gandolfo_BW_3.JPG/960px-Castel_Gandolfo_BW_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Berthold Werner",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Castel_Gandolfo_BW_3.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Pontifical_Palace_%28Castel_Gandolfo%29.jpg/960px-Pontifical_Palace_%28Castel_Gandolfo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Livioandronico2013",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pontifical_Palace_(Castel_Gandolfo).jpg",
       "is_unesco": false,
       "website": "http://www.vaticanstate.va/content/vaticanstate/en/monumenti/castel-gandolfo.paginate.1.html",
       "wikipedia_en": "Palace of Castel Gandolfo",
@@ -7670,9 +7696,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 70,
+      "popularity": 71,
       "sitelinks": 23,
-      "pageviews": 80151
+      "pageviews": 87705
     },
     {
       "wikidata_id": "Q3457157",
@@ -7696,9 +7722,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 53,
       "sitelinks": 19,
-      "pageviews": 18675
+      "pageviews": 15845
     },
     {
       "wikidata_id": "Q4540172",
@@ -7722,9 +7748,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 59,
+      "popularity": 60,
       "sitelinks": 18,
-      "pageviews": 28325
+      "pageviews": 29114
     },
     {
       "wikidata_id": "Q12960184",
@@ -7750,7 +7776,7 @@
       "avg_visit_minutes": 30,
       "popularity": 59,
       "sitelinks": 23,
-      "pageviews": 27948
+      "pageviews": 26230
     },
     {
       "wikidata_id": "Q15124814",
@@ -7774,35 +7800,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 59,
       "sitelinks": 40,
-      "pageviews": 31431
-    },
-    {
-      "wikidata_id": "Q56256396",
-      "osm_id": null,
-      "name_en": "Tomb of Eurysaces the Baker",
-      "name_pt": "Túmulo de Eurísace",
-      "description_en": "a funerary monument of ancient Rome",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 41.8914321,
-      "lng": 12.5152999,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/P.Maggiore_Tomb.JPG/960px-P.Maggiore_Tomb.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "No machine-readable author provided. Joris assumed (based on copyright claims).",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:P.Maggiore_Tomb.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Tomb of Eurysaces the Baker",
-      "wikipedia_pt": "Túmulo de Eurísace",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 49,
-      "sitelinks": 16,
-      "pageviews": 11464
+      "pageviews": 28593
     }
   ]
 }

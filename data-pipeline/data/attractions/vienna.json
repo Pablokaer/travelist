@@ -1,7 +1,7 @@
 {
   "city": "vienna",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,59 @@
       "avg_visit_minutes": 30,
       "popularity": 100,
       "sitelinks": 60,
-      "pageviews": 194637
+      "pageviews": 178648
+    },
+    {
+      "wikidata_id": "Q23249",
+      "osm_id": "way/183963191",
+      "name_en": "Donauinsel",
+      "name_pt": null,
+      "description_en": "island in Vienna, Austria",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.229,
+      "lng": 16.40884,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Wien_-_Donauinsel_mit_den_Donaubr%C3%BCcken.JPG/960px-Wien_-_Donauinsel_mit_den_Donaubr%C3%BCcken.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "C.Stadler/Bwag",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien_-_Donauinsel_mit_den_Donaubr%C3%BCcken.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Donauinsel",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 72,
+      "sitelinks": 33,
+      "pageviews": 14438
+    },
+    {
+      "wikidata_id": "Q23256",
+      "osm_id": null,
+      "name_en": "Gänsehäufel",
+      "name_pt": null,
+      "description_en": "island in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2281,
+      "lng": 16.4306,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/G%C3%A4nseh%C3%A4ufel_Zentralbereich.jpg/960px-G%C3%A4nseh%C3%A4ufel_Zentralbereich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Daniel-tbs",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:G%C3%A4nseh%C3%A4ufel_Zentralbereich.jpg",
+      "is_unesco": false,
+      "website": "https://www.wien.gv.at/freizeit/baeder/uebersicht/sommerbaeder/gaensehaeufel.html",
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 6,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q46242",
@@ -54,7 +106,7 @@
       "avg_visit_minutes": 90,
       "popularity": 99,
       "sitelinks": 55,
-      "pageviews": 170953
+      "pageviews": 158514
     },
     {
       "wikidata_id": "Q59435",
@@ -75,12 +127,12 @@
       "website": "https://www.leopoldmuseum.org/",
       "wikipedia_en": "Leopold Museum",
       "wikipedia_pt": "Museu Leopold",
-      "opening_hours": "Mo-Su 10:00-18:00",
+      "opening_hours": "We-Mo 10:00-18:00; PH 10:00-18:00; Tu off, Dec 24 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 73,
+      "popularity": 71,
       "sitelinks": 25,
-      "pageviews": 15319
+      "pageviews": 13923
     },
     {
       "wikidata_id": "Q95569",
@@ -106,7 +158,7 @@
       "avg_visit_minutes": 90,
       "popularity": 93,
       "sitelinks": 52,
-      "pageviews": 100734
+      "pageviews": 93260
     },
     {
       "wikidata_id": "Q126393",
@@ -156,9 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 7,
+      "popularity": 5,
       "sitelinks": 4,
-      "pageviews": 33
+      "pageviews": 38
     },
     {
       "wikidata_id": "Q143265",
@@ -182,9 +234,9 @@
       "opening_hours": "Nov-Feb 07:00-17:30; Mar 07:00-19:00; Apr,Aug-Sep 06:30-20:00; May-Jul 06:30-21:00; Oct 06:30-19:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 67,
+      "popularity": 65,
       "sitelinks": 15,
-      "pageviews": 8797
+      "pageviews": 8029
     },
     {
       "wikidata_id": "Q167619",
@@ -208,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 54,
+      "popularity": 52,
       "sitelinks": 17,
-      "pageviews": 2743
+      "pageviews": 2502
     },
     {
       "wikidata_id": "Q177008",
@@ -234,9 +286,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 73,
+      "popularity": 72,
       "sitelinks": 15,
-      "pageviews": 16064
+      "pageviews": 15269
     },
     {
       "wikidata_id": "Q204129",
@@ -260,9 +312,9 @@
       "opening_hours": "Fr-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 68,
+      "popularity": 67,
       "sitelinks": 17,
-      "pageviews": 9806
+      "pageviews": 9191
     },
     {
       "wikidata_id": "Q209937",
@@ -288,7 +340,7 @@
       "avg_visit_minutes": 30,
       "popularity": 90,
       "sitelinks": 55,
-      "pageviews": 78672
+      "pageviews": 72374
     },
     {
       "wikidata_id": "Q211818",
@@ -313,8 +365,8 @@
       "fee": "no",
       "avg_visit_minutes": 75,
       "popularity": 95,
-      "sitelinks": 61,
-      "pageviews": 116542
+      "sitelinks": 62,
+      "pageviews": 112628
     },
     {
       "wikidata_id": "Q214022",
@@ -335,12 +387,12 @@
       "website": "https://www.belvedere.at/besuch/belvedere-21",
       "wikipedia_en": "Belvedere 21",
       "wikipedia_pt": null,
-      "opening_hours": "Th-Su 11:00-18:00; We 11:00-21:00; PH 11:00-18:00",
+      "opening_hours": "Tu-Su 11:00-18:00; Th 11:00-21:00; PH Mo 11:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 53,
+      "popularity": 49,
       "sitelinks": 8,
-      "pageviews": 2368
+      "pageviews": 1988
     },
     {
       "wikidata_id": "Q240744",
@@ -364,9 +416,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 80,
+      "popularity": 79,
       "sitelinks": 35,
-      "pageviews": 30102
+      "pageviews": 28132
     },
     {
       "wikidata_id": "Q251468",
@@ -390,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 52,
+      "popularity": 50,
       "sitelinks": 10,
-      "pageviews": 2188
+      "pageviews": 2075
     },
     {
       "wikidata_id": "Q253663",
@@ -416,9 +468,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 66,
+      "popularity": 65,
       "sitelinks": 26,
-      "pageviews": 8156
+      "pageviews": 7945
     },
     {
       "wikidata_id": "Q254476",
@@ -442,9 +494,35 @@
       "opening_hours": "Tu-Fr 10:00-16:00; Sa 11:00-19:00; Su 09:00-13:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 82,
+      "popularity": 81,
       "sitelinks": 33,
-      "pageviews": 35847
+      "pageviews": 33253
+    },
+    {
+      "wikidata_id": "Q263630",
+      "osm_id": null,
+      "name_en": "Lobau",
+      "name_pt": "Lobau",
+      "description_en": "protected area",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1833,
+      "lng": 16.5167,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/20020823_Lobau_und_Flughafen.JPG/960px-20020823_Lobau_und_Flughafen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "NASA",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:20020823_Lobau_und_Flughafen.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Lobau",
+      "wikipedia_pt": "Lobau",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 60,
+      "sitelinks": 16,
+      "pageviews": 5085
     },
     {
       "wikidata_id": "Q264612",
@@ -468,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 60,
+      "popularity": 59,
       "sitelinks": 9,
-      "pageviews": 4699
+      "pageviews": 4446
     },
     {
       "wikidata_id": "Q264752",
@@ -494,9 +572,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 80,
-      "sitelinks": 35,
-      "pageviews": 30569
+      "popularity": 79,
+      "sitelinks": 36,
+      "pageviews": 27541
     },
     {
       "wikidata_id": "Q265129",
@@ -520,9 +598,9 @@
       "opening_hours": "Tu-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 79,
+      "popularity": 78,
       "sitelinks": 28,
-      "pageviews": 27225
+      "pageviews": 24969
     },
     {
       "wikidata_id": "Q281725",
@@ -546,9 +624,9 @@
       "opening_hours": "Mo-Su 09:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 50,
       "sitelinks": 6,
-      "pageviews": 2259
+      "pageviews": 2051
     },
     {
       "wikidata_id": "Q284902",
@@ -572,9 +650,9 @@
       "opening_hours": "Mo-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 56,
+      "popularity": 54,
       "sitelinks": 11,
-      "pageviews": 3191
+      "pageviews": 2927
     },
     {
       "wikidata_id": "Q303139",
@@ -600,7 +678,7 @@
       "avg_visit_minutes": 90,
       "popularity": 82,
       "sitelinks": 31,
-      "pageviews": 36881
+      "pageviews": 34495
     },
     {
       "wikidata_id": "Q304037",
@@ -608,10 +686,10 @@
       "name_en": "Austrian National Library",
       "name_pt": "Biblioteca Nacional Austríaca",
       "description_en": "largest library in Austria",
-      "description_pt": "Museu em Viena, Áustria",
+      "description_pt": "biblioteca nacional da Áustria, sediada em Viena",
       "category": "museum",
-      "lat": 48.2061417,
-      "lng": 16.3662667,
+      "lat": 48.205381,
+      "lng": 16.365281,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/State_Hall_of_the_Austrian_National_Library_NightFall404_1.jpg/960px-State_Hall_of_the_Austrian_National_Library_NightFall404_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "Richard Hopkins",
       "image_license": "CC BY 2.0",
@@ -624,9 +702,9 @@
       "opening_hours": "Tu-Su 10:00 - 18:00; Th 10:00 - 21:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 78,
-      "sitelinks": 43,
-      "pageviews": 25053
+      "popularity": 77,
+      "sitelinks": 44,
+      "pageviews": 22624
     },
     {
       "wikidata_id": "Q306604",
@@ -650,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 43,
       "sitelinks": 4,
-      "pageviews": 1315
+      "pageviews": 1135
     },
     {
       "wikidata_id": "Q306628",
@@ -676,9 +754,9 @@
       "opening_hours": "Mo-Tu, Th-Fr 09:00-14:00; We 09:00-20:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 5,
-      "pageviews": 891
+      "pageviews": 923
     },
     {
       "wikidata_id": "Q306678",
@@ -699,12 +777,12 @@
       "website": "https://www.volkskundemuseum.at/",
       "wikipedia_en": "Austrian Museum of Folk Life and Folk Art",
       "wikipedia_pt": null,
-      "opening_hours": "24/7 closed \"until renovation complete in June 2026\"",
+      "opening_hours": "2024 Oct 01-2027 Sep 01 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 37,
       "sitelinks": 6,
-      "pageviews": 698
+      "pageviews": 677
     },
     {
       "wikidata_id": "Q308720",
@@ -728,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 81,
+      "popularity": 80,
       "sitelinks": 43,
-      "pageviews": 32405
+      "pageviews": 29206
     },
     {
       "wikidata_id": "Q317701",
@@ -754,9 +832,9 @@
       "opening_hours": "We-Mo,PH 09:00-17:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 77,
+      "popularity": 75,
       "sitelinks": 14,
-      "pageviews": 21879
+      "pageviews": 19520
     },
     {
       "wikidata_id": "Q351228",
@@ -777,12 +855,12 @@
       "website": "https://www.hausdermusik.com/",
       "wikipedia_en": "Haus der Musik",
       "wikipedia_pt": null,
-      "opening_hours": "Mo-Su 10:00-22:00",
+      "opening_hours": "Mo-Su 10:00-22:00; Dec 24 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 53,
       "sitelinks": 10,
-      "pageviews": 3338
+      "pageviews": 2721
     },
     {
       "wikidata_id": "Q371908",
@@ -806,9 +884,9 @@
       "opening_hours": "PH,Th,Sa-Tu 10:00-18:00; We,Fr 10:00-21:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 82,
+      "popularity": 81,
       "sitelinks": 47,
-      "pageviews": 36840
+      "pageviews": 33999
     },
     {
       "wikidata_id": "Q372676",
@@ -832,9 +910,9 @@
       "opening_hours": "Mo-Fr 09:00-18:00; Sa,Su,PH 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 56,
+      "popularity": 54,
       "sitelinks": 21,
-      "pageviews": 3331
+      "pageviews": 2915
     },
     {
       "wikidata_id": "Q374336",
@@ -858,35 +936,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 72,
+      "popularity": 71,
       "sitelinks": 32,
-      "pageviews": 14371
-    },
-    {
-      "wikidata_id": "Q375712",
-      "osm_id": null,
-      "name_en": "Generali Foundation",
-      "name_pt": null,
-      "description_en": "Australian nonprofit museum and organization",
-      "description_pt": null,
-      "category": "museum",
-      "lat": 48.1971,
-      "lng": 16.3677,
-      "image_url": null,
-      "image_author": null,
-      "image_license": null,
-      "image_license_url": null,
-      "image_page_url": null,
-      "is_unesco": false,
-      "website": "https://foundation.generali.at/de/",
-      "wikipedia_en": "Generali Foundation",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 90,
-      "popularity": 36,
-      "sitelinks": 3,
-      "pageviews": 471
+      "pageviews": 13103
     },
     {
       "wikidata_id": "Q387667",
@@ -910,9 +962,9 @@
       "opening_hours": "Mo-Su 10:00-19:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 70,
+      "popularity": 69,
       "sitelinks": 18,
-      "pageviews": 12212
+      "pageviews": 10838
     },
     {
       "wikidata_id": "Q390730",
@@ -936,9 +988,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 64,
+      "popularity": 62,
       "sitelinks": 12,
-      "pageviews": 6721
+      "pageviews": 6154
     },
     {
       "wikidata_id": "Q408847",
@@ -959,12 +1011,12 @@
       "website": "http://www.karlskirche.at/",
       "wikipedia_en": "Karlskirche",
       "wikipedia_pt": "Igreja de São Carlos Borromeu (Viena)",
-      "opening_hours": null,
+      "opening_hours": "Mo-Sa 09:00-18:00; Su,PH 11:30-19:00",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 86,
+      "popularity": 85,
       "sitelinks": 41,
-      "pageviews": 53199
+      "pageviews": 48758
     },
     {
       "wikidata_id": "Q414219",
@@ -988,9 +1040,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 90,
+      "popularity": 91,
       "sitelinks": 38,
-      "pageviews": 77299
+      "pageviews": 79025
     },
     {
       "wikidata_id": "Q417645",
@@ -1014,9 +1066,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 70,
+      "popularity": 68,
       "sitelinks": 17,
-      "pageviews": 12051
+      "pageviews": 9911
+    },
+    {
+      "wikidata_id": "Q435520",
+      "osm_id": null,
+      "name_en": "Old Danube",
+      "name_pt": null,
+      "description_en": "lake in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2321,
+      "lng": 16.4278,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Alte_Donau_U1.JPG/960px-Alte_Donau_U1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "User:My Friend",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Alte_Donau_U1.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Old Danube",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 58,
+      "sitelinks": 10,
+      "pageviews": 4206
     },
     {
       "wikidata_id": "Q439480",
@@ -1028,11 +1106,11 @@
       "category": "landmark",
       "lat": 48.2119,
       "lng": 16.3708,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Antiguo_ayuntamiento%2C_Viena%2C_Austria%2C_2020-01-31%2C_DD_05.jpg/960px-Antiguo_ayuntamiento%2C_Viena%2C_Austria%2C_2020-01-31%2C_DD_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Diego Delso",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Altes_Rathaus%2C_Wien.jpg/960px-Altes_Rathaus%2C_Wien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Thomas Ledl",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Antiguo_ayuntamiento,_Viena,_Austria,_2020-01-31,_DD_05.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Altes_Rathaus,_Wien.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Altes Rathaus, Vienna",
@@ -1040,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 43,
       "sitelinks": 5,
-      "pageviews": 1289
+      "pageviews": 1158
     },
     {
       "wikidata_id": "Q441668",
@@ -1060,15 +1138,15 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Penzing_(Wien)_-_Kirche_am_Steinhof_(7).JPG",
       "is_unesco": false,
-      "website": "www.seelsorge-ows.at",
+      "website": "https://www.wienmuseum.at/otto_wagner_kirche_am_steinhof",
       "wikipedia_en": "Kirche am Steinhof",
       "wikipedia_pt": "Igreja em Steinhof",
-      "opening_hours": "Mar-Oct: Tu-Fr 10:00-17:00; Mar-Oct: Sa 14:00-17:00; Mar-Oct: Su 11:00-17:00; Mar-Oct: Mo off",
+      "opening_hours": "May 02-Sep 30 Tu-Sa 10:00-17:00; May 02-Sep 30 Su 11:00-15:00",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 68,
+      "popularity": 66,
       "sitelinks": 18,
-      "pageviews": 9520
+      "pageviews": 8995
     },
     {
       "wikidata_id": "Q451334",
@@ -1120,7 +1198,7 @@
       "avg_visit_minutes": 20,
       "popularity": 64,
       "sitelinks": 10,
-      "pageviews": 7040
+      "pageviews": 7520
     },
     {
       "wikidata_id": "Q457381",
@@ -1144,9 +1222,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 51,
       "sitelinks": 9,
-      "pageviews": 2570
+      "pageviews": 2246
     },
     {
       "wikidata_id": "Q459952",
@@ -1170,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 58,
+      "popularity": 57,
       "sitelinks": 10,
-      "pageviews": 3914
+      "pageviews": 3739
     },
     {
       "wikidata_id": "Q460607",
@@ -1196,9 +1274,9 @@
       "opening_hours": "PH,Mo-Su 09:00-20:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 72,
+      "popularity": 70,
       "sitelinks": 10,
-      "pageviews": 13683
+      "pageviews": 12463
     },
     {
       "wikidata_id": "Q471908",
@@ -1222,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 48,
+      "popularity": 46,
       "sitelinks": 10,
-      "pageviews": 1530
+      "pageviews": 1444
     },
     {
       "wikidata_id": "Q478455",
@@ -1248,9 +1326,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 65,
+      "popularity": 64,
       "sitelinks": 27,
-      "pageviews": 7710
+      "pageviews": 7257
     },
     {
       "wikidata_id": "Q505873",
@@ -1271,12 +1349,38 @@
       "website": "https://www.wienmuseum.at",
       "wikipedia_en": "Vienna Museum",
       "wikipedia_pt": null,
-      "opening_hours": "Sa,Su 10:00-18:00; Tu,We,Fr 09:00-18:00; Th 09:00-21:00",
+      "opening_hours": "Sa,Su 10:00-18:00; Tu,We,Fr 09:00-18:00; Th 09:00-21:00; Jan 01,May 01,Dec 25 off",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 70,
+      "popularity": 68,
       "sitelinks": 11,
-      "pageviews": 11425
+      "pageviews": 10300
+    },
+    {
+      "wikidata_id": "Q548366",
+      "osm_id": "node/427592393",
+      "name_en": "Exelberg",
+      "name_pt": null,
+      "description_en": "mountain in the Vienna Woods in Lower Austria",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.24737,
+      "lng": 16.24604,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Exelberg_from_southeast.JPG/960px-Exelberg_from_southeast.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Berts Rassel",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Exelberg_from_southeast.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 5,
+      "sitelinks": 7,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q549585",
@@ -1297,12 +1401,12 @@
       "website": "https://www.schotten.wien",
       "wikipedia_en": "Schottenstift",
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "Th,Fr 11:00-17:00; Sa 11:00-12:30,13:00-17:00; PH off",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 59,
+      "popularity": 57,
       "sitelinks": 13,
-      "pageviews": 4094
+      "pageviews": 3777
     },
     {
       "wikidata_id": "Q564242",
@@ -1326,9 +1430,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
+      "popularity": 55,
       "sitelinks": 7,
-      "pageviews": 3551
+      "pageviews": 3153
     },
     {
       "wikidata_id": "Q607840",
@@ -1352,7 +1456,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 4,
+      "popularity": 3,
       "sitelinks": 4,
       "pageviews": 0
     },
@@ -1378,9 +1482,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 48,
+      "popularity": 46,
       "sitelinks": 11,
-      "pageviews": 1495
+      "pageviews": 1404
     },
     {
       "wikidata_id": "Q632734",
@@ -1404,9 +1508,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 42,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 847
+      "pageviews": 865
     },
     {
       "wikidata_id": "Q635399",
@@ -1427,12 +1531,12 @@
       "website": "http://www.azw.at/startpage.php?lang_id=en",
       "wikipedia_en": "Architekturzentrum Wien",
       "wikipedia_pt": "Centro Arquitetônico de Viena",
-      "opening_hours": "Mo-Su 10:00-19:00",
+      "opening_hours": "Th-Tu 10:00-18:00; We 10:00-20:00; Dec 24,Dec 31 10:00-14:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 42,
       "sitelinks": 15,
-      "pageviews": 1121
+      "pageviews": 994
     },
     {
       "wikidata_id": "Q638493",
@@ -1456,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 64,
+      "popularity": 63,
       "sitelinks": 10,
-      "pageviews": 6476
+      "pageviews": 6412
     },
     {
       "wikidata_id": "Q640184",
@@ -1482,9 +1586,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 598
+      "pageviews": 513
     },
     {
       "wikidata_id": "Q641312",
@@ -1508,9 +1612,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 56,
+      "popularity": 54,
       "sitelinks": 4,
-      "pageviews": 3286
+      "pageviews": 3018
     },
     {
       "wikidata_id": "Q651030",
@@ -1534,9 +1638,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 64,
+      "popularity": 62,
       "sitelinks": 16,
-      "pageviews": 6465
+      "pageviews": 6247
     },
     {
       "wikidata_id": "Q662652",
@@ -1560,9 +1664,9 @@
       "opening_hours": "10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 20,
-      "popularity": 97,
+      "popularity": 98,
       "sitelinks": 33,
-      "pageviews": 147353
+      "pageviews": 152246
     },
     {
       "wikidata_id": "Q663022",
@@ -1586,9 +1690,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 53,
+      "popularity": 51,
       "sitelinks": 8,
-      "pageviews": 2414
+      "pageviews": 2373
     },
     {
       "wikidata_id": "Q663602",
@@ -1638,9 +1742,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 54,
+      "popularity": 52,
       "sitelinks": 12,
-      "pageviews": 2549
+      "pageviews": 2418
     },
     {
       "wikidata_id": "Q665769",
@@ -1658,15 +1762,15 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Perchtoldsdorf_(3).JPG",
       "is_unesco": false,
-      "website": "http://www.burg-perchtoldsdorf.at/",
+      "website": "https://www.burg-perchtoldsdorf.at/",
       "wikipedia_en": "Burg Perchtoldsdorf",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 36,
       "sitelinks": 7,
-      "pageviews": 676
+      "pageviews": 585
     },
     {
       "wikidata_id": "Q666071",
@@ -1690,9 +1794,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 53,
+      "popularity": 50,
       "sitelinks": 7,
-      "pageviews": 2447
+      "pageviews": 2075
     },
     {
       "wikidata_id": "Q666587",
@@ -1716,9 +1820,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 41,
       "sitelinks": 6,
-      "pageviews": 961
+      "pageviews": 928
     },
     {
       "wikidata_id": "Q666637",
@@ -1742,9 +1846,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 42,
       "sitelinks": 9,
-      "pageviews": 1104
+      "pageviews": 999
     },
     {
       "wikidata_id": "Q666683",
@@ -1768,9 +1872,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 53,
       "sitelinks": 10,
-      "pageviews": 2859
+      "pageviews": 2738
     },
     {
       "wikidata_id": "Q666713",
@@ -1791,12 +1895,12 @@
       "website": "https://www.onb.ac.at/museen/globenmuseum",
       "wikipedia_en": "Globe Museum",
       "wikipedia_pt": null,
-      "opening_hours": "Jun-Sep Fr-We 10:00-18:00; Jun-Sep Th 10:00-21:00; Oct-May Tu,We,Fr-Su 10:00-18:00; Oct-May Th 10:00-21:00",
+      "opening_hours": "Tu-Su 10:00-18:00; 2026 Nov 01-2027 Jan 04 Th 10:00-21:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 55,
+      "popularity": 53,
       "sitelinks": 11,
-      "pageviews": 2772
+      "pageviews": 2622
     },
     {
       "wikidata_id": "Q666817",
@@ -1820,16 +1924,16 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 58,
+      "popularity": 56,
       "sitelinks": 8,
-      "pageviews": 3988
+      "pageviews": 3618
     },
     {
       "wikidata_id": "Q668596",
       "osm_id": "way/244253844",
       "name_en": "Bohemian Prater",
       "name_pt": null,
-      "description_en": null,
+      "description_en": "amusement park in Vienna",
       "description_pt": null,
       "category": "park",
       "lat": 48.165,
@@ -1846,9 +1950,9 @@
       "opening_hours": "Mo-Fr 11:00-20:00; Sa, Su 10:00-21:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 46,
+      "popularity": 53,
       "sitelinks": 7,
-      "pageviews": 1195
+      "pageviews": 2681
     },
     {
       "wikidata_id": "Q670068",
@@ -1872,9 +1976,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 48,
+      "popularity": 46,
       "sitelinks": 11,
-      "pageviews": 1530
+      "pageviews": 1479
+    },
+    {
+      "wikidata_id": "Q670841",
+      "osm_id": "node/197884491",
+      "name_en": "Leopoldsberg",
+      "name_pt": null,
+      "description_en": "hill in Vienna, Austria",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2789,
+      "lng": 16.3453,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/D%C3%B6bling_%28Wien%29_-_Leopoldsberg_%283%29.JPG/960px-D%C3%B6bling_%28Wien%29_-_Leopoldsberg_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "C.Stadler/Bwag",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Leopoldsberg_(3).JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Leopoldsberg",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 58,
+      "sitelinks": 14,
+      "pageviews": 4272
     },
     {
       "wikidata_id": "Q670935",
@@ -1898,9 +2028,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 66,
+      "popularity": 64,
       "sitelinks": 12,
-      "pageviews": 8378
+      "pageviews": 7403
     },
     {
       "wikidata_id": "Q672373",
@@ -1924,9 +2054,9 @@
       "opening_hours": "Tu-Su 10:00-18:00, Th 10:00-21:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 62,
+      "popularity": 60,
       "sitelinks": 8,
-      "pageviews": 5602
+      "pageviews": 5282
     },
     {
       "wikidata_id": "Q672906",
@@ -1950,9 +2080,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 48,
+      "popularity": 46,
       "sitelinks": 10,
-      "pageviews": 1457
+      "pageviews": 1410
     },
     {
       "wikidata_id": "Q673479",
@@ -1976,9 +2106,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
+      "popularity": 63,
       "sitelinks": 10,
-      "pageviews": 7303
+      "pageviews": 6838
     },
     {
       "wikidata_id": "Q677548",
@@ -1999,12 +2129,12 @@
       "website": "http://www.kunsthallewien.at/",
       "wikipedia_en": "Kunsthalle Wien",
       "wikipedia_pt": null,
-      "opening_hours": "Tu-We, Fr-Su 10:00-18:00; Th 10:00-20:00",
+      "opening_hours": "Tu-Su 10:00-18:00; Dec 24 off; Dec 31 10:00-16:00; Jan 01 12:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 52,
-      "sitelinks": 9,
-      "pageviews": 2266
+      "popularity": 50,
+      "sitelinks": 10,
+      "pageviews": 2021
     },
     {
       "wikidata_id": "Q677602",
@@ -2025,16 +2155,16 @@
       "website": "http://www.botanik.univie.ac.at/hbv/",
       "wikipedia_en": "Botanical Garden of the University of Vienna",
       "wikipedia_pt": "Jardim Botânico da Universidade de Viena",
-      "opening_hours": "Apr-Sep 10:00-18:00, Feb-Mar 10:00-17:00, Oct 10:00-17:00, Nov-Dec 10:00-16:00, Jan 10:00-16:00",
+      "opening_hours": "Apr-Sep 10:00-18:00; Feb,Mar,Oct 10:00-17:00; Nov-Jan 10:00-16:00; Dec 24-Jan Su[1] off",
       "fee": "no",
       "avg_visit_minutes": 45,
-      "popularity": 50,
+      "popularity": 46,
       "sitelinks": 11,
-      "pageviews": 1854
+      "pageviews": 1460
     },
     {
       "wikidata_id": "Q684221",
-      "osm_id": "node/330374215",
+      "osm_id": "way/1571784952",
       "name_en": "Armenian church Vienna",
       "name_pt": null,
       "description_en": "church",
@@ -2048,13 +2178,13 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Armenierplatz_03.JPG",
       "is_unesco": false,
-      "website": null,
+      "website": "https://aakg.at/",
       "wikipedia_en": null,
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "Su 09:00-13:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 4,
+      "popularity": 3,
       "sitelinks": 4,
       "pageviews": 0
     },
@@ -2080,9 +2210,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 66,
+      "popularity": 65,
       "sitelinks": 13,
-      "pageviews": 8119
+      "pageviews": 7994
     },
     {
       "wikidata_id": "Q684821",
@@ -2106,9 +2236,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
+      "popularity": 61,
       "sitelinks": 27,
-      "pageviews": 5850
+      "pageviews": 5445
     },
     {
       "wikidata_id": "Q686443",
@@ -2129,12 +2259,12 @@
       "website": "https://www.onb.ac.at/museen/esperantomuseum",
       "wikipedia_en": "Esperanto Museum and Collection of Planned Languages",
       "wikipedia_pt": null,
-      "opening_hours": "Jun-Sep Fr-We 10:00-18:00; Jun-Sep Th 10:00-21:00; Oct-May Tu,We,Fr-Su 10:00-18:00; Oct-May Th 10:00-21:00",
+      "opening_hours": "Tu-Su 10:00-18:00; 2026 Nov 01-2027 Jan 04 Th 10:00-21:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 40,
       "sitelinks": 21,
-      "pageviews": 1180
+      "pageviews": 890
     },
     {
       "wikidata_id": "Q686468",
@@ -2158,9 +2288,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 81,
+      "popularity": 80,
       "sitelinks": 37,
-      "pageviews": 33055
+      "pageviews": 30709
     },
     {
       "wikidata_id": "Q686488",
@@ -2184,9 +2314,9 @@
       "opening_hours": "PH,Th-Mo 10:00-18:00; Tu 10:00-21:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 63,
+      "popularity": 60,
       "sitelinks": 13,
-      "pageviews": 5926
+      "pageviews": 5283
     },
     {
       "wikidata_id": "Q686544",
@@ -2210,9 +2340,9 @@
       "opening_hours": "Mo-Su 10:00-24:00",
       "fee": "yes",
       "avg_visit_minutes": 15,
-      "popularity": 68,
+      "popularity": 66,
       "sitelinks": 28,
-      "pageviews": 9756
+      "pageviews": 8674
     },
     {
       "wikidata_id": "Q686552",
@@ -2236,9 +2366,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 60,
       "sitelinks": 12,
-      "pageviews": 5328
+      "pageviews": 5043
     },
     {
       "wikidata_id": "Q686580",
@@ -2262,9 +2392,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 68,
+      "popularity": 67,
       "sitelinks": 11,
-      "pageviews": 9775
+      "pageviews": 9167
     },
     {
       "wikidata_id": "Q686720",
@@ -2288,9 +2418,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 86,
+      "popularity": 85,
       "sitelinks": 34,
-      "pageviews": 51255
+      "pageviews": 47012
     },
     {
       "wikidata_id": "Q688468",
@@ -2316,7 +2446,7 @@
       "avg_visit_minutes": 30,
       "popularity": 72,
       "sitelinks": 15,
-      "pageviews": 14746
+      "pageviews": 14267
     },
     {
       "wikidata_id": "Q688472",
@@ -2340,9 +2470,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 30,
-      "popularity": 64,
+      "popularity": 61,
       "sitelinks": 15,
-      "pageviews": 6506
+      "pageviews": 5677
     },
     {
       "wikidata_id": "Q688524",
@@ -2366,9 +2496,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 54,
       "sitelinks": 12,
-      "pageviews": 3002
+      "pageviews": 2895
     },
     {
       "wikidata_id": "Q688555",
@@ -2392,9 +2522,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 58,
+      "popularity": 55,
       "sitelinks": 16,
-      "pageviews": 3666
+      "pageviews": 3249
     },
     {
       "wikidata_id": "Q688568",
@@ -2418,9 +2548,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 52,
       "sitelinks": 9,
-      "pageviews": 2846
+      "pageviews": 2421
     },
     {
       "wikidata_id": "Q688588",
@@ -2444,9 +2574,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 66,
+      "popularity": 64,
       "sitelinks": 14,
-      "pageviews": 8007
+      "pageviews": 6948
     },
     {
       "wikidata_id": "Q688614",
@@ -2470,9 +2600,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 74,
+      "popularity": 72,
       "sitelinks": 22,
-      "pageviews": 16398
+      "pageviews": 14872
     },
     {
       "wikidata_id": "Q688704",
@@ -2493,12 +2623,12 @@
       "website": "http://www.nhm-wien.ac.at/",
       "wikipedia_en": "Natural History Museum, Vienna",
       "wikipedia_pt": "Museu de História Natural de Viena",
-      "opening_hours": "Th-Mo 09:00-18:30; We 09:00-21:00",
+      "opening_hours": "Th-Mo 09:00-18:00; We 09:00-21:00; Dec 25,Jan 01 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 76,
+      "popularity": 74,
       "sitelinks": 43,
-      "pageviews": 19885
+      "pageviews": 18174
     },
     {
       "wikidata_id": "Q689008",
@@ -2522,9 +2652,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 67,
+      "popularity": 66,
       "sitelinks": 13,
-      "pageviews": 9309
+      "pageviews": 8663
     },
     {
       "wikidata_id": "Q689043",
@@ -2548,9 +2678,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 63,
+      "popularity": 62,
       "sitelinks": 13,
-      "pageviews": 5971
+      "pageviews": 5918
     },
     {
       "wikidata_id": "Q689951",
@@ -2571,12 +2701,12 @@
       "website": "https://www.mumok.at",
       "wikipedia_en": "Mumok",
       "wikipedia_pt": "MUMOK",
-      "opening_hours": "Tu-Su 10:00-18:00; Mo off",
+      "opening_hours": "Tu-Su, PH 10:00-18:00; Dec 24 10:00-14:00; Dec 31 10:00-16:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 61,
+      "popularity": 59,
       "sitelinks": 18,
-      "pageviews": 5302
+      "pageviews": 4535
     },
     {
       "wikidata_id": "Q691284",
@@ -2600,9 +2730,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 30,
       "sitelinks": 5,
-      "pageviews": 360
+      "pageviews": 346
     },
     {
       "wikidata_id": "Q692117",
@@ -2626,9 +2756,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 63,
+      "popularity": 62,
       "sitelinks": 12,
-      "pageviews": 6385
+      "pageviews": 6108
     },
     {
       "wikidata_id": "Q693869",
@@ -2646,15 +2776,15 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Augustinian_Church_Vienna.jpg",
       "is_unesco": false,
-      "website": "http://www.augustinerkirche.at/augustinus.php",
+      "website": "https://augustinerkirche.at",
       "wikipedia_en": "Augustinian Church, Vienna",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 74,
+      "popularity": 73,
       "sitelinks": 16,
-      "pageviews": 17013
+      "pageviews": 16522
     },
     {
       "wikidata_id": "Q693884",
@@ -2678,9 +2808,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 30,
-      "popularity": 75,
+      "popularity": 74,
       "sitelinks": 20,
-      "pageviews": 18104
+      "pageviews": 16984
     },
     {
       "wikidata_id": "Q694043",
@@ -2704,9 +2834,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 54,
+      "popularity": 52,
       "sitelinks": 9,
-      "pageviews": 2637
+      "pageviews": 2478
     },
     {
       "wikidata_id": "Q694747",
@@ -2730,9 +2860,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
+      "popularity": 64,
       "sitelinks": 27,
-      "pageviews": 7534
+      "pageviews": 6960
     },
     {
       "wikidata_id": "Q694810",
@@ -2756,9 +2886,9 @@
       "opening_hours": "We-Mo,PH 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 64,
+      "popularity": 62,
       "sitelinks": 18,
-      "pageviews": 7010
+      "pageviews": 6242
     },
     {
       "wikidata_id": "Q695126",
@@ -2782,9 +2912,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 66,
+      "popularity": 64,
       "sitelinks": 18,
-      "pageviews": 8391
+      "pageviews": 7212
     },
     {
       "wikidata_id": "Q695321",
@@ -2808,9 +2938,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 75,
+      "popularity": 74,
       "sitelinks": 15,
-      "pageviews": 17963
+      "pageviews": 17135
     },
     {
       "wikidata_id": "Q695388",
@@ -2834,9 +2964,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 46,
       "sitelinks": 14,
-      "pageviews": 1662
+      "pageviews": 1462
     },
     {
       "wikidata_id": "Q696262",
@@ -2860,9 +2990,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 2014
+      "pageviews": 1694
+    },
+    {
+      "wikidata_id": "Q697119",
+      "osm_id": "node/195763017",
+      "name_en": "Kahlenberg",
+      "name_pt": null,
+      "description_en": "mountain in the Vienna Woods in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2761,
+      "lng": 16.3333,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/D%C3%B6bling_%28Wien%29_-_Kahlenberg.JPG/960px-D%C3%B6bling_%28Wien%29_-_Kahlenberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "C.Stadler/Bwag",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Kahlenberg.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Kahlenberg",
+      "wikipedia_pt": "Kahlenberg",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 74,
+      "sitelinks": 25,
+      "pageviews": 17003
     },
     {
       "wikidata_id": "Q697145",
@@ -2886,9 +3042,9 @@
       "opening_hours": "09:00-18:00; May 01-Nov 15 10:00-16:00; Nov 16-Apr 30",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
+      "popularity": 64,
       "sitelinks": 20,
-      "pageviews": 7135
+      "pageviews": 7068
     },
     {
       "wikidata_id": "Q697208",
@@ -2912,9 +3068,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 78,
-      "sitelinks": 21,
-      "pageviews": 24549
+      "popularity": 77,
+      "sitelinks": 22,
+      "pageviews": 23657
     },
     {
       "wikidata_id": "Q697527",
@@ -2938,9 +3094,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 77,
+      "popularity": 75,
       "sitelinks": 27,
-      "pageviews": 22421
+      "pageviews": 19734
     },
     {
       "wikidata_id": "Q697578",
@@ -2964,9 +3120,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 81,
+      "popularity": 80,
       "sitelinks": 22,
-      "pageviews": 31434
+      "pageviews": 29101
     },
     {
       "wikidata_id": "Q697944",
@@ -2992,7 +3148,7 @@
       "avg_visit_minutes": 30,
       "popularity": 74,
       "sitelinks": 11,
-      "pageviews": 17338
+      "pageviews": 17502
     },
     {
       "wikidata_id": "Q699937",
@@ -3016,9 +3172,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 70,
+      "popularity": 69,
       "sitelinks": 18,
-      "pageviews": 11786
+      "pageviews": 11382
     },
     {
       "wikidata_id": "Q699943",
@@ -3042,9 +3198,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 64,
+      "popularity": 62,
       "sitelinks": 27,
-      "pageviews": 6966
+      "pageviews": 6164
     },
     {
       "wikidata_id": "Q699952",
@@ -3068,9 +3224,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 65,
       "sitelinks": 16,
-      "pageviews": 8622
+      "pageviews": 7653
     },
     {
       "wikidata_id": "Q700128",
@@ -3094,9 +3250,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 79,
+      "popularity": 78,
       "sitelinks": 25,
-      "pageviews": 27423
+      "pageviews": 26329
     },
     {
       "wikidata_id": "Q700199",
@@ -3120,9 +3276,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
+      "popularity": 63,
       "sitelinks": 20,
-      "pageviews": 7191
+      "pageviews": 6396
     },
     {
       "wikidata_id": "Q700751",
@@ -3143,12 +3299,12 @@
       "website": "https://www.hgm.at/",
       "wikipedia_en": "Museum of Military History, Vienna",
       "wikipedia_pt": "Museu de História Militar de Viena",
-      "opening_hours": "Mo-Su 09:00-17:00",
+      "opening_hours": "Tu-Su 09:00-17:00; Jan 01,Dec 24,Dec 25,Easter -1 day off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 74,
+      "popularity": 73,
       "sitelinks": 29,
-      "pageviews": 17773
+      "pageviews": 16023
     },
     {
       "wikidata_id": "Q700753",
@@ -3172,9 +3328,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 71,
-      "sitelinks": 24,
-      "pageviews": 12379
+      "popularity": 69,
+      "sitelinks": 25,
+      "pageviews": 11417
     },
     {
       "wikidata_id": "Q700863",
@@ -3198,9 +3354,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 44,
       "sitelinks": 11,
-      "pageviews": 1460
+      "pageviews": 1247
     },
     {
       "wikidata_id": "Q701345",
@@ -3250,9 +3406,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 66,
+      "popularity": 63,
       "sitelinks": 8,
-      "pageviews": 7744
+      "pageviews": 6933
     },
     {
       "wikidata_id": "Q701662",
@@ -3276,9 +3432,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 78,
+      "popularity": 77,
       "sitelinks": 21,
-      "pageviews": 24013
+      "pageviews": 22727
     },
     {
       "wikidata_id": "Q701837",
@@ -3302,9 +3458,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 62,
+      "popularity": 60,
       "sitelinks": 15,
-      "pageviews": 5450
+      "pageviews": 4916
     },
     {
       "wikidata_id": "Q701941",
@@ -3328,9 +3484,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 41,
+      "popularity": 38,
       "sitelinks": 5,
-      "pageviews": 756
+      "pageviews": 716
     },
     {
       "wikidata_id": "Q702121",
@@ -3342,11 +3498,11 @@
       "category": "landmark",
       "lat": 48.20805,
       "lng": 16.3587,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Austria_Parlament_Front-Ausschnitt.jpg/960px-Austria_Parlament_Front-Ausschnitt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": null,
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Austria_Parlament_Front-Ausschnitt.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Wien_-_Parlament%2C_Tag_der_offenen_T%C3%BCr_%2814.1.2023%29.JPG/960px-Wien_-_Parlament%2C_Tag_der_offenen_T%C3%BCr_%2814.1.2023%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "C.Stadler/Bwag",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien_-_Parlament,_Tag_der_offenen_T%C3%BCr_(14.1.2023).JPG",
       "is_unesco": false,
       "website": "http://www.parlinkom.gv.at/",
       "wikipedia_en": "Austrian Parliament Building",
@@ -3354,9 +3510,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 81,
+      "popularity": 80,
       "sitelinks": 23,
-      "pageviews": 32565
+      "pageviews": 30063
     },
     {
       "wikidata_id": "Q726700",
@@ -3380,9 +3536,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 51,
+      "popularity": 47,
       "sitelinks": 8,
-      "pageviews": 1903
+      "pageviews": 1643
     },
     {
       "wikidata_id": "Q752283",
@@ -3406,35 +3562,9 @@
       "opening_hours": "Apr-Sep 09:00-18:30; Oct 09:00-17:30; Nov-Jan 09:00-16:30; Feb 09:00-17:00; Mar 09:00-17:30",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 77,
+      "popularity": 76,
       "sitelinks": 37,
-      "pageviews": 23383
-    },
-    {
-      "wikidata_id": "Q760198",
-      "osm_id": "way/27813924",
-      "name_en": "Augartenbrücke",
-      "name_pt": null,
-      "description_en": "bridge in Vienna",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 48.2189,
-      "lng": 16.3703,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Augartenbr%C3%BCcke%2C_Vienna.jpg/960px-Augartenbr%C3%BCcke%2C_Vienna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Thomas Ledl",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Augartenbr%C3%BCcke,_Vienna.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Augartenbrücke",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 34,
-      "sitelinks": 3,
-      "pageviews": 397
+      "pageviews": 21978
     },
     {
       "wikidata_id": "Q774259",
@@ -3458,9 +3588,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 50,
+      "popularity": 48,
       "sitelinks": 8,
-      "pageviews": 1874
+      "pageviews": 1801
     },
     {
       "wikidata_id": "Q783523",
@@ -3510,7 +3640,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 4,
+      "popularity": 3,
       "sitelinks": 4,
       "pageviews": 0
     },
@@ -3536,9 +3666,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 64,
       "sitelinks": 7,
-      "pageviews": 7653
+      "pageviews": 7045
     },
     {
       "wikidata_id": "Q814141",
@@ -3562,7 +3692,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 4,
+      "popularity": 3,
       "sitelinks": 4,
       "pageviews": 0
     },
@@ -3588,35 +3718,9 @@
       "opening_hours": "We-Fr 10:00-16:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 44,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 1067
-    },
-    {
-      "wikidata_id": "Q854274",
-      "osm_id": "way/603469190",
-      "name_en": "District Museum Brigittenau",
-      "name_pt": null,
-      "description_en": "museum",
-      "description_pt": "museu na Áustria",
-      "category": "museum",
-      "lat": 48.2342778,
-      "lng": 16.3829444,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bezirksmuseum_Brigittenau_bei_Nacht.jpg/960px-Bezirksmuseum_Brigittenau_bei_Nacht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wolfgang Bauer",
-      "image_license": "CC0",
-      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Bezirksmuseum_Brigittenau_bei_Nacht.jpg",
-      "is_unesco": false,
-      "website": "http://www.bezirksmuseum.at/default/index.php?id=186",
-      "wikipedia_en": "District Museum Brigittenau",
-      "wikipedia_pt": null,
-      "opening_hours": "Th 17:00-19:00; Su 10:00-12:00; PH,SH off",
-      "fee": "no",
-      "avg_visit_minutes": 90,
-      "popularity": 32,
-      "sitelinks": 3,
-      "pageviews": 326
+      "pageviews": 930
     },
     {
       "wikidata_id": "Q854284",
@@ -3640,8 +3744,34 @@
       "opening_hours": "Th 16:00-19:00; PH off; SH off",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 4,
+      "popularity": 3,
       "sitelinks": 4,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q866020",
+      "osm_id": null,
+      "name_en": "Bisamberg",
+      "name_pt": null,
+      "description_en": "mountain in Lower Austria and Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.3207592,
+      "lng": 16.363003,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Blick_vom_Leopoldsberg_5.JPG/960px-Blick_vom_Leopoldsberg_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "User:My Friend",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Blick_vom_Leopoldsberg_5.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 5,
+      "sitelinks": 8,
       "pageviews": 0
     },
     {
@@ -3666,9 +3796,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 72,
+      "popularity": 70,
       "sitelinks": 12,
-      "pageviews": 13749
+      "pageviews": 12926
     },
     {
       "wikidata_id": "Q871525",
@@ -3680,11 +3810,11 @@
       "category": "landmark",
       "lat": 48.210833,
       "lng": 16.370278,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Wien.Hofburg10.jpg/960px-Wien.Hofburg10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Georges Jansoone",
-      "image_license": "CC BY 2.5",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien.Hofburg10.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Vindobona_250-300.svg/960px-Vindobona_250-300.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "eigene Arbeit",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Vindobona_250-300.svg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Vindobona",
@@ -3694,7 +3824,7 @@
       "avg_visit_minutes": 20,
       "popularity": 89,
       "sitelinks": 33,
-      "pageviews": 69521
+      "pageviews": 66873
     },
     {
       "wikidata_id": "Q872769",
@@ -3718,9 +3848,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 39,
       "sitelinks": 13,
-      "pageviews": 776
+      "pageviews": 758
     },
     {
       "wikidata_id": "Q873332",
@@ -3744,9 +3874,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 61,
+      "popularity": 60,
       "sitelinks": 15,
-      "pageviews": 5124
+      "pageviews": 4963
     },
     {
       "wikidata_id": "Q873416",
@@ -3770,9 +3900,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 57,
+      "popularity": 55,
       "sitelinks": 9,
-      "pageviews": 3549
+      "pageviews": 3388
     },
     {
       "wikidata_id": "Q873715",
@@ -3796,9 +3926,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 69,
+      "popularity": 68,
       "sitelinks": 10,
-      "pageviews": 10287
+      "pageviews": 10393
+    },
+    {
+      "wikidata_id": "Q873879",
+      "osm_id": "node/2126939933",
+      "name_en": "Laaer Berg",
+      "name_pt": null,
+      "description_en": "mountain",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1604,
+      "lng": 16.3939,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/KurparkOberlaa5.JPG/960px-KurparkOberlaa5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": null,
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:KurparkOberlaa5.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 5,
+      "sitelinks": 9,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q873895",
@@ -3822,9 +3978,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 47,
+      "popularity": 44,
       "sitelinks": 6,
-      "pageviews": 1359
+      "pageviews": 1227
+    },
+    {
+      "wikidata_id": "Q873943",
+      "osm_id": "node/197896723",
+      "name_en": "Hermannskogel",
+      "name_pt": "Hermannskogel",
+      "description_en": "mountain in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2707124,
+      "lng": 16.2945789,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Hermannskogel_von_Zwei_Geh%C3%A4ngte_03.jpg/960px-Hermannskogel_von_Zwei_Geh%C3%A4ngte_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hermannskogel_von_Zwei_Geh%C3%A4ngte_03.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Hermannskogel",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 52,
+      "sitelinks": 14,
+      "pageviews": 2457
     },
     {
       "wikidata_id": "Q874156",
@@ -3848,9 +4030,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 873
+      "pageviews": 588
     },
     {
       "wikidata_id": "Q874615",
@@ -3874,9 +4056,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 57,
+      "popularity": 55,
       "sitelinks": 20,
-      "pageviews": 3478
+      "pageviews": 3122
+    },
+    {
+      "wikidata_id": "Q874710",
+      "osm_id": "node/291154555",
+      "name_en": "Gallitzinberg",
+      "name_pt": null,
+      "description_en": "mountain of Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.219421,
+      "lng": 16.275701,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Gallitzinberg.JPG/960px-Gallitzinberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Otberg",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Gallitzinberg.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Gallitzinberg",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 47,
+      "sitelinks": 8,
+      "pageviews": 1634
     },
     {
       "wikidata_id": "Q874905",
@@ -3900,9 +4108,9 @@
       "opening_hours": "Mo-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 75,
-      "popularity": 63,
+      "popularity": 62,
       "sitelinks": 11,
-      "pageviews": 6058
+      "pageviews": 5820
     },
     {
       "wikidata_id": "Q874951",
@@ -3926,9 +4134,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 58,
       "sitelinks": 12,
-      "pageviews": 4738
+      "pageviews": 4412
     },
     {
       "wikidata_id": "Q875280",
@@ -3952,9 +4160,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 39,
+      "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 621
+      "pageviews": 584
     },
     {
       "wikidata_id": "Q875419",
@@ -3978,9 +4186,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 20,
+      "popularity": 14,
       "sitelinks": 7,
-      "pageviews": 112
+      "pageviews": 86
     },
     {
       "wikidata_id": "Q875751",
@@ -4001,12 +4209,12 @@
       "website": "https://www.bundesgaerten.at/hofburggaerten/Volksgarten.html",
       "wikipedia_en": "Volksgarten, Vienna",
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "Mar: 07:00-19:00; Apr-Oct 06:00-22:00; Nov-Feb 07:00-17:30",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 68,
+      "popularity": 66,
       "sitelinks": 14,
-      "pageviews": 9385
+      "pageviews": 8449
     },
     {
       "wikidata_id": "Q875758",
@@ -4030,9 +4238,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 43,
       "sitelinks": 7,
-      "pageviews": 1339
+      "pageviews": 1073
+    },
+    {
+      "wikidata_id": "Q875933",
+      "osm_id": null,
+      "name_en": "Wiener Pforte",
+      "name_pt": null,
+      "description_en": null,
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.3049,
+      "lng": 16.343,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 6,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q876053",
@@ -4056,9 +4290,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 56,
+      "popularity": 54,
       "sitelinks": 9,
-      "pageviews": 3308
+      "pageviews": 2939
+    },
+    {
+      "wikidata_id": "Q876564",
+      "osm_id": null,
+      "name_en": "Hohe Warte",
+      "name_pt": null,
+      "description_en": "hill in Vienna, Austria",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2494,
+      "lng": 16.3578,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/D%C3%B6bling_%28Wien%29_-_Stadion_Hohe_Warte.JPG/960px-D%C3%B6bling_%28Wien%29_-_Stadion_Hohe_Warte.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "C.Stadler/Bwag",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Stadion_Hohe_Warte.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Hohe Warte (Vienna)",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 49,
+      "sitelinks": 9,
+      "pageviews": 1844
     },
     {
       "wikidata_id": "Q877153",
@@ -4082,9 +4342,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
+      "popularity": 42,
       "sitelinks": 5,
-      "pageviews": 1203
+      "pageviews": 1057
     },
     {
       "wikidata_id": "Q877298",
@@ -4108,9 +4368,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 37,
       "sitelinks": 6,
-      "pageviews": 697
+      "pageviews": 630
     },
     {
       "wikidata_id": "Q877414",
@@ -4160,9 +4420,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 66,
       "sitelinks": 9,
-      "pageviews": 10165
+      "pageviews": 8806
     },
     {
       "wikidata_id": "Q877610",
@@ -4212,9 +4472,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 46,
       "sitelinks": 15,
-      "pageviews": 1500
+      "pageviews": 1403
     },
     {
       "wikidata_id": "Q877703",
@@ -4264,9 +4524,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 62,
+      "popularity": 60,
       "sitelinks": 12,
-      "pageviews": 5408
+      "pageviews": 4946
     },
     {
       "wikidata_id": "Q906333",
@@ -4290,7 +4550,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 4,
+      "popularity": 3,
       "sitelinks": 4,
       "pageviews": 0
     },
@@ -4316,35 +4576,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 61,
+      "popularity": 59,
       "sitelinks": 5,
-      "pageviews": 4986
-    },
-    {
-      "wikidata_id": "Q944903",
-      "osm_id": "relation/151159",
-      "name_en": "Palais Gomperz",
-      "name_pt": null,
-      "description_en": "palace",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 48.2025,
-      "lng": 16.3706,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Palais_Gomperz_Sep_2006_005.jpg/960px-Palais_Gomperz_Sep_2006_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Gryffindor",
-      "image_license": "CC BY 2.5",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Palais_Gomperz_Sep_2006_005.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Palais Gomperz",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 34,
-      "sitelinks": 3,
-      "pageviews": 418
+      "pageviews": 4759
     },
     {
       "wikidata_id": "Q950675",
@@ -4368,35 +4602,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 66,
+      "popularity": 65,
       "sitelinks": 6,
-      "pageviews": 8072
-    },
-    {
-      "wikidata_id": "Q960813",
-      "osm_id": "way/892632658",
-      "name_en": "Christ Church",
-      "name_pt": null,
-      "description_en": "Anglican church in Vienna, Austria",
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.1973,
-      "lng": 16.382,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/20050320_114648_christ_church_vienna.jpg/960px-20050320_114648_christ_church_vienna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Claus Rainer Michalek",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:20050320_114648_christ_church_vienna.jpg",
-      "is_unesco": false,
-      "website": "http://www.christchurchvienna.org",
-      "wikipedia_en": "Christ Church, Vienna",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 48,
-      "sitelinks": 3,
-      "pageviews": 1450
+      "pageviews": 7983
     },
     {
       "wikidata_id": "Q973191",
@@ -4420,9 +4628,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 41,
+      "popularity": 37,
       "sitelinks": 7,
-      "pageviews": 761
+      "pageviews": 685
     },
     {
       "wikidata_id": "Q990425",
@@ -4472,9 +4680,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 54,
+      "popularity": 51,
       "sitelinks": 6,
-      "pageviews": 2576
+      "pageviews": 2368
     },
     {
       "wikidata_id": "Q1014945",
@@ -4486,11 +4694,11 @@
       "category": "park",
       "lat": 48.2042806,
       "lng": 16.3658194,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/AT-13768_Palmenhaus_Burggarten_05.JPG/960px-AT-13768_Palmenhaus_Burggarten_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Hubertl",
-      "image_license": "CC BY 3.0 at",
-      "image_license_url": "https://creativecommons.org/licenses/by/3.0/at/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:AT-13768_Palmenhaus_Burggarten_05.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Wien_Burggarten_HDR.jpg/960px-Wien_Burggarten_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Antonio Morales García from Granada, España",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien_Burggarten_HDR.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Burggarten",
@@ -4498,9 +4706,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 59,
+      "popularity": 56,
       "sitelinks": 8,
-      "pageviews": 4108
+      "pageviews": 3480
     },
     {
       "wikidata_id": "Q1019747",
@@ -4550,9 +4758,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 39,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 665
+      "pageviews": 594
     },
     {
       "wikidata_id": "Q1117261",
@@ -4576,87 +4784,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 32,
       "sitelinks": 7,
-      "pageviews": 463
-    },
-    {
-      "wikidata_id": "Q1237956",
-      "osm_id": "way/155145865",
-      "name_en": "Dominikanerinnenkonvent, Hacking",
-      "name_pt": null,
-      "description_en": "church in Vienna",
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.193,
-      "lng": 16.2628,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hacking_%28Wien%29_-_Kirche_des_Dominikanerinnenkonvents.JPG/960px-Hacking_%28Wien%29_-_Kirche_des_Dominikanerinnenkonvents.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "C.Stadler/Bwag",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hacking_(Wien)_-_Kirche_des_Dominikanerinnenkonvents.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q1240976",
-      "osm_id": "node/1014014659",
-      "name_en": "fontaine de la sirène du Danube",
-      "name_pt": null,
-      "description_en": "water well",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 48.2108,
-      "lng": 16.3653,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Donaunixenbrunnen.jpg/960px-Wien_-_Donaunixenbrunnen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Marek Śliwecki",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien_-_Donaunixenbrunnen.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q1241870",
-      "osm_id": "way/566224106",
-      "name_en": "Donnerbrunnen",
-      "name_pt": null,
-      "description_en": "fountain in Vienna",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 48.2061389,
-      "lng": 16.3707111,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Wien_-_Donnerbrunnen.JPG/960px-Wien_-_Donnerbrunnen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "C.Stadler/Bwag",
-      "image_license": "CC BY-SA 3.0 at",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien_-_Donnerbrunnen.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 431
     },
     {
       "wikidata_id": "Q1244587",
@@ -4680,9 +4810,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 52,
+      "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 2134
+      "pageviews": 1779
     },
     {
       "wikidata_id": "Q1246454",
@@ -4711,32 +4841,6 @@
       "pageviews": 0
     },
     {
-      "wikidata_id": "Q1251467",
-      "osm_id": "way/161296304",
-      "name_en": "Palais Kuffner",
-      "name_pt": null,
-      "description_en": "palace",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 48.2136,
-      "lng": 16.323,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Palais_Kufner_Ottakringerstra%C3%9Fe_118-120.JPG/960px-Palais_Kufner_Ottakringerstra%C3%9Fe_118-120.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Erich Schmid",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Palais_Kufner_Ottakringerstra%C3%9Fe_118-120.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Palais Kuffner",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 33,
-      "sitelinks": 3,
-      "pageviews": 366
-    },
-    {
       "wikidata_id": "Q1255665",
       "osm_id": "way/566224843",
       "name_en": "Monument against war and fascism",
@@ -4758,9 +4862,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 60,
       "sitelinks": 9,
-      "pageviews": 5257
+      "pageviews": 4865
+    },
+    {
+      "wikidata_id": "Q1257989",
+      "osm_id": "node/197942800",
+      "name_en": "Dreimarkstein",
+      "name_pt": null,
+      "description_en": "mountain in the Vienna Woods in Lower Austria at the border to Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2589,
+      "lng": 16.2847,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Am_Dreimarkstein.JPG/960px-Am_Dreimarkstein.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Phoenopard",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Am_Dreimarkstein.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q1270909",
@@ -4784,35 +4914,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 66,
+      "popularity": 63,
       "sitelinks": 6,
-      "pageviews": 7808
-    },
-    {
-      "wikidata_id": "Q1270910",
-      "osm_id": "way/178808073",
-      "name_en": "Döbling Parish Church",
-      "name_pt": null,
-      "description_en": "parish church",
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.2425,
-      "lng": 16.3503,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/D%C3%B6bling_-_Kirche_hl._Paulus_%281%29.JPG/960px-D%C3%B6bling_-_Kirche_hl._Paulus_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "C.Stadler/Bwag",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%B6bling_-_Kirche_hl._Paulus_(1).JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Döbling Parish Church",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 29,
-      "sitelinks": 3,
-      "pageviews": 245
+      "pageviews": 6647
     },
     {
       "wikidata_id": "Q1300447",
@@ -4836,9 +4940,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 43,
+      "popularity": 42,
       "sitelinks": 5,
-      "pageviews": 934
+      "pageviews": 1000
     },
     {
       "wikidata_id": "Q1312815",
@@ -4862,9 +4966,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 379
+      "pageviews": 490
     },
     {
       "wikidata_id": "Q1317970",
@@ -4914,9 +5018,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 39,
       "sitelinks": 4,
-      "pageviews": 867
+      "pageviews": 803
     },
     {
       "wikidata_id": "Q1363888",
@@ -4940,9 +5044,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 41,
+      "popularity": 38,
       "sitelinks": 5,
-      "pageviews": 786
+      "pageviews": 716
     },
     {
       "wikidata_id": "Q1409544",
@@ -4966,35 +5070,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 56,
+      "popularity": 55,
       "sitelinks": 4,
-      "pageviews": 3262
-    },
-    {
-      "wikidata_id": "Q1410738",
-      "osm_id": "way/147412711",
-      "name_en": "Am Schöpfwerk Church",
-      "name_pt": null,
-      "description_en": "church",
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.1591,
-      "lng": 16.3291,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Kirche_am_Sch%C3%B6pfwerk_6.jpg/960px-Kirche_am_Sch%C3%B6pfwerk_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Thomas Ledl",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kirche_am_Sch%C3%B6pfwerk_6.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Am Schöpfwerk Church",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 34,
-      "sitelinks": 3,
-      "pageviews": 410
+      "pageviews": 3156
     },
     {
       "wikidata_id": "Q1434092",
@@ -5015,12 +5093,12 @@
       "website": "https://www.wienmuseum.at/de/standorte/beethoven-pasqualatihaus",
       "wikipedia_en": "Pasqualati House",
       "wikipedia_pt": null,
-      "opening_hours": "Tu-Su,PH 10:00-13:00,14:00-17:00",
+      "opening_hours": "Tu-Su,PH 10:00-13:00,14:00-17:00; Jan 01, May 01, Dec 25 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 55,
       "sitelinks": 4,
-      "pageviews": 3440
+      "pageviews": 3137
     },
     {
       "wikidata_id": "Q1445930",
@@ -5044,35 +5122,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 68,
+      "popularity": 66,
       "sitelinks": 11,
-      "pageviews": 9532
-    },
-    {
-      "wikidata_id": "Q1457371",
-      "osm_id": "way/10198065",
-      "name_en": "Friedhof Mauer",
-      "name_pt": "Friedhof Mauer",
-      "description_en": "cemetery in Vienna",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 48.1536111,
-      "lng": 16.2736111,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Friedhof_Mauer_Graeber.jpg/960px-Friedhof_Mauer_Graeber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "HeinzLW",
-      "image_license": "CC BY-SA 3.0 at",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Friedhof_Mauer_Graeber.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": "Friedhof Mauer",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 5,
-      "sitelinks": 3,
-      "pageviews": 27
+      "pageviews": 8776
     },
     {
       "wikidata_id": "Q1457476",
@@ -5101,58 +5153,6 @@
       "pageviews": 0
     },
     {
-      "wikidata_id": "Q1457853",
-      "osm_id": null,
-      "name_en": "Friedrich-Schmidt-Platz",
-      "name_pt": null,
-      "description_en": "square in Vienna",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 48.211,
-      "lng": 16.3563,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wien_01_Friedrich-Schmidt-Platz_a.jpg/960px-Wien_01_Friedrich-Schmidt-Platz_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Gugerell",
-      "image_license": "CC0",
-      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien_01_Friedrich-Schmidt-Platz_a.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Friedrich-Schmidt-Platz",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 37,
-      "sitelinks": 3,
-      "pageviews": 547
-    },
-    {
-      "wikidata_id": "Q1459712",
-      "osm_id": "node/1462407103",
-      "name_en": "Museum of Art Fakes",
-      "name_pt": null,
-      "description_en": "museum in Vienna",
-      "description_pt": null,
-      "category": "museum",
-      "lat": 48.2076,
-      "lng": 16.3933,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Faelschermuseum_01.jpg/960px-Faelschermuseum_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Peter Gugerell",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Faelschermuseum_01.jpg",
-      "is_unesco": false,
-      "website": "https://www.faelschermuseum.com/",
-      "wikipedia_en": "Museum of Art Fakes",
-      "wikipedia_pt": null,
-      "opening_hours": "Tu-Th 10:00-16:00; Fr-Su 10:00-17:00",
-      "fee": "yes",
-      "avg_visit_minutes": 90,
-      "popularity": 53,
-      "sitelinks": 3,
-      "pageviews": 2347
-    },
-    {
       "wikidata_id": "Q1466545",
       "osm_id": "node/4185985589",
       "name_en": "Josephinum",
@@ -5174,9 +5174,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 45,
       "sitelinks": 10,
-      "pageviews": 1324
+      "pageviews": 1331
     },
     {
       "wikidata_id": "Q1491188",
@@ -5200,9 +5200,9 @@
       "opening_hours": "PH,Mo-Su 11:00-18:00",
       "fee": "no",
       "avg_visit_minutes": 20,
-      "popularity": 19,
+      "popularity": 14,
       "sitelinks": 6,
-      "pageviews": 98
+      "pageviews": 86
     },
     {
       "wikidata_id": "Q1493443",
@@ -5278,9 +5278,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 48,
+      "popularity": 45,
       "sitelinks": 5,
-      "pageviews": 1438
+      "pageviews": 1312
     },
     {
       "wikidata_id": "Q1516408",
@@ -5301,12 +5301,12 @@
       "website": "https://www.wienmuseum.at/virgilkapelle",
       "wikipedia_en": "Vergilius Chapel",
       "wikipedia_pt": null,
-      "opening_hours": "closed \"Vorübergehend geschlossen\"",
+      "opening_hours": "off",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 44,
       "sitelinks": 4,
-      "pageviews": 1518
+      "pageviews": 1259
     },
     {
       "wikidata_id": "Q1521129",
@@ -5330,9 +5330,9 @@
       "opening_hours": "May-Nov: Sa,Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 44,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 1045
+      "pageviews": 961
     },
     {
       "wikidata_id": "Q1546998",
@@ -5356,35 +5356,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 27,
       "sitelinks": 5,
-      "pageviews": 304
-    },
-    {
-      "wikidata_id": "Q1558800",
-      "osm_id": "node/365870563",
-      "name_en": "Gänsemädchenbrunnen",
-      "name_pt": null,
-      "description_en": "water well",
-      "description_pt": null,
-      "category": "monument",
-      "lat": 48.2018611,
-      "lng": 16.3609306,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/G%C3%A4nsem%C3%A4dchenbrunnen_Rahlstiege_3.JPG/960px-G%C3%A4nsem%C3%A4dchenbrunnen_Rahlstiege_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Thomas Ledl ( talk )",
-      "image_license": "CC BY-SA 3.0 at",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:G%C3%A4nsem%C3%A4dchenbrunnen_Rahlstiege_3.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 258
     },
     {
       "wikidata_id": "Q1567009",
@@ -5408,61 +5382,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 37,
       "sitelinks": 4,
-      "pageviews": 634
+      "pageviews": 632
     },
     {
-      "wikidata_id": "Q1572832",
-      "osm_id": "relation/121004",
-      "name_en": "Palais Henckel von Donnersmarck",
+      "wikidata_id": "Q1567167",
+      "osm_id": "node/300079422",
+      "name_en": "Hackenberg, Vienna",
       "name_pt": null,
-      "description_en": "building in Vienna, Austria",
+      "description_en": "mountain",
       "description_pt": null,
-      "category": "palace",
-      "lat": 48.2044,
-      "lng": 16.3771,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Palais_Henckel_von_Donnersmarck_001002.jpg/960px-Palais_Henckel_von_Donnersmarck_001002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Gryffindor stitched by Marku1988 This panoramic image was created with Panorama Perfect (stitched images may differ from reality) .",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Palais_Henckel_von_Donnersmarck_001002.jpg",
+      "category": "nature",
+      "lat": 48.2522,
+      "lng": 16.3156,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hackenberg_060506.jpg/960px-Hackenberg_060506.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Michael Kranewitter, Vienna",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hackenberg_060506.jpg",
       "is_unesco": false,
       "website": null,
-      "wikipedia_en": null,
+      "wikipedia_en": "Hackenberg (Vienna)",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q1590890",
-      "osm_id": "node/1178938407",
-      "name_en": "House of the Heiligenstadt Testament",
-      "name_pt": null,
-      "description_en": "museum in Vienna",
-      "description_pt": "museu na Áustria",
-      "category": "museum",
-      "lat": 48.2548,
-      "lng": 16.3562,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Heiligenstadt_%28Wien%29_-_Beethovenwohnung%2C_Probusgasse_6_%281%29.JPG/960px-Heiligenstadt_%28Wien%29_-_Beethovenwohnung%2C_Probusgasse_6_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "C.Stadler/Bwag",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Heiligenstadt_(Wien)_-_Beethovenwohnung,_Probusgasse_6_(1).JPG",
-      "is_unesco": false,
-      "website": "https://www.wienmuseum.at/de/standorte/beethoven-museum",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": "10:00-13:00,14:00-18:00; Jan 01,May 01,Dec 25 off",
-      "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "popularity": 24,
+      "sitelinks": 9,
+      "pageviews": 205
     },
     {
       "wikidata_id": "Q1591875",
@@ -5486,9 +5434,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 39,
+      "popularity": 35,
       "sitelinks": 4,
-      "pageviews": 649
+      "pageviews": 549
     },
     {
       "wikidata_id": "Q1595231",
@@ -5512,13 +5460,39 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 72,
+      "popularity": 71,
       "sitelinks": 4,
-      "pageviews": 14847
+      "pageviews": 14022
+    },
+    {
+      "wikidata_id": "Q1600359",
+      "osm_id": "node/288379916",
+      "name_en": "Roter Berg, Vienna",
+      "name_pt": null,
+      "description_en": "hill in Vienna, Austria",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1811,
+      "lng": 16.2725,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Roter_Berg_Nord.JPG/960px-Roter_Berg_Nord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Roter_Berg_Nord.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q1623194",
-      "osm_id": "relation/1606455",
+      "osm_id": "node/14371302763",
       "name_en": "Imperial Furniture Museum",
       "name_pt": null,
       "description_en": "museum",
@@ -5535,12 +5509,12 @@
       "website": "https://www.moebelmuseumwien.at/",
       "wikipedia_en": "Imperial Furniture Collection",
       "wikipedia_pt": null,
-      "opening_hours": "Tu-Sa 10:00-23:00; Su 10:00-18:00",
+      "opening_hours": "Tu-Sa,PH 10:00-17:00; Mo off; Dec-Jan SH Mo; Easter 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 49,
       "sitelinks": 4,
-      "pageviews": 2090
+      "pageviews": 1902
     },
     {
       "wikidata_id": "Q1623446",
@@ -5564,9 +5538,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 41,
       "sitelinks": 5,
-      "pageviews": 930
+      "pageviews": 955
     },
     {
       "wikidata_id": "Q1652549",
@@ -5590,35 +5564,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 17,
+      "popularity": 13,
       "sitelinks": 4,
-      "pageviews": 82
-    },
-    {
-      "wikidata_id": "Q1673014",
-      "osm_id": "way/250749895",
-      "name_en": "Redemptorist Church",
-      "name_pt": null,
-      "description_en": "church in Hernals, Vienna",
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.2192,
-      "lng": 16.3222,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hernals_%28Wien%29_-_Marienkirche_%282%29.JPG/960px-Hernals_%28Wien%29_-_Marienkirche_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "C.Stadler/Bwag",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hernals_(Wien)_-_Marienkirche_(2).JPG",
-      "is_unesco": false,
-      "website": "http://hernals.redemptoristen.at",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 77
     },
     {
       "wikidata_id": "Q1674603",
@@ -5668,35 +5616,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 951
-    },
-    {
-      "wikidata_id": "Q1707326",
-      "osm_id": null,
-      "name_en": "Kaiserforum",
-      "name_pt": null,
-      "description_en": "square in Vienna",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 48.205,
-      "lng": 16.3619,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Gottfried_Semper_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_author": "Gottfried Semper, Carl Hasenauer",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Gottfried_Semper_001.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 878
     },
     {
       "wikidata_id": "Q1716827",
@@ -5720,86 +5642,34 @@
       "opening_hours": "Mo-Th,Su 10:00-18:00; Fr 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 56,
+      "popularity": 53,
       "sitelinks": 8,
-      "pageviews": 3202
+      "pageviews": 2848
     },
     {
-      "wikidata_id": "Q1723218",
-      "osm_id": "way/85709041",
-      "name_en": "Palais Cumberland",
+      "wikidata_id": "Q1721785",
+      "osm_id": "node/2811941512",
+      "name_en": "Kaiserzipf",
       "name_pt": null,
-      "description_en": "building in Vienna, Austria",
+      "description_en": "mountain in Austria",
       "description_pt": null,
-      "category": "palace",
-      "lat": 48.1893,
-      "lng": 16.3125889,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Palais_Cumberland.jpg/960px-Palais_Cumberland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Peter Bürgmann",
-      "image_license": "CC BY-SA 2.0 de",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Palais_Cumberland.jpg",
+      "category": "nature",
+      "lat": 48.156368,
+      "lng": 16.213741,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Lainzer_Tiergarten_Kaiserzipf_Kaltbr%C3%BCndlwiese_02.jpg/960px-Lainzer_Tiergarten_Kaiserzipf_Kaltbr%C3%BCndlwiese_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lainzer_Tiergarten_Kaiserzipf_Kaltbr%C3%BCndlwiese_02.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
-      "avg_visit_minutes": 75,
+      "avg_visit_minutes": 90,
       "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q1723658",
-      "osm_id": "way/143604316",
-      "name_en": "Stiftskirche, Vienna",
-      "name_pt": null,
-      "description_en": "church building in Neubau, Austria",
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.2006,
-      "lng": 16.3558,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Wien_07_Stiftskirche_a.jpg/960px-Wien_07_Stiftskirche_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Gugerell",
-      "image_license": "CC0",
-      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien_07_Stiftskirche_a.jpg",
-      "is_unesco": false,
-      "website": "https://www.bundesheer.at/organisation/beitraege/mil_seelsorge/kath_ms/stiftskirche.shtml",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q1733309",
-      "osm_id": "way/177923887",
-      "name_en": "Palais Erzherzog Carl",
-      "name_pt": null,
-      "description_en": "Palace in Vienna",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 48.2038111,
-      "lng": 16.3731694,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Palais_Erzh_Karl-Ypsilanti_eilerst%C3%A4tte_30.JPG/960px-Palais_Erzh_Karl-Ypsilanti_eilerst%C3%A4tte_30.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Erich Schmid",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Palais_Erzh_Karl-Ypsilanti_eilerst%C3%A4tte_30.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 4,
-      "sitelinks": 4,
+      "sitelinks": 6,
       "pageviews": 0
     },
     {
@@ -5824,9 +5694,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 694
+      "pageviews": 600
     },
     {
       "wikidata_id": "Q1742774",
@@ -5850,9 +5720,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 40,
       "sitelinks": 4,
-      "pageviews": 922
+      "pageviews": 858
     },
     {
       "wikidata_id": "Q1773036",
@@ -5876,9 +5746,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 44,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 1067
+      "pageviews": 973
     },
     {
       "wikidata_id": "Q1774470",
@@ -5902,61 +5772,9 @@
       "opening_hours": "We-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 56,
+      "popularity": 53,
       "sitelinks": 4,
-      "pageviews": 3283
-    },
-    {
-      "wikidata_id": "Q1793176",
-      "osm_id": "relation/3612542",
-      "name_en": "Kurpark Oberlaa",
-      "name_pt": null,
-      "description_en": "park in Vienna",
-      "description_pt": null,
-      "category": "park",
-      "lat": 48.1469,
-      "lng": 16.4028,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Oberlaa_Wegesystem.jpg/960px-Oberlaa_Wegesystem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "HeinzLW",
-      "image_license": "CC BY-SA 3.0 at",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Oberlaa_Wegesystem.jpg",
-      "is_unesco": false,
-      "website": "https://www.wien.gv.at/umwelt/parks/anlagen/kurparkoberlaa.html",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": "Nov-Jan: 06:00-18:00; Feb: 06:00-19:00; Mar,Oct: 06:00-20:00; Apr,Sep: 06:00-21:00; May-Aug: 06:00-22:00",
-      "fee": null,
-      "avg_visit_minutes": 45,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q1796038",
-      "osm_id": null,
-      "name_en": "Königinkloster",
-      "name_pt": null,
-      "description_en": null,
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.2067,
-      "lng": 16.3682,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/K%C3%B6niginkloster.JPG/960px-K%C3%B6niginkloster.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Johann Wenzel Zinke ( d:Q21083243 ).",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6niginkloster.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 2621
     },
     {
       "wikidata_id": "Q1824069",
@@ -5980,9 +5798,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 68,
+      "popularity": 67,
       "sitelinks": 15,
-      "pageviews": 9783
+      "pageviews": 9172
     },
     {
       "wikidata_id": "Q1826745",
@@ -6006,35 +5824,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 62,
+      "popularity": 60,
       "sitelinks": 6,
-      "pageviews": 5607
+      "pageviews": 4951
     },
     {
-      "wikidata_id": "Q1897966",
-      "osm_id": "way/293583735",
-      "name_en": "Mariensäule am Hof",
+      "wikidata_id": "Q1918225",
+      "osm_id": "node/1516417680",
+      "name_en": "Meiselberg",
       "name_pt": null,
-      "description_en": "building in Vienna, Austria",
+      "description_en": "mountain in Austria",
       "description_pt": null,
-      "category": "monument",
-      "lat": 48.2112,
-      "lng": 16.3678,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Am_Hof_Mariens%C3%A4ule_Ansicht_1.jpg/960px-Am_Hof_Mariens%C3%A4ule_Ansicht_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Thomas Ledl",
-      "image_license": "CC BY-SA 3.0 at",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Am_Hof_Mariens%C3%A4ule_Ansicht_1.jpg",
+      "category": "nature",
+      "lat": 48.2522,
+      "lng": 16.3233,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
       "is_unesco": false,
       "website": null,
-      "wikipedia_en": null,
+      "wikipedia_en": "Meiselberg",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "avg_visit_minutes": 90,
+      "popularity": 17,
+      "sitelinks": 5,
+      "pageviews": 111
     },
     {
       "wikidata_id": "Q1954684",
@@ -6058,34 +5876,34 @@
       "opening_hours": "We-Su 14:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 527
+      "pageviews": 417
     },
     {
-      "wikidata_id": "Q1977848",
-      "osm_id": "way/1053208551",
-      "name_en": "Neptunbrunnen",
+      "wikidata_id": "Q1979281",
+      "osm_id": "node/7674467756",
+      "name_en": "Neuberg",
       "name_pt": null,
-      "description_en": "Fountain in Vienna (Schönbrunn)",
+      "description_en": "mountain the Vienna Woods in Vienna",
       "description_pt": null,
-      "category": "monument",
-      "lat": 48.1812683,
-      "lng": 16.3103333,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Neptunbrunnen_Schoenbrunn.JPG/960px-Neptunbrunnen_Schoenbrunn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Max Novara",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Neptunbrunnen_Schoenbrunn.JPG",
+      "category": "nature",
+      "lat": 48.2556,
+      "lng": 16.3094,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Neuberg_06052006.jpg/960px-Neuberg_06052006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Michael Kranewitter, Vienna",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Neuberg_06052006.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
-      "avg_visit_minutes": 20,
+      "avg_visit_minutes": 90,
       "popularity": 4,
-      "sitelinks": 4,
+      "sitelinks": 5,
       "pageviews": 0
     },
     {
@@ -6093,11 +5911,11 @@
       "osm_id": "way/389669578",
       "name_en": "Northern Railway Bridge",
       "name_pt": null,
-      "description_en": "bridge in Vienna",
+      "description_en": "railway bridge in Vienna",
       "description_pt": null,
       "category": "landmark",
-      "lat": 48.2442,
-      "lng": 16.3894,
+      "lat": 48.2445203,
+      "lng": 16.3906811,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/NordbahnbrueckeNord.jpg/960px-NordbahnbrueckeNord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "No machine-readable author provided. Extrawurst assumed (based on copyright claims).",
       "image_license": "CC BY-SA 3.0",
@@ -6110,9 +5928,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 25,
       "sitelinks": 4,
-      "pageviews": 296
+      "pageviews": 231
     },
     {
       "wikidata_id": "Q2046882",
@@ -6136,9 +5954,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 20,
+      "popularity": 16,
       "sitelinks": 4,
-      "pageviews": 105
+      "pageviews": 101
     },
     {
       "wikidata_id": "Q2046933",
@@ -6162,9 +5980,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 46,
+      "popularity": 43,
       "sitelinks": 6,
-      "pageviews": 1207
+      "pageviews": 1130
     },
     {
       "wikidata_id": "Q2046954",
@@ -6216,7 +6034,7 @@
       "avg_visit_minutes": 75,
       "popularity": 76,
       "sitelinks": 5,
-      "pageviews": 20781
+      "pageviews": 21315
     },
     {
       "wikidata_id": "Q2046962",
@@ -6266,9 +6084,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 54,
+      "popularity": 51,
       "sitelinks": 7,
-      "pageviews": 2563
+      "pageviews": 2381
     },
     {
       "wikidata_id": "Q2046970",
@@ -6292,9 +6110,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 36,
+      "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 491
+      "pageviews": 457
     },
     {
       "wikidata_id": "Q2046973",
@@ -6318,9 +6136,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 46,
+      "popularity": 44,
       "sitelinks": 8,
-      "pageviews": 1307
+      "pageviews": 1226
     },
     {
       "wikidata_id": "Q2047079",
@@ -6344,35 +6162,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 42,
+      "popularity": 40,
       "sitelinks": 6,
-      "pageviews": 886
-    },
-    {
-      "wikidata_id": "Q2047082",
-      "osm_id": null,
-      "name_en": "Palais Liechtenstein",
-      "name_pt": null,
-      "description_en": "building in Vienna, Austria",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 48.2092,
-      "lng": 16.3661,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Salomon_Kleiner_003.JPG/960px-Salomon_Kleiner_003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Salomon Kleiner",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Salomon_Kleiner_003.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 856
     },
     {
       "wikidata_id": "Q2047127",
@@ -6396,35 +6188,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 34,
+      "popularity": 31,
       "sitelinks": 4,
-      "pageviews": 420
-    },
-    {
-      "wikidata_id": "Q2047129",
-      "osm_id": "way/170322499",
-      "name_en": "Palais Ofenheim",
-      "name_pt": null,
-      "description_en": "building in Vienna, Austria",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 48.2004,
-      "lng": 16.3744,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Lothringerstra%C3%9Fe_5.jpg/960px-Lothringerstra%C3%9Fe_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Thomas Ledl",
-      "image_license": "CC BY-SA 3.0 at",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lothringerstra%C3%9Fe_5.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 369
     },
     {
       "wikidata_id": "Q2047144",
@@ -6448,9 +6214,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 75,
-      "popularity": 40,
+      "popularity": 38,
       "sitelinks": 5,
-      "pageviews": 731
+      "pageviews": 739
     },
     {
       "wikidata_id": "Q2047151",
@@ -6474,9 +6240,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 52,
+      "popularity": 50,
       "sitelinks": 6,
-      "pageviews": 2205
+      "pageviews": 2081
     },
     {
       "wikidata_id": "Q2047154",
@@ -6500,35 +6266,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 62,
+      "popularity": 60,
       "sitelinks": 4,
-      "pageviews": 5802
-    },
-    {
-      "wikidata_id": "Q2047163",
-      "osm_id": "way/148427709",
-      "name_en": "Palais Schlick",
-      "name_pt": null,
-      "description_en": "building in Alsergrund, Austria",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 48.218,
-      "lng": 16.3646,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Palais_Schlick-T%C3%BCrkenstr_25.JPG/960px-Palais_Schlick-T%C3%BCrkenstr_25.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Erich Schmid",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Palais_Schlick-T%C3%BCrkenstr_25.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 5220
     },
     {
       "wikidata_id": "Q2047166",
@@ -6552,9 +6292,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 42,
+      "popularity": 39,
       "sitelinks": 5,
-      "pageviews": 840
+      "pageviews": 793
     },
     {
       "wikidata_id": "Q2047186",
@@ -6609,32 +6349,6 @@
       "pageviews": 0
     },
     {
-      "wikidata_id": "Q2047219",
-      "osm_id": "relation/6528729",
-      "name_en": "Palais Windisch-Graetz",
-      "name_pt": null,
-      "description_en": "building in Vienna, Austria",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 48.2128,
-      "lng": 16.3675,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Palais_Windisch-Graetz_Vienna_April_2007_panorama.jpg/960px-Palais_Windisch-Graetz_Vienna_April_2007_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Of the panorama, Roland Geider ( Ogre ), of the individual images, Gryffindor",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Palais_Windisch-Graetz_Vienna_April_2007_panorama.jpg",
-      "is_unesco": false,
-      "website": "https://www.palaiswindischgraetz.com/",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
       "wikidata_id": "Q2051125",
       "osm_id": "node/5146842774",
       "name_en": "Papyrus Collection of the Austrian National Library",
@@ -6653,12 +6367,12 @@
       "website": "https://www.onb.ac.at/museen/papyrusmuseum/",
       "wikipedia_en": "Papyrus Collection of the Austrian National Library",
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "Tu-Su 10:00-18:00; 2026 Nov 01-2027 Jan 04 Th 10:00-21:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 50,
+      "popularity": 47,
       "sitelinks": 6,
-      "pageviews": 1779
+      "pageviews": 1616
     },
     {
       "wikidata_id": "Q2082710",
@@ -6682,35 +6396,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 29,
+      "popularity": 23,
       "sitelinks": 4,
-      "pageviews": 244
-    },
-    {
-      "wikidata_id": "Q2083350",
-      "osm_id": "relation/1861454",
-      "name_en": "Pfarrkirche Franz von Sales",
-      "name_pt": null,
-      "description_en": "church building in Favoriten, Austria",
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.15585,
-      "lng": 16.3767194,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pfarrkirche_zum_heiligen_Franz_von_Sales.jpg/960px-Pfarrkirche_zum_heiligen_Franz_von_Sales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Thomas Ledl",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_zum_heiligen_Franz_von_Sales.jpg",
-      "is_unesco": false,
-      "website": "http://www.pfarrefranzvonsales.at",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 195
     },
     {
       "wikidata_id": "Q2092965",
@@ -6734,9 +6422,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
+      "popularity": 55,
       "sitelinks": 7,
-      "pageviews": 3352
+      "pageviews": 3144
     },
     {
       "wikidata_id": "Q2107893",
@@ -6760,9 +6448,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 46,
       "sitelinks": 4,
-      "pageviews": 1652
+      "pageviews": 1521
     },
     {
       "wikidata_id": "Q2132667",
@@ -6786,9 +6474,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 42,
       "sitelinks": 4,
-      "pageviews": 1124
+      "pageviews": 1048
     },
     {
       "wikidata_id": "Q2132674",
@@ -6812,9 +6500,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 63,
       "sitelinks": 12,
-      "pageviews": 7427
+      "pageviews": 6448
+    },
+    {
+      "wikidata_id": "Q2141902",
+      "osm_id": null,
+      "name_en": "Reisenberg",
+      "name_pt": null,
+      "description_en": "mountain in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2636111,
+      "lng": 16.3222222,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/D%C3%B6bling_%28Wien%29_-_Cobenzl_%28c%29.JPG/960px-D%C3%B6bling_%28Wien%29_-_Cobenzl_%28c%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "C.Stadler/Bwag",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Cobenzl_(c).JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 6,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q2235771",
@@ -6838,9 +6552,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 32,
+      "popularity": 30,
       "sitelinks": 5,
-      "pageviews": 348
+      "pageviews": 342
     },
     {
       "wikidata_id": "Q2244724",
@@ -6864,9 +6578,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 45,
       "sitelinks": 4,
-      "pageviews": 1521
+      "pageviews": 1296
     },
     {
       "wikidata_id": "Q2249183",
@@ -6890,9 +6604,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
+      "popularity": 55,
       "sitelinks": 7,
-      "pageviews": 3452
+      "pageviews": 3217
     },
     {
       "wikidata_id": "Q2253835",
@@ -6921,32 +6635,6 @@
       "pageviews": 0
     },
     {
-      "wikidata_id": "Q2272124",
-      "osm_id": "way/176976986",
-      "name_en": "Serbisch-orthodoxe Kirche St. Sava, Landstraße",
-      "name_pt": null,
-      "description_en": "church building in Vienna, Austria",
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.1986,
-      "lng": 16.3797,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Serbisch-orthodoxe_Kirche_Rennweg.JPG/960px-Serbisch-orthodoxe_Kirche_Rennweg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Carski at German Wikipedia",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Serbisch-orthodoxe_Kirche_Rennweg.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
       "wikidata_id": "Q2274285",
       "osm_id": "way/116761153",
       "name_en": "Servite Church",
@@ -6968,35 +6656,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 37,
       "sitelinks": 7,
-      "pageviews": 730
-    },
-    {
-      "wikidata_id": "Q2288303",
-      "osm_id": "node/956430091",
-      "name_en": "Simpl, Vienna",
-      "name_pt": null,
-      "description_en": "building in Vienna, Austria",
-      "description_pt": null,
-      "category": "other",
-      "lat": 48.2075,
-      "lng": 16.3786,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Simpl01.jpg/960px-Simpl01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Priwo",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Simpl01.jpg",
-      "is_unesco": false,
-      "website": "http://www.simpl.at",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 647
     },
     {
       "wikidata_id": "Q2310880",
@@ -7022,110 +6684,32 @@
       "avg_visit_minutes": 20,
       "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 1522
+      "pageviews": 1742
     },
     {
-      "wikidata_id": "Q2318104",
-      "osm_id": "relation/2439710",
-      "name_en": "St. Elisabeth-Kirche",
+      "wikidata_id": "Q2569185",
+      "osm_id": "node/2126939932",
+      "name_en": "Wienerberg",
       "name_pt": null,
-      "description_en": "church building in Vienna, Austria",
+      "description_en": "Hill in Austria",
       "description_pt": null,
-      "category": "church",
-      "lat": 48.1904,
-      "lng": 16.3756,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Elisabethkirche_Wieden_2.JPG/960px-Elisabethkirche_Wieden_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Thomas Ledl",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Elisabethkirche_Wieden_2.JPG",
-      "is_unesco": false,
-      "website": "http://st-elisabeth.pfarrgemeinde.at/",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q2348786",
-      "osm_id": "node/11230505327",
-      "name_en": "Stiftskirche Klosterneuburg",
-      "name_pt": null,
-      "description_en": "building in Lower Austria, Austria",
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.3072,
-      "lng": 16.3258,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Klosterneuburg_-_Stiftskirche.JPG/960px-Klosterneuburg_-_Stiftskirche.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "category": "nature",
+      "lat": 48.1639,
+      "lng": 16.3506,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Wien_-_Wienerberg_City_%28b%29.JPG/960px-Wien_-_Wienerberg_City_%28b%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "C.Stadler/Bwag",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Klosterneuburg_-_Stiftskirche.JPG",
-      "is_unesco": false,
-      "website": "https://www.diestiftspfarre.at/die-stiftspfarre-klosterneuburg.html",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q2358055",
-      "osm_id": "way/20179290",
-      "name_en": "Stubenbrücke",
-      "name_pt": null,
-      "description_en": "bridge in Vienna",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 48.2067,
-      "lng": 16.3823,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Wien_Stubenbr%C3%BCcke_2.jpg/960px-Wien_Stubenbr%C3%BCcke_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Invisigoth67",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien_Stubenbr%C3%BCcke_2.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien_-_Wienerberg_City_(b).JPG",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q2568865",
-      "osm_id": "relation/29871",
-      "name_en": "Vienna stock exchange building",
-      "name_pt": null,
-      "description_en": "building in Vienna that formerly housed the stock exchange",
-      "description_pt": null,
-      "category": "other",
-      "lat": 48.2153111,
-      "lng": 16.3664,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/B%C3%B6rse_Wien_01.jpg/960px-B%C3%B6rse_Wien_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Peter Gugerell",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6rse_Wien_01.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
+      "avg_visit_minutes": 90,
+      "popularity": 5,
+      "sitelinks": 8,
       "pageviews": 0
     },
     {
@@ -7176,9 +6760,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 57,
+      "popularity": 54,
       "sitelinks": 6,
-      "pageviews": 3579
+      "pageviews": 3025
     },
     {
       "wikidata_id": "Q3487269",
@@ -7204,7 +6788,7 @@
       "avg_visit_minutes": 45,
       "popularity": 74,
       "sitelinks": 11,
-      "pageviews": 16750
+      "pageviews": 17506
     },
     {
       "wikidata_id": "Q3573245",
@@ -7228,9 +6812,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 56,
       "sitelinks": 11,
-      "pageviews": 3845
+      "pageviews": 3425
     },
     {
       "wikidata_id": "Q3785350",
@@ -7254,35 +6838,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 71,
+      "popularity": 70,
       "sitelinks": 7,
-      "pageviews": 12697
-    },
-    {
-      "wikidata_id": "Q3869272",
-      "osm_id": null,
-      "name_en": "Münzkabinett",
-      "name_pt": null,
-      "description_en": "numismatic department in the Kunsthistorisches Museum, Vienna",
-      "description_pt": "Museu na Áustria",
-      "category": "museum",
-      "lat": 48.2046584,
-      "lng": 16.3606113,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Coin_Cabinet_%28Kunsthistorisches_Museum%29_01.jpg/960px-Coin_Cabinet_%28Kunsthistorisches_Museum%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Burkhard Mücke",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Coin_Cabinet_(Kunsthistorisches_Museum)_01.jpg",
-      "is_unesco": false,
-      "website": "https://www.khm.at/besuchen/sammlungen/muenzkabinett/",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 90,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 12914
     },
     {
       "wikidata_id": "Q5311218",
@@ -7306,9 +6864,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 65,
       "sitelinks": 7,
-      "pageviews": 8721
+      "pageviews": 7657
     },
     {
       "wikidata_id": "Q5615216",
@@ -7332,9 +6890,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 59,
+      "popularity": 56,
       "sitelinks": 5,
-      "pageviews": 4181
+      "pageviews": 3656
     },
     {
       "wikidata_id": "Q6869229",
@@ -7358,35 +6916,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 42,
       "sitelinks": 8,
-      "pageviews": 1178
-    },
-    {
-      "wikidata_id": "Q9188155",
-      "osm_id": "way/377143364",
-      "name_en": "Saint Lazarus Orthodox church in Vienna",
-      "name_pt": null,
-      "description_en": "Eastern Orthodox church building in Vienna, Austria",
-      "description_pt": null,
-      "category": "church",
-      "lat": 48.153683,
-      "lng": 16.443919,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Wien_-_russisch-orthodoxe_Lazaruskirche_%282%29.JPG/960px-Wien_-_russisch-orthodoxe_Lazaruskirche_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "C.Stadler/Bwag",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien_-_russisch-orthodoxe_Lazaruskirche_(2).JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 4,
-      "sitelinks": 4,
-      "pageviews": 0
+      "pageviews": 1035
     },
     {
       "wikidata_id": "Q15830511",
@@ -7433,12 +6965,12 @@
       "website": "http://www.luegerkirche.at/",
       "wikipedia_en": "St. Charles Borromeo Cemetery Church",
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "\"seasonal\" 08:00-16:30",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 52,
+      "popularity": 50,
       "sitelinks": 11,
-      "pageviews": 2125
+      "pageviews": 2014
     },
     {
       "wikidata_id": "Q18346455",
@@ -7462,9 +6994,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 58,
       "sitelinks": 10,
-      "pageviews": 5292
+      "pageviews": 4381
     },
     {
       "wikidata_id": "Q19059987",
@@ -7488,9 +7020,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 35,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 438
+      "pageviews": 430
+    },
+    {
+      "wikidata_id": "Q19299473",
+      "osm_id": "node/293292042",
+      "name_en": "Rudolfshöhe",
+      "name_pt": null,
+      "description_en": "mountain in the Vienna Woods in Lower Austria",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1955556,
+      "lng": 16.1875,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rudolfsh%C3%B6he_%28Berg_im_Wienerwald%29.jpg/960px-Rudolfsh%C3%B6he_%28Berg_im_Wienerwald%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Thomas Ledl",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Rudolfsh%C3%B6he_(Berg_im_Wienerwald).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q19829543",
@@ -7514,9 +7072,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 36,
+      "popularity": 31,
       "sitelinks": 6,
-      "pageviews": 477
+      "pageviews": 384
     },
     {
       "wikidata_id": "Q19971400",
@@ -7540,9 +7098,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 46,
+      "popularity": 43,
       "sitelinks": 8,
-      "pageviews": 1240
+      "pageviews": 1155
     },
     {
       "wikidata_id": "Q21234884",
@@ -7566,9 +7124,451 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
+      "popularity": 62,
       "sitelinks": 10,
-      "pageviews": 6252
+      "pageviews": 5861
+    },
+    {
+      "wikidata_id": "Q21859775",
+      "osm_id": "node/293391340",
+      "name_en": "Eichkogel",
+      "name_pt": null,
+      "description_en": "mountain in the Vienna Woods in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1264,
+      "lng": 16.2183,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Eichkogel_Wien_1.jpg/960px-Eichkogel_Wien_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Eichkogel_Wien_1.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21859791",
+      "osm_id": "node/289114116",
+      "name_en": "Kleiner Eichberg",
+      "name_pt": null,
+      "description_en": "mountain in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1553,
+      "lng": 16.2267,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Lainzer_Tiergarten_Kleiner_Eichberg_Lainzer_Gro%C3%9Fe_Stockwiese_01.jpg/960px-Lainzer_Tiergarten_Kleiner_Eichberg_Lainzer_Gro%C3%9Fe_Stockwiese_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lainzer_Tiergarten_Kleiner_Eichberg_Lainzer_Gro%C3%9Fe_Stockwiese_01.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 6,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21859792",
+      "osm_id": "node/289122214",
+      "name_en": "Faßlberg",
+      "name_pt": null,
+      "description_en": "mountain in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1525,
+      "lng": 16.2319,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kaiserzipf_auf_Fasslberg_II.jpg/960px-Kaiserzipf_auf_Fasslberg_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kaiserzipf_auf_Fasslberg_II.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21859806",
+      "osm_id": "node/289117888",
+      "name_en": "Bärenberg",
+      "name_pt": null,
+      "description_en": "mountain in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1608,
+      "lng": 16.2001,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Lainzer_Tiergarten_B%C3%A4renberg_Dianawiese_02.jpg/960px-Lainzer_Tiergarten_B%C3%A4renberg_Dianawiese_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lainzer_Tiergarten_B%C3%A4renberg_Dianawiese_02.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21859808",
+      "osm_id": "node/197938454",
+      "name_en": "Hornauskogel",
+      "name_pt": null,
+      "description_en": "mountain",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1697,
+      "lng": 16.2111,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Lainzer_Tiergarten_Hornauskogel.jpg/960px-Lainzer_Tiergarten_Hornauskogel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Thomas Ledl",
+      "image_license": "CC BY-SA 3.0 at",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lainzer_Tiergarten_Hornauskogel.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21859809",
+      "osm_id": "node/289111708",
+      "name_en": "Mittlerer Eichberg",
+      "name_pt": null,
+      "description_en": "mountain in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1625,
+      "lng": 16.2242,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Mittlerer_Eichberg_2.jpg/960px-Mittlerer_Eichberg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Mittlerer_Eichberg_2.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21859828",
+      "osm_id": "node/289044365",
+      "name_en": "Johannser Kogel",
+      "name_pt": null,
+      "description_en": "mountain of Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.18954,
+      "lng": 16.21803,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wien-Hietzing_-_Naturdenkmal_478_-_Urwald_am_Johannser_Kogel_I.jpg/960px-Wien-Hietzing_-_Naturdenkmal_478_-_Urwald_am_Johannser_Kogel_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Haeferl",
+      "image_license": "CC BY-SA 3.0 at",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien-Hietzing_-_Naturdenkmal_478_-_Urwald_am_Johannser_Kogel_I.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21859860",
+      "osm_id": "node/117248574",
+      "name_en": "Wolfersberg",
+      "name_pt": null,
+      "description_en": "mountain of Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.210838,
+      "lng": 16.246297,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Wolfersberg_von_Kaltbr%C3%BCndlberg.jpg/960px-Wolfersberg_von_Kaltbr%C3%BCndlberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wolfersberg_von_Kaltbr%C3%BCndlberg.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21859881",
+      "osm_id": "node/748742109",
+      "name_en": "Schafberg",
+      "name_pt": null,
+      "description_en": "mountain of Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.23992,
+      "lng": 16.29219,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/20200905_Schafberg_von_Heuberg_I.jpg/960px-20200905_Schafberg_von_Heuberg_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:20200905_Schafberg_von_Heuberg_I.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21868251",
+      "osm_id": "node/289109256",
+      "name_en": "Kaltbründlberg",
+      "name_pt": null,
+      "description_en": "mountain of Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1689,
+      "lng": 16.2192,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Eichwiese_Kaltbr%C3%BCndlberg.jpg/960px-Eichwiese_Kaltbr%C3%BCndlberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Eichwiese_Kaltbr%C3%BCndlberg.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21868777",
+      "osm_id": "node/290479044",
+      "name_en": "Küniglberg",
+      "name_pt": null,
+      "description_en": "mountain of Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.1808,
+      "lng": 16.2892,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Roter_Berg_K%C3%BCniglberg.JPG/960px-Roter_Berg_K%C3%BCniglberg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Roter_Berg_K%C3%BCniglberg.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21874750",
+      "osm_id": "node/7528615264",
+      "name_en": "Krapfenwaldl",
+      "name_pt": null,
+      "description_en": "forest in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.26586,
+      "lng": 16.33071,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Krapfenwaldl.jpg/960px-Krapfenwaldl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Michael Kranewitter",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Krapfenwaldl.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21874752",
+      "osm_id": "node/197909433",
+      "name_en": "Latisberg",
+      "name_pt": null,
+      "description_en": "mountain in Austria",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2672222,
+      "lng": 16.3138889,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Latisberg_West.jpg/960px-Latisberg_West.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Linie29",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Latisberg_West.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 6,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21874754",
+      "osm_id": "node/1832098738",
+      "name_en": "Vogelsangberg",
+      "name_pt": null,
+      "description_en": "mountain of Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2731,
+      "lng": 16.3108,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Vogelsangberg_von_der_Rohrerwiese.jpg/960px-Vogelsangberg_von_der_Rohrerwiese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Michael Kranewitter, Vienna",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Vogelsangberg_von_der_Rohrerwiese.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 6,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21876787",
+      "osm_id": "node/7328786689",
+      "name_en": "Burgstall",
+      "name_pt": null,
+      "description_en": "mountain in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.27,
+      "lng": 16.3554,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kahlenbergerdorf-Vienna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "FermatSim",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kahlenbergerdorf-Vienna.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21876788",
+      "osm_id": "node/6834526437",
+      "name_en": "Nussberg",
+      "name_pt": null,
+      "description_en": "mountain in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.268822,
+      "lng": 16.343664,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Wien%2C_Nussberg.jpg/960px-Wien%2C_Nussberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Nachthimmel",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wien,_Nussberg.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q21876791",
+      "osm_id": "node/12463470575",
+      "name_en": "Hungerberg",
+      "name_pt": null,
+      "description_en": "mountain in Vienna",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.2514,
+      "lng": 16.3478,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Hungerberg_06052006.JPG/960px-Hungerberg_06052006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Michael Kranewitter, Vienna",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hungerberg_06052006.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q22670941",
@@ -7592,9 +7592,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 22,
+      "popularity": 16,
       "sitelinks": 13,
-      "pageviews": 127
+      "pageviews": 101
     },
     {
       "wikidata_id": "Q22693414",
@@ -7618,9 +7618,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 31,
+      "popularity": 30,
       "sitelinks": 4,
-      "pageviews": 307
+      "pageviews": 350
     },
     {
       "wikidata_id": "Q25028110",
@@ -7644,9 +7644,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 45,
       "sitelinks": 4,
-      "pageviews": 1419
+      "pageviews": 1337
     },
     {
       "wikidata_id": "Q25423680",
@@ -7670,9 +7670,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 52,
       "sitelinks": 8,
-      "pageviews": 2774
+      "pageviews": 2440
     },
     {
       "wikidata_id": "Q25629422",
@@ -7696,13 +7696,13 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 59,
       "sitelinks": 9,
-      "pageviews": 5353
+      "pageviews": 4821
     },
     {
       "wikidata_id": "Q28653671",
-      "osm_id": "node/1970749517",
+      "osm_id": "way/171149009",
       "name_en": "birth house of Franz Schubert",
       "name_pt": null,
       "description_en": "birth house and museum of Franz Schubert in Vienna",
@@ -7719,12 +7719,12 @@
       "website": "https://www.wienmuseum.at/schubert_geburtshaus",
       "wikipedia_en": "Schubert's birthplace",
       "wikipedia_pt": null,
-      "opening_hours": "Tu-Su 10:00-13:00,14:00-17:00",
+      "opening_hours": "off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 49,
       "sitelinks": 6,
-      "pageviews": 2039
+      "pageviews": 1853
     },
     {
       "wikidata_id": "Q53938177",
@@ -7745,8 +7745,34 @@
       "website": "https://www.wienmuseum.at/otto_wagner_hofpavillon_hietzing",
       "wikipedia_en": null,
       "wikipedia_pt": null,
-      "opening_hours": "Fr-Su 10:00-13:00, 14:00-17:00",
+      "opening_hours": "May 02-Sep 30 Fr-Su 10:00-13:00,14:00-17:00",
       "fee": "yes",
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q55119181",
+      "osm_id": null,
+      "name_en": "Parapluieberg",
+      "name_pt": null,
+      "description_en": "mountain in the Vienna Woods in Lower Austria",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 48.12044,
+      "lng": 16.22892,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Parapluieberg_NOE.jpg/960px-Parapluieberg_NOE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funke",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Parapluieberg_NOE.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 4,
       "sitelinks": 5,
@@ -7774,35 +7800,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 42,
       "sitelinks": 5,
-      "pageviews": 1161
-    },
-    {
-      "wikidata_id": "Q80353567",
-      "osm_id": null,
-      "name_en": "Collection of Ancient Musical Instruments, Kunsthistorisches Museum",
-      "name_pt": null,
-      "description_en": "museum in Austria",
-      "description_pt": "museu na Áustria",
-      "category": "museum",
-      "lat": 48.2053331,
-      "lng": 16.3648217,
-      "image_url": null,
-      "image_author": null,
-      "image_license": null,
-      "image_license_url": null,
-      "image_page_url": null,
-      "is_unesco": false,
-      "website": "https://www.khm.at/besuchen/sammlungen/sammlung-alter-musikinstrumente/",
-      "wikipedia_en": "Sammlung alter Musikinstrumente",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 90,
-      "popularity": 30,
-      "sitelinks": 4,
-      "pageviews": 290
+      "pageviews": 1058
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "city": "athens",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -27,8 +27,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 100,
-      "sitelinks": 288,
-      "pageviews": 945096
+      "sitelinks": 289,
+      "pageviews": 903515
     },
     {
       "wikidata_id": "Q10288",
@@ -53,8 +53,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 97,
-      "sitelinks": 137,
-      "pageviews": 712243
+      "sitelinks": 139,
+      "pageviews": 658559
     },
     {
       "wikidata_id": "Q131013",
@@ -80,7 +80,7 @@
       "avg_visit_minutes": 90,
       "popularity": 95,
       "sitelinks": 97,
-      "pageviews": 560777
+      "pageviews": 546904
     },
     {
       "wikidata_id": "Q139569",
@@ -104,9 +104,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 39,
+      "popularity": 40,
       "sitelinks": 9,
-      "pageviews": 2000
+      "pageviews": 1887
     },
     {
       "wikidata_id": "Q174552",
@@ -132,7 +132,33 @@
       "avg_visit_minutes": 90,
       "popularity": 41,
       "sitelinks": 6,
-      "pageviews": 2435
+      "pageviews": 2032
+    },
+    {
+      "wikidata_id": "Q202487",
+      "osm_id": "node/3242492950",
+      "name_en": "Areopagus",
+      "name_pt": "Areópago",
+      "description_en": "rock outcropping in Athens, associated with ancient legislative and judicial bodies",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.9722222,
+      "lng": 23.7236111,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Areopagus_from_the_Acropolis.jpg/960px-Areopagus_from_the_Acropolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "ajbear AKA KiltBear https://www.flickr.com/photos/ajbear/",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Areopagus_from_the_Acropolis.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Areopagus",
+      "wikipedia_pt": "Areópago",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 78,
+      "sitelinks": 56,
+      "pageviews": 92552
     },
     {
       "wikidata_id": "Q208811",
@@ -156,9 +182,9 @@
       "opening_hours": "Mar-Oct: 08:00-19:00, Nov-Feb: 08:00-17:00",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 81,
+      "popularity": 82,
       "sitelinks": 47,
-      "pageviews": 145183
+      "pageviews": 133983
     },
     {
       "wikidata_id": "Q242741",
@@ -184,7 +210,7 @@
       "avg_visit_minutes": 20,
       "popularity": 78,
       "sitelinks": 50,
-      "pageviews": 101911
+      "pageviews": 93076
     },
     {
       "wikidata_id": "Q372717",
@@ -210,13 +236,13 @@
       "avg_visit_minutes": 20,
       "popularity": 69,
       "sitelinks": 36,
-      "pageviews": 39826
+      "pageviews": 37297
     },
     {
       "wikidata_id": "Q384813",
       "osm_id": "relation/12352554",
       "name_en": "Temple of Athena Nike",
-      "name_pt": "Templo de Atena Nice",
+      "name_pt": "Templo de Atena Niké",
       "description_en": "ancient Greek temple built in the fifth century CE on the Acropolis of Athens in honor of Athena as the goddess of victory, located in Athens Municipality, Greece",
       "description_pt": null,
       "category": "landmark",
@@ -234,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 76,
+      "popularity": 77,
       "sitelinks": 43,
-      "pageviews": 87119
+      "pageviews": 84670
     },
     {
       "wikidata_id": "Q394211",
@@ -260,9 +286,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 37,
       "sitelinks": 11,
-      "pageviews": 4113
+      "pageviews": 1305
     },
     {
       "wikidata_id": "Q395367",
@@ -288,7 +314,7 @@
       "avg_visit_minutes": 20,
       "popularity": 78,
       "sitelinks": 34,
-      "pageviews": 100118
+      "pageviews": 96995
     },
     {
       "wikidata_id": "Q421084",
@@ -314,7 +340,7 @@
       "avg_visit_minutes": 90,
       "popularity": 69,
       "sitelinks": 37,
-      "pageviews": 40502
+      "pageviews": 36690
     },
     {
       "wikidata_id": "Q425754",
@@ -338,9 +364,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 54,
       "sitelinks": 22,
-      "pageviews": 8310
+      "pageviews": 7663
     },
     {
       "wikidata_id": "Q476532",
@@ -364,9 +390,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 10,
-      "pageviews": 2114
+      "pageviews": 1992
     },
     {
       "wikidata_id": "Q484363",
@@ -390,9 +416,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 46,
       "sitelinks": 6,
-      "pageviews": 3436
+      "pageviews": 3353
     },
     {
       "wikidata_id": "Q492894",
@@ -416,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 57,
+      "popularity": 59,
       "sitelinks": 13,
-      "pageviews": 12263
+      "pageviews": 12806
     },
     {
       "wikidata_id": "Q500444",
@@ -442,9 +468,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 62,
+      "popularity": 63,
       "sitelinks": 45,
-      "pageviews": 20968
+      "pageviews": 19190
     },
     {
       "wikidata_id": "Q535277",
@@ -468,9 +494,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 1806
+      "pageviews": 1777
     },
     {
       "wikidata_id": "Q571971",
@@ -494,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 45,
       "sitelinks": 9,
-      "pageviews": 3072
+      "pageviews": 2880
     },
     {
       "wikidata_id": "Q582203",
@@ -520,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 23,
-      "pageviews": 3238
+      "pageviews": 3014
     },
     {
       "wikidata_id": "Q583039",
@@ -548,7 +574,7 @@
       "avg_visit_minutes": 30,
       "popularity": 5,
       "sitelinks": 11,
-      "pageviews": 64
+      "pageviews": 48
     },
     {
       "wikidata_id": "Q618530",
@@ -572,9 +598,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 49,
       "sitelinks": 10,
-      "pageviews": 4644
+      "pageviews": 4566
     },
     {
       "wikidata_id": "Q630974",
@@ -600,7 +626,7 @@
       "avg_visit_minutes": 20,
       "popularity": 63,
       "sitelinks": 29,
-      "pageviews": 21642
+      "pageviews": 20327
     },
     {
       "wikidata_id": "Q637040",
@@ -624,9 +650,9 @@
       "opening_hours": "Mo, We-Su 09:00-17:00 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 9,
-      "pageviews": 3906
+      "pageviews": 3760
     },
     {
       "wikidata_id": "Q637187",
@@ -647,12 +673,12 @@
       "website": "https://www.namuseum.gr/",
       "wikipedia_en": "National Archaeological Museum, Athens",
       "wikipedia_pt": "Museu Arqueológico Nacional de Atenas",
-      "opening_hours": "Nov 01-Mar 31 08:30-15:30; Nov 01-Mar 31,Apr 01-May 13,May 14-Oct 31 Tu 13:00-20:00; Apr 01-May 13 09:00-16:00; May 14-Oct 31 08:00-20:00; Jan 01 off; Mar 25 off; May 01 off; Dec 25-26 off \"Orthodox Easter off\"",
+      "opening_hours": "Nov 01-Mar 31 08:30-15:30; Nov 01-Mar 31,Apr 01-May 13,May 03-Nov 15 Tu 13:00-20:00; Apr 01-May 13 09:00-16:00; May 03-Nov 15 08:00-20:00; Jan 01 off; Mar 25 off; May 01 off; Dec 25-26 off \"Orthodox Easter off\"",
       "fee": "yes",
       "avg_visit_minutes": 90,
       "popularity": 69,
       "sitelinks": 41,
-      "pageviews": 40897
+      "pageviews": 37098
     },
     {
       "wikidata_id": "Q646284",
@@ -678,12 +704,12 @@
       "avg_visit_minutes": 45,
       "popularity": 58,
       "sitelinks": 23,
-      "pageviews": 13476
+      "pageviews": 11460
     },
     {
       "wikidata_id": "Q651638",
       "osm_id": "way/173083129",
-      "name_en": "Greek cruiser Georgios Averof",
+      "name_en": "Georgios Averof",
       "name_pt": "Georgios Averof (cruzador)",
       "description_en": "1910 Pisa-class cruiser",
       "description_pt": null,
@@ -702,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 73,
+      "popularity": 74,
       "sitelinks": 18,
-      "pageviews": 61993
+      "pageviews": 58909
     },
     {
       "wikidata_id": "Q658339",
@@ -730,7 +756,7 @@
       "avg_visit_minutes": 90,
       "popularity": 50,
       "sitelinks": 20,
-      "pageviews": 5906
+      "pageviews": 5348
     },
     {
       "wikidata_id": "Q668598",
@@ -754,9 +780,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 15,
-      "pageviews": 2752
+      "pageviews": 2355
     },
     {
       "wikidata_id": "Q692428",
@@ -780,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 5,
-      "pageviews": 2779
+      "pageviews": 2825
     },
     {
       "wikidata_id": "Q699480",
@@ -806,9 +832,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 42,
       "sitelinks": 13,
-      "pageviews": 2901
+      "pageviews": 2314
     },
     {
       "wikidata_id": "Q745797",
@@ -832,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 15,
-      "pageviews": 4269
+      "pageviews": 4046
     },
     {
       "wikidata_id": "Q755221",
@@ -858,9 +884,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 27,
-      "pageviews": 28861
+      "pageviews": 26588
     },
     {
       "wikidata_id": "Q755341",
@@ -884,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 42,
       "sitelinks": 25,
-      "pageviews": 877
+      "pageviews": 2127
     },
     {
       "wikidata_id": "Q755347",
@@ -910,7 +936,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -938,7 +964,7 @@
       "avg_visit_minutes": 20,
       "popularity": 74,
       "sitelinks": 38,
-      "pageviews": 68001
+      "pageviews": 64233
     },
     {
       "wikidata_id": "Q816669",
@@ -962,9 +988,9 @@
       "opening_hours": "Tu off; Mo,We,Fr,Sa 10:00-18:00; Th 10:00-24:00; Su 10:00-16:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 59,
+      "popularity": 60,
       "sitelinks": 27,
-      "pageviews": 15147
+      "pageviews": 14259
     },
     {
       "wikidata_id": "Q822101",
@@ -988,9 +1014,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 48,
+      "popularity": 49,
       "sitelinks": 20,
-      "pageviews": 5044
+      "pageviews": 4386
     },
     {
       "wikidata_id": "Q844930",
@@ -1014,9 +1040,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 84,
+      "popularity": 85,
       "sitelinks": 55,
-      "pageviews": 187706
+      "pageviews": 181872
     },
     {
       "wikidata_id": "Q902329",
@@ -1040,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 19,
-      "pageviews": 3747
+      "pageviews": 3470
     },
     {
       "wikidata_id": "Q930891",
@@ -1066,13 +1092,13 @@
       "opening_hours": "Mo-Fr 09:00-16:00; Su 10:00-16:00; Sa,PH off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 38,
-      "sitelinks": 11,
-      "pageviews": 1742
+      "popularity": 39,
+      "sitelinks": 12,
+      "pageviews": 1627
     },
     {
       "wikidata_id": "Q932606",
-      "osm_id": "way/27790074",
+      "osm_id": "way/1566325327",
       "name_en": "Pedion tou Areos",
       "name_pt": null,
       "description_en": "public park in Athens, Greece",
@@ -1092,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 50,
+      "popularity": 52,
       "sitelinks": 13,
-      "pageviews": 6258
+      "pageviews": 6045
     },
     {
       "wikidata_id": "Q933125",
@@ -1104,8 +1130,8 @@
       "description_en": "square",
       "description_pt": null,
       "category": "landmark",
-      "lat": 37.98429,
-      "lng": 23.72056,
+      "lat": 37.9826771,
+      "lng": 23.7199075,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Avdi_Square_001.jpg/960px-Avdi_Square_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "KathyB111",
       "image_license": "CC BY-SA 3.0",
@@ -1118,9 +1144,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 29,
+      "popularity": 31,
       "sitelinks": 7,
-      "pageviews": 750
+      "pageviews": 739
     },
     {
       "wikidata_id": "Q936234",
@@ -1144,9 +1170,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 23,
-      "pageviews": 28276
+      "pageviews": 26956
     },
     {
       "wikidata_id": "Q940907",
@@ -1170,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 16,
-      "pageviews": 5313
+      "pageviews": 4930
     },
     {
       "wikidata_id": "Q950701",
@@ -1196,9 +1222,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 17,
-      "pageviews": 5924
+      "pageviews": 5516
     },
     {
       "wikidata_id": "Q974300",
@@ -1222,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 48,
       "sitelinks": 16,
-      "pageviews": 4154
+      "pageviews": 4020
     },
     {
       "wikidata_id": "Q981372",
@@ -1250,7 +1276,7 @@
       "avg_visit_minutes": 30,
       "popularity": 67,
       "sitelinks": 27,
-      "pageviews": 32517
+      "pageviews": 30733
     },
     {
       "wikidata_id": "Q1018775",
@@ -1276,7 +1302,7 @@
       "avg_visit_minutes": 90,
       "popularity": 51,
       "sitelinks": 20,
-      "pageviews": 6568
+      "pageviews": 5890
     },
     {
       "wikidata_id": "Q1087272",
@@ -1328,7 +1354,7 @@
       "avg_visit_minutes": 20,
       "popularity": 77,
       "sitelinks": 38,
-      "pageviews": 88714
+      "pageviews": 80454
     },
     {
       "wikidata_id": "Q1125096",
@@ -1352,9 +1378,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 69,
       "sitelinks": 28,
-      "pageviews": 34032
+      "pageviews": 36481
+    },
+    {
+      "wikidata_id": "Q1125206",
+      "osm_id": null,
+      "name_en": "Penteliko Mountain",
+      "name_pt": "Monte Pentélico",
+      "description_en": "tall mountain and mountain range northeast of Athens, Greece",
+      "description_pt": "Monte a noroeste de Atenas, de com jazidas de mármore exploradas na antiguidade clássica",
+      "category": "nature",
+      "lat": 38.08144,
+      "lng": 23.8825,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%CE%A0%CE%B1%CE%BD%CE%BF%CF%81%CE%B1%CE%BC%CE%B9%CE%BA%CE%AE_%CE%9D%CE%AD%CE%B1%CF%82_%CE%A0%CE%B5%CE%BD%CF%84%CE%AD%CE%BB%CE%B7%CF%82.jpg/960px-%CE%A0%CE%B1%CE%BD%CE%BF%CF%81%CE%B1%CE%BC%CE%B9%CE%BA%CE%AE_%CE%9D%CE%AD%CE%B1%CF%82_%CE%A0%CE%B5%CE%BD%CF%84%CE%AD%CE%BB%CE%B7%CF%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Dimorsitanos",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%B1%CE%BD%CE%BF%CF%81%CE%B1%CE%BC%CE%B9%CE%BA%CE%AE_%CE%9D%CE%AD%CE%B1%CF%82_%CE%A0%CE%B5%CE%BD%CF%84%CE%AD%CE%BB%CE%B7%CF%82.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Mount Pentelicus",
+      "wikipedia_pt": "Monte Pentélico",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 58,
+      "sitelinks": 31,
+      "pageviews": 11823
     },
     {
       "wikidata_id": "Q1137997",
@@ -1378,9 +1430,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 34,
-      "pageviews": 28198
+      "pageviews": 27223
     },
     {
       "wikidata_id": "Q1153041",
@@ -1404,9 +1456,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 38,
       "sitelinks": 3,
-      "pageviews": 1579
+      "pageviews": 1488
     },
     {
       "wikidata_id": "Q1160691",
@@ -1416,8 +1468,8 @@
       "description_en": "ancient Greek choragic monument in Athens",
       "description_pt": null,
       "category": "monument",
-      "lat": 37.970833,
-      "lng": 23.73,
+      "lat": 37.971083,
+      "lng": 23.729949,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Choragic_Monument_of_Lysicrates.jpg/960px-Choragic_Monument_of_Lysicrates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "User:Greenshed",
       "image_license": "Public domain",
@@ -1430,9 +1482,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 61,
       "sitelinks": 26,
-      "pageviews": 15694
+      "pageviews": 15502
     },
     {
       "wikidata_id": "Q1163632",
@@ -1456,9 +1508,9 @@
       "opening_hours": "Mo-Fr 10:00-17:00, Sa,Su 11:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 33,
+      "popularity": 35,
       "sitelinks": 6,
-      "pageviews": 1104
+      "pageviews": 1022
     },
     {
       "wikidata_id": "Q1167467",
@@ -1482,9 +1534,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 19,
-      "pageviews": 5972
+      "pageviews": 5381
     },
     {
       "wikidata_id": "Q1168003",
@@ -1508,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 49,
       "sitelinks": 11,
-      "pageviews": 4685
+      "pageviews": 4363
     },
     {
       "wikidata_id": "Q1227044",
@@ -1536,7 +1588,7 @@
       "avg_visit_minutes": 20,
       "popularity": 72,
       "sitelinks": 34,
-      "pageviews": 55402
+      "pageviews": 51459
     },
     {
       "wikidata_id": "Q1230253",
@@ -1560,9 +1612,35 @@
       "opening_hours": "Mo,We,Fr,Sa 10:00-17:00; Th 10:00-20:00; Su 11:00-17:00; Tu off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 48,
-      "sitelinks": 21,
-      "pageviews": 5127
+      "popularity": 49,
+      "sitelinks": 22,
+      "pageviews": 4642
+    },
+    {
+      "wikidata_id": "Q1232266",
+      "osm_id": null,
+      "name_en": "Hymettus",
+      "name_pt": null,
+      "description_en": "mountain range of Attica",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.9465,
+      "lng": 23.8166667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%CE%A4%CE%BF_%27%CE%9F%CF%81%CE%BF%CF%82_%CE%A5%CE%BC%CE%B7%CF%84%CF%84%CF%8C%CF%82_%CE%B1%CF%80%CF%8C_%CF%84%CE%BF%CE%BD_%CE%9B%CF%8C%CF%86%CE%BF_%CF%84%CE%BF%CF%85_%CE%9B%CF%85%CE%BA%CE%B1%CE%B2%CE%B7%CF%84%CF%84%CE%BF%CF%8D.jpg/960px-%CE%A4%CE%BF_%27%CE%9F%CF%81%CE%BF%CF%82_%CE%A5%CE%BC%CE%B7%CF%84%CF%84%CF%8C%CF%82_%CE%B1%CF%80%CF%8C_%CF%84%CE%BF%CE%BD_%CE%9B%CF%8C%CF%86%CE%BF_%CF%84%CE%BF%CF%85_%CE%9B%CF%85%CE%BA%CE%B1%CE%B2%CE%B7%CF%84%CF%84%CE%BF%CF%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "George E. Koronaios",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:%CE%A4%CE%BF_%27%CE%9F%CF%81%CE%BF%CF%82_%CE%A5%CE%BC%CE%B7%CF%84%CF%84%CF%8C%CF%82_%CE%B1%CF%80%CF%8C_%CF%84%CE%BF%CE%BD_%CE%9B%CF%8C%CF%86%CE%BF_%CF%84%CE%BF%CF%85_%CE%9B%CF%85%CE%BA%CE%B1%CE%B2%CE%B7%CF%84%CF%84%CE%BF%CF%8D.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Hymettus",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 55,
+      "sitelinks": 31,
+      "pageviews": 8980
     },
     {
       "wikidata_id": "Q1235440",
@@ -1588,7 +1666,7 @@
       "avg_visit_minutes": 20,
       "popularity": 62,
       "sitelinks": 24,
-      "pageviews": 20207
+      "pageviews": 18441
     },
     {
       "wikidata_id": "Q1280279",
@@ -1612,9 +1690,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 13,
+      "popularity": 12,
       "sitelinks": 4,
-      "pageviews": 144
+      "pageviews": 97
     },
     {
       "wikidata_id": "Q1311748",
@@ -1638,9 +1716,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 35,
+      "popularity": 36,
       "sitelinks": 10,
-      "pageviews": 1324
+      "pageviews": 1186
     },
     {
       "wikidata_id": "Q1328165",
@@ -1665,8 +1743,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 72,
-      "sitelinks": 33,
-      "pageviews": 57180
+      "sitelinks": 34,
+      "pageviews": 50257
     },
     {
       "wikidata_id": "Q1349784",
@@ -1690,9 +1768,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 16,
-      "pageviews": 5331
+      "pageviews": 4992
+    },
+    {
+      "wikidata_id": "Q1357713",
+      "osm_id": "node/835178426",
+      "name_en": "Mount Lycabettus",
+      "name_pt": "Monte Licabeto",
+      "description_en": "cretaceous limestone hill in Athens, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.9830556,
+      "lng": 23.7469444,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mount_Lycabettus_from_the_Areopagus_on_June_7%2C_2020.jpg/960px-Mount_Lycabettus_from_the_Areopagus_on_June_7%2C_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "George E. Koronaios",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Mount_Lycabettus_from_the_Areopagus_on_June_7,_2020.jpg",
+      "is_unesco": false,
+      "website": "http://www.lycabettushill.com",
+      "wikipedia_en": "Mount Lycabettus",
+      "wikipedia_pt": "Monte Licabeto",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 70,
+      "sitelinks": 38,
+      "pageviews": 41350
     },
     {
       "wikidata_id": "Q1362125",
@@ -1716,9 +1820,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 60,
+      "popularity": 61,
       "sitelinks": 18,
-      "pageviews": 16026
+      "pageviews": 15506
     },
     {
       "wikidata_id": "Q1365951",
@@ -1742,9 +1846,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 4,
-      "pageviews": 3242
+      "pageviews": 2918
     },
     {
       "wikidata_id": "Q1435551",
@@ -1770,7 +1874,7 @@
       "avg_visit_minutes": 20,
       "popularity": 61,
       "sitelinks": 19,
-      "pageviews": 17550
+      "pageviews": 16396
     },
     {
       "wikidata_id": "Q1455447",
@@ -1796,7 +1900,7 @@
       "avg_visit_minutes": 20,
       "popularity": 62,
       "sitelinks": 29,
-      "pageviews": 20435
+      "pageviews": 18546
     },
     {
       "wikidata_id": "Q1458868",
@@ -1846,9 +1950,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 37,
       "sitelinks": 5,
-      "pageviews": 1315
+      "pageviews": 1283
     },
     {
       "wikidata_id": "Q1550994",
@@ -1872,9 +1976,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 55,
       "sitelinks": 10,
-      "pageviews": 9339
+      "pageviews": 8592
     },
     {
       "wikidata_id": "Q1567576",
@@ -1900,7 +2004,7 @@
       "avg_visit_minutes": 20,
       "popularity": 66,
       "sitelinks": 21,
-      "pageviews": 30401
+      "pageviews": 27241
     },
     {
       "wikidata_id": "Q1573003",
@@ -1924,9 +2028,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 66,
+      "popularity": 67,
       "sitelinks": 23,
-      "pageviews": 31644
+      "pageviews": 30503
     },
     {
       "wikidata_id": "Q1576793",
@@ -1950,9 +2054,9 @@
       "opening_hours": "\"Λειτουργεί μόνον όταν υπάρχει έκθεση\"",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 33,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 1089
+      "pageviews": 946
     },
     {
       "wikidata_id": "Q1584857",
@@ -1976,9 +2080,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 21,
+      "popularity": 22,
       "sitelinks": 6,
-      "pageviews": 327
+      "pageviews": 266
     },
     {
       "wikidata_id": "Q1595395",
@@ -2002,9 +2106,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 10,
-      "pageviews": 3680
+      "pageviews": 3372
+    },
+    {
+      "wikidata_id": "Q1611219",
+      "osm_id": null,
+      "name_en": "Munichia",
+      "name_pt": "Muniquia",
+      "description_en": "hill and harbor with Artemis sanctuary in Piraeus, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.94065,
+      "lng": 23.65589,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Piraeus_Kastella.JPG/960px-Piraeus_Kastella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Templar52 Original uploader was Templar52 at el.wikipedia",
+      "image_license": "Attribution",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Piraeus_Kastella.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Munichia",
+      "wikipedia_pt": "Muniquia",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 41,
+      "sitelinks": 14,
+      "pageviews": 2054
     },
     {
       "wikidata_id": "Q1628075",
@@ -2028,9 +2158,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 56,
       "sitelinks": 18,
-      "pageviews": 10065
+      "pageviews": 9156
     },
     {
       "wikidata_id": "Q1670679",
@@ -2054,9 +2184,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
-      "sitelinks": 8,
-      "pageviews": 5373
+      "popularity": 50,
+      "sitelinks": 9,
+      "pageviews": 5222
     },
     {
       "wikidata_id": "Q1681440",
@@ -2080,9 +2210,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 32,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 977
+      "pageviews": 956
     },
     {
       "wikidata_id": "Q1722117",
@@ -2106,9 +2236,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 18,
-      "pageviews": 7457
+      "pageviews": 6654
     },
     {
       "wikidata_id": "Q1728667",
@@ -2132,9 +2262,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 63,
+      "popularity": 64,
       "sitelinks": 18,
-      "pageviews": 23618
+      "pageviews": 21366
     },
     {
       "wikidata_id": "Q1760491",
@@ -2160,7 +2290,33 @@
       "avg_visit_minutes": 20,
       "popularity": 60,
       "sitelinks": 24,
-      "pageviews": 15991
+      "pageviews": 14786
+    },
+    {
+      "wikidata_id": "Q1785564",
+      "osm_id": null,
+      "name_en": "Koumoundourou lake",
+      "name_pt": null,
+      "description_en": "lake in Attica, Greece, the ancient Rhetoi",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 38.0238889,
+      "lng": 23.6,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Koumoundourou_station_IMBRIW.jpg/960px-Koumoundourou_station_IMBRIW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Montereypine",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Koumoundourou_station_IMBRIW.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 6,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q1788831",
@@ -2184,9 +2340,9 @@
       "opening_hours": "Nov-Mar Mo-Sa 09:00-17:00; Apr-Oct Mo-Sa 09:00-19:00; Su 09:00-15:00; PH 09:00-15:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 48,
+      "popularity": 49,
       "sitelinks": 19,
-      "pageviews": 4975
+      "pageviews": 4619
     },
     {
       "wikidata_id": "Q1789503",
@@ -2210,9 +2366,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 61,
       "sitelinks": 18,
-      "pageviews": 16712
+      "pageviews": 15473
     },
     {
       "wikidata_id": "Q1905296",
@@ -2236,9 +2392,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 18,
-      "pageviews": 4668
+      "pageviews": 4164
+    },
+    {
+      "wikidata_id": "Q2031588",
+      "osm_id": "relation/959843",
+      "name_en": "Psyttaleia",
+      "name_pt": "Psyttaleia",
+      "description_en": "small island off Piraeus, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.9405556,
+      "lng": 23.5880556,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Psyttaleia.jpg/960px-Psyttaleia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Geraki",
+      "image_license": "CC BY-SA 3.0 gr",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/gr/deed.en",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Psyttaleia.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Psyttaleia",
+      "wikipedia_pt": "Psitaleia",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 43,
+      "sitelinks": 19,
+      "pageviews": 2552
     },
     {
       "wikidata_id": "Q2032467",
@@ -2288,9 +2470,9 @@
       "opening_hours": "Tu-Fr 09:00-14:30, Sa-Su 10:00-15:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 33,
+      "popularity": 34,
       "sitelinks": 5,
-      "pageviews": 1102
+      "pageviews": 949
     },
     {
       "wikidata_id": "Q2070605",
@@ -2314,9 +2496,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 80,
+      "popularity": 81,
       "sitelinks": 31,
-      "pageviews": 131187
+      "pageviews": 122718
     },
     {
       "wikidata_id": "Q2071058",
@@ -2340,9 +2522,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 41,
       "sitelinks": 9,
-      "pageviews": 2043
+      "pageviews": 1926
+    },
+    {
+      "wikidata_id": "Q2088161",
+      "osm_id": null,
+      "name_en": "Philopappou",
+      "name_pt": null,
+      "description_en": "hill in Athens, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.9672222,
+      "lng": 23.7213889,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Colina_de_Filopapos.jpg/960px-Colina_de_Filopapos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Sanbec",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Colina_de_Filopapos.jpg",
+      "is_unesco": false,
+      "website": "http://www.cityofathens.gr",
+      "wikipedia_en": "Philopappou",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 48,
+      "sitelinks": 9,
+      "pageviews": 4057
     },
     {
       "wikidata_id": "Q2091482",
@@ -2366,9 +2574,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 62,
+      "popularity": 63,
       "sitelinks": 9,
-      "pageviews": 20659
+      "pageviews": 19273
     },
     {
       "wikidata_id": "Q2094507",
@@ -2392,9 +2600,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 12,
-      "pageviews": 3434
+      "pageviews": 3160
     },
     {
       "wikidata_id": "Q2118071",
@@ -2418,9 +2626,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 12,
-      "pageviews": 3001
+      "pageviews": 2719
     },
     {
       "wikidata_id": "Q2145005",
@@ -2444,9 +2652,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 10,
-      "pageviews": 2745
+      "pageviews": 2661
     },
     {
       "wikidata_id": "Q2204137",
@@ -2470,13 +2678,13 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 14,
-      "pageviews": 2997
+      "pageviews": 2613
     },
     {
       "wikidata_id": "Q2278514",
-      "osm_id": "way/352100412",
+      "osm_id": "way/144928406",
       "name_en": "Asclepieion of Athens",
       "name_pt": null,
       "description_en": "temple complex in ancient Athens",
@@ -2496,9 +2704,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 13,
-      "pageviews": 4153
+      "pageviews": 3786
     },
     {
       "wikidata_id": "Q2290491",
@@ -2522,9 +2730,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 9,
-      "pageviews": 3438
+      "pageviews": 3046
+    },
+    {
+      "wikidata_id": "Q2355427",
+      "osm_id": null,
+      "name_en": "Strefi Hill",
+      "name_pt": null,
+      "description_en": "urban natural park in Athens, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.9880556,
+      "lng": 23.7388889,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Attica_06-13_Athens_38_View_from_Lycabettus_-_Strefi_Hill.jpg/960px-Attica_06-13_Athens_38_View_from_Lycabettus_-_Strefi_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "A.Savin",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_38_View_from_Lycabettus_-_Strefi_Hill.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Strefi Hill",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 41,
+      "sitelinks": 8,
+      "pageviews": 1934
     },
     {
       "wikidata_id": "Q2372311",
@@ -2548,9 +2782,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 29,
-      "sitelinks": 10,
-      "pageviews": 756
+      "popularity": 35,
+      "sitelinks": 11,
+      "pageviews": 1036
     },
     {
       "wikidata_id": "Q2383284",
@@ -2576,7 +2810,7 @@
       "avg_visit_minutes": 90,
       "popularity": 31,
       "sitelinks": 13,
-      "pageviews": 878
+      "pageviews": 729
     },
     {
       "wikidata_id": "Q2405583",
@@ -2600,9 +2834,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 10,
-      "pageviews": 7630
+      "pageviews": 6609
     },
     {
       "wikidata_id": "Q2574469",
@@ -2626,9 +2860,9 @@
       "opening_hours": "Nov-Mar Mo, Th-Su 08:00-17:00; Nov-Mar Tu 10:00-17:00; Apr-Oct Mo, Th-Su 08:00-20:00; Apr-Oct Tu 10:00-20:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 16,
-      "pageviews": 2144
+      "pageviews": 2013
     },
     {
       "wikidata_id": "Q2615369",
@@ -2652,9 +2886,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 59,
       "sitelinks": 19,
-      "pageviews": 5820
+      "pageviews": 12814
     },
     {
       "wikidata_id": "Q2629065",
@@ -2678,9 +2912,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 62,
+      "popularity": 63,
       "sitelinks": 20,
-      "pageviews": 19777
+      "pageviews": 18699
     },
     {
       "wikidata_id": "Q2704249",
@@ -2704,9 +2938,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 12,
-      "pageviews": 7126
+      "pageviews": 6762
     },
     {
       "wikidata_id": "Q2732854",
@@ -2730,9 +2964,9 @@
       "opening_hours": "We-Mo 08:30-15:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 38,
       "sitelinks": 10,
-      "pageviews": 1560
+      "pageviews": 1431
     },
     {
       "wikidata_id": "Q2790568",
@@ -2756,9 +2990,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 56,
       "sitelinks": 14,
-      "pageviews": 10331
+      "pageviews": 9585
     },
     {
       "wikidata_id": "Q2872350",
@@ -2782,9 +3016,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 34,
       "sitelinks": 9,
-      "pageviews": 1059
+      "pageviews": 953
     },
     {
       "wikidata_id": "Q2872376",
@@ -2808,9 +3042,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 55,
       "sitelinks": 11,
-      "pageviews": 8611
+      "pageviews": 8441
     },
     {
       "wikidata_id": "Q2891038",
@@ -2834,9 +3068,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 37,
       "sitelinks": 6,
-      "pageviews": 1310
+      "pageviews": 1318
     },
     {
       "wikidata_id": "Q2973241",
@@ -2860,9 +3094,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 29,
+      "popularity": 30,
       "sitelinks": 3,
-      "pageviews": 688
+      "pageviews": 632
     },
     {
       "wikidata_id": "Q3035316",
@@ -2886,9 +3120,9 @@
       "opening_hours": "Tu-Sa 09:00-14:00; PH off",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 38,
       "sitelinks": 6,
-      "pageviews": 1635
+      "pageviews": 1435
     },
     {
       "wikidata_id": "Q3038298",
@@ -2914,7 +3148,7 @@
       "avg_visit_minutes": 90,
       "popularity": 43,
       "sitelinks": 10,
-      "pageviews": 2852
+      "pageviews": 2437
     },
     {
       "wikidata_id": "Q3082673",
@@ -2938,9 +3172,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 38,
       "sitelinks": 10,
-      "pageviews": 1488
+      "pageviews": 1444
     },
     {
       "wikidata_id": "Q3142437",
@@ -2964,9 +3198,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 46,
       "sitelinks": 13,
-      "pageviews": 3342
+      "pageviews": 3322
     },
     {
       "wikidata_id": "Q3144678",
@@ -3016,9 +3250,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 56,
-      "sitelinks": 16,
-      "pageviews": 11442
+      "popularity": 57,
+      "sitelinks": 17,
+      "pageviews": 10927
     },
     {
       "wikidata_id": "Q3321024",
@@ -3047,6 +3281,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q3321776",
+      "osm_id": null,
+      "name_en": "Korydallós",
+      "name_pt": null,
+      "description_en": "mountain in Attica, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.997,
+      "lng": 23.619,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 3,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q3323331",
       "osm_id": "node/5561338922",
       "name_en": "Monument of Nikias",
@@ -3068,9 +3328,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 8,
-      "pageviews": 1194
+      "pageviews": 1131
     },
     {
       "wikidata_id": "Q3389927",
@@ -3094,9 +3354,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 44,
       "sitelinks": 13,
-      "pageviews": 3521
+      "pageviews": 2842
     },
     {
       "wikidata_id": "Q3398897",
@@ -3120,9 +3380,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 10,
-      "pageviews": 4018
+      "pageviews": 3642
     },
     {
       "wikidata_id": "Q3401807",
@@ -3146,9 +3406,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 28,
+      "popularity": 30,
       "sitelinks": 4,
-      "pageviews": 649
+      "pageviews": 614
     },
     {
       "wikidata_id": "Q3407649",
@@ -3173,8 +3433,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 65,
-      "sitelinks": 21,
-      "pageviews": 26288
+      "sitelinks": 22,
+      "pageviews": 24503
     },
     {
       "wikidata_id": "Q3531128",
@@ -3198,9 +3458,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 60,
       "sitelinks": 8,
-      "pageviews": 19020
+      "pageviews": 14802
     },
     {
       "wikidata_id": "Q3555557",
@@ -3224,9 +3484,9 @@
       "opening_hours": "Mo-Fr 09:30-14:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 29,
+      "popularity": 30,
       "sitelinks": 7,
-      "pageviews": 743
+      "pageviews": 659
     },
     {
       "wikidata_id": "Q3558923",
@@ -3250,9 +3510,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 8,
-      "pageviews": 4251
+      "pageviews": 4026
     },
     {
       "wikidata_id": "Q3559333",
@@ -3281,6 +3541,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q3565311",
+      "osm_id": "node/4999801871",
+      "name_en": "Davelis Cave",
+      "name_pt": null,
+      "description_en": "cave near Athens, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 38.0708333,
+      "lng": 23.8769444,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/01.%CE%A3%CF%80%CE%AE%CE%BB%CE%B1%CE%B9%CE%BF_%CE%9D%CF%84%CE%B1%CE%B2%CE%AD%CE%BB%CE%B7_GR-IA1n-0001.jpg/960px-01.%CE%A3%CF%80%CE%AE%CE%BB%CE%B1%CE%B9%CE%BF_%CE%9D%CF%84%CE%B1%CE%B2%CE%AD%CE%BB%CE%B7_GR-IA1n-0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "NikosFF",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:01.%CE%A3%CF%80%CE%AE%CE%BB%CE%B1%CE%B9%CE%BF_%CE%9D%CF%84%CE%B1%CE%B2%CE%AD%CE%BB%CE%B7_GR-IA1n-0001.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Davelis Cave",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 49,
+      "sitelinks": 8,
+      "pageviews": 4601
+    },
+    {
       "wikidata_id": "Q3580171",
       "osm_id": null,
       "name_en": "Church of Saint Panteleimon of Acharnai",
@@ -3302,9 +3588,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 29,
+      "popularity": 38,
       "sitelinks": 7,
-      "pageviews": 758
+      "pageviews": 1543
     },
     {
       "wikidata_id": "Q3708916",
@@ -3328,9 +3614,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
-      "sitelinks": 15,
-      "pageviews": 4853
+      "popularity": 49,
+      "sitelinks": 16,
+      "pageviews": 4514
     },
     {
       "wikidata_id": "Q3818592",
@@ -3354,9 +3640,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 10,
-      "pageviews": 2574
+      "pageviews": 2436
     },
     {
       "wikidata_id": "Q4072759",
@@ -3380,9 +3666,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 44,
       "sitelinks": 4,
-      "pageviews": 1854
+      "pageviews": 2677
     },
     {
       "wikidata_id": "Q4159473",
@@ -3408,7 +3694,7 @@
       "avg_visit_minutes": 90,
       "popularity": 29,
       "sitelinks": 6,
-      "pageviews": 709
+      "pageviews": 580
     },
     {
       "wikidata_id": "Q4306141",
@@ -3432,9 +3718,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 33,
+      "popularity": 34,
       "sitelinks": 9,
-      "pageviews": 1130
+      "pageviews": 1014
     },
     {
       "wikidata_id": "Q4306254",
@@ -3458,9 +3744,9 @@
       "opening_hours": "We-Mo 08:30-15:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 7,
-      "pageviews": 1203
+      "pageviews": 1056
     },
     {
       "wikidata_id": "Q4306259",
@@ -3486,7 +3772,7 @@
       "avg_visit_minutes": 90,
       "popularity": 39,
       "sitelinks": 9,
-      "pageviews": 2085
+      "pageviews": 1704
     },
     {
       "wikidata_id": "Q4343385",
@@ -3536,9 +3822,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 8,
-      "pageviews": 4591
+      "pageviews": 4309
     },
     {
       "wikidata_id": "Q4505190",
@@ -3588,9 +3874,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 8,
-      "pageviews": 1883
+      "pageviews": 1832
     },
     {
       "wikidata_id": "Q4841041",
@@ -3614,9 +3900,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 3,
-      "pageviews": 1605
+      "pageviews": 1557
     },
     {
       "wikidata_id": "Q4894536",
@@ -3642,7 +3928,7 @@
       "avg_visit_minutes": 90,
       "popularity": 9,
       "sitelinks": 1,
-      "pageviews": 95
+      "pageviews": 71
     },
     {
       "wikidata_id": "Q4897633",
@@ -3666,9 +3952,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 38,
       "sitelinks": 12,
-      "pageviews": 1516
+      "pageviews": 1432
     },
     {
       "wikidata_id": "Q5015578",
@@ -3718,9 +4004,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 8,
-      "pageviews": 2578
+      "pageviews": 2377
     },
     {
       "wikidata_id": "Q5062634",
@@ -3744,9 +4030,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 25,
+      "popularity": 26,
       "sitelinks": 1,
-      "pageviews": 470
+      "pageviews": 441
     },
     {
       "wikidata_id": "Q5148468",
@@ -3770,9 +4056,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 8,
-      "pageviews": 1771
+      "pageviews": 1723
     },
     {
       "wikidata_id": "Q5264288",
@@ -3796,9 +4082,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 9,
+      "popularity": 11,
       "sitelinks": 1,
-      "pageviews": 100
+      "pageviews": 90
     },
     {
       "wikidata_id": "Q5329197",
@@ -3822,9 +4108,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 23,
+      "popularity": 25,
       "sitelinks": 6,
-      "pageviews": 382
+      "pageviews": 367
     },
     {
       "wikidata_id": "Q5357472",
@@ -3848,9 +4134,9 @@
       "opening_hours": "Mo-Fr 09:00-14:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 6,
-      "pageviews": 952
+      "pageviews": 861
     },
     {
       "wikidata_id": "Q5358633",
@@ -3876,7 +4162,7 @@
       "avg_visit_minutes": 90,
       "popularity": 16,
       "sitelinks": 2,
-      "pageviews": 190
+      "pageviews": 148
     },
     {
       "wikidata_id": "Q5373978",
@@ -3900,9 +4186,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 23,
+      "popularity": 25,
       "sitelinks": 1,
-      "pageviews": 411
+      "pageviews": 382
     },
     {
       "wikidata_id": "Q5445954",
@@ -3926,9 +4212,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 49,
       "sitelinks": 19,
-      "pageviews": 4741
+      "pageviews": 4511
     },
     {
       "wikidata_id": "Q5464412",
@@ -3952,9 +4238,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 13,
+      "popularity": 14,
       "sitelinks": 3,
-      "pageviews": 148
+      "pageviews": 124
     },
     {
       "wikidata_id": "Q5504730",
@@ -3978,9 +4264,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 29,
+      "popularity": 30,
       "sitelinks": 4,
-      "pageviews": 728
+      "pageviews": 616
     },
     {
       "wikidata_id": "Q5527012",
@@ -4004,9 +4290,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
-      "sitelinks": 10,
-      "pageviews": 3294
+      "popularity": 45,
+      "sitelinks": 11,
+      "pageviews": 2898
     },
     {
       "wikidata_id": "Q5588347",
@@ -4030,9 +4316,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 24,
+      "popularity": 25,
       "sitelinks": 3,
-      "pageviews": 427
+      "pageviews": 371
     },
     {
       "wikidata_id": "Q5707194",
@@ -4058,7 +4344,7 @@
       "avg_visit_minutes": 90,
       "popularity": 22,
       "sitelinks": 2,
-      "pageviews": 354
+      "pageviews": 293
     },
     {
       "wikidata_id": "Q5727966",
@@ -4082,9 +4368,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 10,
-      "pageviews": 3208
+      "pageviews": 2932
     },
     {
       "wikidata_id": "Q6763409",
@@ -4108,9 +4394,9 @@
       "opening_hours": "08:30-15:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 27,
+      "popularity": 29,
       "sitelinks": 3,
-      "pageviews": 571
+      "pageviews": 552
     },
     {
       "wikidata_id": "Q6845216",
@@ -4134,9 +4420,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 18,
+      "popularity": 20,
       "sitelinks": 1,
-      "pageviews": 236
+      "pageviews": 224
     },
     {
       "wikidata_id": "Q6936126",
@@ -4162,7 +4448,7 @@
       "avg_visit_minutes": 90,
       "popularity": 12,
       "sitelinks": 3,
-      "pageviews": 132
+      "pageviews": 97
     },
     {
       "wikidata_id": "Q6940738",
@@ -4186,9 +4472,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 25,
+      "popularity": 26,
       "sitelinks": 2,
-      "pageviews": 492
+      "pageviews": 437
     },
     {
       "wikidata_id": "Q6940792",
@@ -4212,9 +4498,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 9,
+      "popularity": 10,
       "sitelinks": 1,
-      "pageviews": 93
+      "pageviews": 80
     },
     {
       "wikidata_id": "Q6940870",
@@ -4238,9 +4524,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 6,
+      "popularity": 7,
       "sitelinks": 1,
-      "pageviews": 74
+      "pageviews": 60
     },
     {
       "wikidata_id": "Q6941076",
@@ -4264,9 +4550,9 @@
       "opening_hours": "Mo-Fr 09:00-16:00; Tu off; Sa,Su 10:00-15:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 34,
-      "sitelinks": 9,
-      "pageviews": 1191
+      "popularity": 35,
+      "sitelinks": 10,
+      "pageviews": 1070
     },
     {
       "wikidata_id": "Q6941089",
@@ -4290,9 +4576,9 @@
       "opening_hours": "Jan 1 off; Jan Mo-Fr 10:00-14:00; Aug off; Mar 25 off; Jan 1 off; Jan 6 off; Dec 25-26 off; May 1 off; Oct 25 off; PH off",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 27,
+      "popularity": 28,
       "sitelinks": 2,
-      "pageviews": 593
+      "pageviews": 507
     },
     {
       "wikidata_id": "Q6972907",
@@ -4316,9 +4602,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 986
+      "pageviews": 911
     },
     {
       "wikidata_id": "Q7073090",
@@ -4342,9 +4628,9 @@
       "opening_hours": "Mo-Fr 08:00-15:00; Sa[1] 09:00-15:00; Su[1] 09:00-15:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 11,
+      "popularity": 9,
       "sitelinks": 1,
-      "pageviews": 119
+      "pageviews": 73
     },
     {
       "wikidata_id": "Q7084890",
@@ -4368,9 +4654,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 68,
+      "popularity": 69,
       "sitelinks": 22,
-      "pageviews": 37730
+      "pageviews": 36567
     },
     {
       "wikidata_id": "Q7131645",
@@ -4394,9 +4680,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 8,
-      "pageviews": 5248
+      "pageviews": 4914
     },
     {
       "wikidata_id": "Q7161205",
@@ -4421,8 +4707,8 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 42,
-      "sitelinks": 7,
-      "pageviews": 2682
+      "sitelinks": 8,
+      "pageviews": 2334
     },
     {
       "wikidata_id": "Q7191890",
@@ -4446,9 +4732,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 22,
+      "popularity": 24,
       "sitelinks": 2,
-      "pageviews": 372
+      "pageviews": 349
     },
     {
       "wikidata_id": "Q7233971",
@@ -4474,7 +4760,33 @@
       "avg_visit_minutes": 90,
       "popularity": 24,
       "sitelinks": 4,
-      "pageviews": 455
+      "pageviews": 349
+    },
+    {
+      "wikidata_id": "Q7536496",
+      "osm_id": null,
+      "name_en": "Skouze Hill",
+      "name_pt": null,
+      "description_en": "hill and neighborhood of Athens, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.9997911,
+      "lng": 23.7165265,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Geitonia-skoyze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Dimorsitanos",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Geitonia-skoyze.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Skouze Hill",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 27,
+      "sitelinks": 4,
+      "pageviews": 451
     },
     {
       "wikidata_id": "Q7574011",
@@ -4498,9 +4810,35 @@
       "opening_hours": "Mo-Fr 10:00-14:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 28,
+      "popularity": 30,
       "sitelinks": 3,
-      "pageviews": 678
+      "pageviews": 638
+    },
+    {
+      "wikidata_id": "Q7660527",
+      "osm_id": "way/472383183",
+      "name_en": "Sykia, Voula",
+      "name_pt": null,
+      "description_en": "cave in Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.859269,
+      "lng": 23.79704,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Sykia_Thrakia_Voula.JPG/960px-Sykia_Thrakia_Voula.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "C messier",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Sykia_Thrakia_Voula.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Sykia (Voula)",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 18,
+      "sitelinks": 3,
+      "pageviews": 178
     },
     {
       "wikidata_id": "Q7661939",
@@ -4526,7 +4864,7 @@
       "avg_visit_minutes": 20,
       "popularity": 45,
       "sitelinks": 5,
-      "pageviews": 3540
+      "pageviews": 3065
     },
     {
       "wikidata_id": "Q7662661",
@@ -4550,9 +4888,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 1740
+      "pageviews": 1733
     },
     {
       "wikidata_id": "Q7674145",
@@ -4576,9 +4914,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 26,
+      "popularity": 27,
       "sitelinks": 2,
-      "pageviews": 544
+      "pageviews": 482
     },
     {
       "wikidata_id": "Q7941879",
@@ -4602,9 +4940,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 882
+      "pageviews": 781
     },
     {
       "wikidata_id": "Q8053498",
@@ -4628,9 +4966,9 @@
       "opening_hours": "Mo-Fr 09:00-14:00; Sa,Su 10:00-15:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 26,
+      "popularity": 28,
       "sitelinks": 1,
-      "pageviews": 556
+      "pageviews": 500
     },
     {
       "wikidata_id": "Q8074115",
@@ -4654,9 +4992,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 26,
+      "popularity": 25,
       "sitelinks": 1,
-      "pageviews": 518
+      "pageviews": 380
     },
     {
       "wikidata_id": "Q11792032",
@@ -4680,9 +5018,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 7,
-      "pageviews": 7193
+      "pageviews": 6795
     },
     {
       "wikidata_id": "Q11888891",
@@ -4784,9 +5122,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 26,
+      "popularity": 30,
       "sitelinks": 3,
-      "pageviews": 518
+      "pageviews": 670
+    },
+    {
+      "wikidata_id": "Q12873973",
+      "osm_id": null,
+      "name_en": "Ardettus",
+      "name_pt": null,
+      "description_en": "hill in Athens named for ancient shrine of Ardettos",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.9675,
+      "lng": 23.7397222,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ardittos_hill_Ath.JPG/960px-Ardittos_hill_Ath.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Χρήστης Templar52 Original uploader was Templar52 at el.wikipedia",
+      "image_license": "Attribution",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Ardittos_hill_Ath.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Ardittos Hill",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 32,
+      "sitelinks": 6,
+      "pageviews": 751
     },
     {
       "wikidata_id": "Q12874094",
@@ -4836,9 +5200,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 37,
       "sitelinks": 6,
-      "pageviews": 1528
+      "pageviews": 1347
+    },
+    {
+      "wikidata_id": "Q12876923",
+      "osm_id": null,
+      "name_en": "Elikonas hill",
+      "name_pt": null,
+      "description_en": "hill in the Kypseli neighborhood of Athens, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 38.0083333,
+      "lng": 23.7433333,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kypseli%2C_Athens_-_view_from_Lofos_Elikonos.jpg/960px-Kypseli%2C_Athens_-_view_from_Lofos_Elikonos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Grzegorz Wysocki",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kypseli,_Athens_-_view_from_Lofos_Elikonos.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Elikonas Hill",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 25,
+      "sitelinks": 3,
+      "pageviews": 373
     },
     {
       "wikidata_id": "Q12878106",
@@ -4914,16 +5304,42 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 7,
-      "pageviews": 2978
+      "pageviews": 2794
+    },
+    {
+      "wikidata_id": "Q12880880",
+      "osm_id": "way/86320053",
+      "name_en": "Former Medrese in the Ancient Roman Agora",
+      "name_pt": null,
+      "description_en": null,
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 37.974578,
+      "lng": 23.727286,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Remains_of_an_Ottoman_Medrese_in_Athens_on_May_3%2C_2020.jpg/960px-Remains_of_an_Ottoman_Medrese_in_Athens_on_May_3%2C_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "George E. Koronaios",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Remains_of_an_Ottoman_Medrese_in_Athens_on_May_3,_2020.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 3,
+      "sitelinks": 4,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q12881012",
       "osm_id": null,
       "name_en": "Ellinikon Metropolitan Park",
       "name_pt": null,
-      "description_en": "metropolitan park in Elliniko, Greece",
+      "description_en": "under construction metropolitan park in Elliniko, Greece",
       "description_pt": null,
       "category": "park",
       "lat": 37.8865963,
@@ -4940,9 +5356,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 5,
+      "popularity": 43,
       "sitelinks": 14,
-      "pageviews": 0
+      "pageviews": 2378
     },
     {
       "wikidata_id": "Q12881194",
@@ -4966,9 +5382,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 9,
-      "pageviews": 2288
+      "pageviews": 2067
     },
     {
       "wikidata_id": "Q12881253",
@@ -4994,7 +5410,33 @@
       "avg_visit_minutes": 90,
       "popularity": 23,
       "sitelinks": 4,
-      "pageviews": 394
+      "pageviews": 318
+    },
+    {
+      "wikidata_id": "Q12881712",
+      "osm_id": null,
+      "name_en": "Koumoundourou islet",
+      "name_pt": null,
+      "description_en": "islet off Piraeus, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.9344806,
+      "lng": 23.6575056,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Koumoundouros_isl.JPG/960px-Koumoundouros_isl.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Templar52",
+      "image_license": "Attribution",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Koumoundouros_isl.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 3,
+      "sitelinks": 4,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q12882681",
@@ -5018,9 +5460,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 1882
+      "pageviews": 1828
     },
     {
       "wikidata_id": "Q12883513",
@@ -5046,6 +5488,32 @@
       "avg_visit_minutes": 20,
       "popularity": 3,
       "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q12883544",
+      "osm_id": null,
+      "name_en": "Poikilo",
+      "name_pt": null,
+      "description_en": "mountain in Attica, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 38.0355,
+      "lng": 23.6553,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Poikilo_Oros.jpg/960px-Poikilo_Oros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Grzegorz Wysocki (original work)",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Poikilo_Oros.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
       "pageviews": 0
     },
     {
@@ -5096,9 +5564,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 4,
-      "pageviews": 2730
+      "pageviews": 2541
+    },
+    {
+      "wikidata_id": "Q14477440",
+      "osm_id": null,
+      "name_en": "Tourkovounia",
+      "name_pt": null,
+      "description_en": "hill in Athens, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 38.0078,
+      "lng": 23.7621,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Attica_06-13_Athens_19_View_from_Acropolis_Hill.jpg/960px-Attica_06-13_Athens_19_View_from_Acropolis_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "A.Savin",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_19_View_from_Acropolis_Hill.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Tourkovounia",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 40,
+      "sitelinks": 10,
+      "pageviews": 1822
     },
     {
       "wikidata_id": "Q14733071",
@@ -5150,7 +5644,7 @@
       "avg_visit_minutes": 90,
       "popularity": 34,
       "sitelinks": 5,
-      "pageviews": 1157
+      "pageviews": 977
     },
     {
       "wikidata_id": "Q15061329",
@@ -5174,9 +5668,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 6,
-      "pageviews": 1175
+      "pageviews": 1090
     },
     {
       "wikidata_id": "Q15260388",
@@ -5200,9 +5694,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 33,
       "sitelinks": 3,
-      "pageviews": 1218
+      "pageviews": 918
     },
     {
       "wikidata_id": "Q15895035",
@@ -5214,11 +5708,11 @@
       "category": "landmark",
       "lat": 37.98,
       "lng": 23.667,
-      "image_url": null,
-      "image_author": null,
-      "image_license": null,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%CE%93%27_%CE%9A%CE%9F%CE%99%CE%9C%CE%97%CE%A4%CE%97%CE%A1%CE%99%CE%9F_%CE%91%CE%98%CE%97%CE%9D%CE%A9%CE%9D.jpg/960px-%CE%93%27_%CE%9A%CE%9F%CE%99%CE%9C%CE%97%CE%A4%CE%97%CE%A1%CE%99%CE%9F_%CE%91%CE%98%CE%97%CE%9D%CE%A9%CE%9D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "el:User: Up2TheStage",
+      "image_license": "Attribution",
       "image_license_url": null,
-      "image_page_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:%CE%93%27_%CE%9A%CE%9F%CE%99%CE%9C%CE%97%CE%A4%CE%97%CE%A1%CE%99%CE%9F_%CE%91%CE%98%CE%97%CE%9D%CE%A9%CE%9D.jpg",
       "is_unesco": false,
       "website": "https://cem.cityofathens.gr/3rd_cemetery",
       "wikipedia_en": "Third Cemetery of Athens",
@@ -5226,9 +5720,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 26,
+      "popularity": 32,
       "sitelinks": 5,
-      "pageviews": 539
+      "pageviews": 751
     },
     {
       "wikidata_id": "Q15958739",
@@ -5252,9 +5746,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 21,
-      "pageviews": 7439
+      "pageviews": 6968
     },
     {
       "wikidata_id": "Q16252571",
@@ -5276,11 +5770,11 @@
       "wikipedia_en": "Herakleidon Art Museum",
       "wikipedia_pt": null,
       "opening_hours": "We-Su 10:00-17:15; Jan 1 off; Easter off; Aug 15 off; Dec 25-26 off",
-      "fee": null,
+      "fee": "yes",
       "avg_visit_minutes": 90,
       "popularity": 31,
       "sitelinks": 1,
-      "pageviews": 852
+      "pageviews": 727
     },
     {
       "wikidata_id": "Q16321323",
@@ -5330,9 +5824,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 42,
       "sitelinks": 7,
-      "pageviews": 2404
+      "pageviews": 2176
     },
     {
       "wikidata_id": "Q16328514",
@@ -5382,9 +5876,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 5,
-      "pageviews": 4107
+      "pageviews": 3709
     },
     {
       "wikidata_id": "Q16328701",
@@ -5408,9 +5902,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 27,
+      "popularity": 30,
       "sitelinks": 3,
-      "pageviews": 580
+      "pageviews": 621
     },
     {
       "wikidata_id": "Q16329546",
@@ -5460,7 +5954,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -5486,7 +5980,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -5512,9 +6006,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 7,
-      "pageviews": 1021
+      "pageviews": 879
     },
     {
       "wikidata_id": "Q16521395",
@@ -5564,9 +6058,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 47,
       "sitelinks": 2,
-      "pageviews": 2633
+      "pageviews": 3805
     },
     {
       "wikidata_id": "Q16571242",
@@ -5590,9 +6084,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 1786
+      "pageviews": 1750
     },
     {
       "wikidata_id": "Q17051553",
@@ -5616,9 +6110,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 55,
       "sitelinks": 15,
-      "pageviews": 9290
+      "pageviews": 8474
     },
     {
       "wikidata_id": "Q17511186",
@@ -5644,7 +6138,7 @@
       "avg_visit_minutes": 45,
       "popularity": 63,
       "sitelinks": 14,
-      "pageviews": 22277
+      "pageviews": 19397
     },
     {
       "wikidata_id": "Q17584316",
@@ -5668,9 +6162,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 19,
+      "popularity": 20,
       "sitelinks": 4,
-      "pageviews": 272
+      "pageviews": 225
     },
     {
       "wikidata_id": "Q17624278",
@@ -5694,16 +6188,16 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 41,
+      "popularity": 43,
       "sitelinks": 10,
-      "pageviews": 2511
+      "pageviews": 2410
     },
     {
       "wikidata_id": "Q17630697",
       "osm_id": null,
       "name_en": "South Stoa II",
       "name_pt": null,
-      "description_en": null,
+      "description_en": "archaelogical site in Greece",
       "description_pt": null,
       "category": "landmark",
       "lat": 37.9741732,
@@ -5720,9 +6214,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 25,
+      "popularity": 27,
       "sitelinks": 4,
-      "pageviews": 468
+      "pageviews": 493
     },
     {
       "wikidata_id": "Q18123329",
@@ -5746,9 +6240,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 20,
+      "popularity": 21,
       "sitelinks": 3,
-      "pageviews": 288
+      "pageviews": 246
     },
     {
       "wikidata_id": "Q18692181",
@@ -5798,9 +6292,9 @@
       "opening_hours": "Tu-Su 08:30-14:30",
       "fee": "yes",
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 10,
-      "pageviews": 5901
+      "pageviews": 5420
     },
     {
       "wikidata_id": "Q19514945",
@@ -5824,9 +6318,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 6,
-      "pageviews": 1794
+      "pageviews": 1719
     },
     {
       "wikidata_id": "Q19604711",
@@ -5850,9 +6344,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 43,
       "sitelinks": 5,
-      "pageviews": 2420
+      "pageviews": 2462
     },
     {
       "wikidata_id": "Q19604717",
@@ -5869,58 +6363,6 @@
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Kaniggow-4.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 3,
-      "sitelinks": 3,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q19631492",
-      "osm_id": "way/188262191",
-      "name_en": "Tomb of Menidi",
-      "name_pt": null,
-      "description_en": null,
-      "description_pt": null,
-      "category": "monument",
-      "lat": 38.0589167,
-      "lng": 23.7387222,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Tomb_of_Menidi_2.jpg/960px-Tomb_of_Menidi_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Schuppi",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Tomb_of_Menidi_2.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 3,
-      "sitelinks": 3,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q19725037",
-      "osm_id": "way/82619458",
-      "name_en": "Aigyptou Square",
-      "name_pt": null,
-      "description_en": "square in Athens, Greece",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 37.99214,
-      "lng": 23.7319,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Amaksostasio-aigyptoy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_author": "Dimorsitanos",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Amaksostasio-aigyptoy.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
@@ -5954,7 +6396,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -6039,7 +6481,7 @@
     {
       "wikidata_id": "Q20872486",
       "osm_id": null,
-      "name_en": "Psychiko palace",
+      "name_en": "Psychiko Palace",
       "name_pt": null,
       "description_en": "building in Filothei-Psychiko Municipality, Attica Region, Greece",
       "description_pt": null,
@@ -6084,35 +6526,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 1005
-    },
-    {
-      "wikidata_id": "Q24204307",
-      "osm_id": null,
-      "name_en": "Vespasianae of Athens",
-      "name_pt": null,
-      "description_en": "ancient latrines in Roman agora",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 37.9744444,
-      "lng": 23.7269444,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/3851_-_Athens_-_Latrines_in_the_Roman_agora_-_Photo_by_Giovanni_Dall%27Orto%2C_Nov_9_2009.jpg/960px-3851_-_Athens_-_Latrines_in_the_Roman_agora_-_Photo_by_Giovanni_Dall%27Orto%2C_Nov_9_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "G.dallorto",
-      "image_license": "Attribution",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:3851_-_Athens_-_Latrines_in_the_Roman_agora_-_Photo_by_Giovanni_Dall%27Orto,_Nov_9_2009.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 3,
-      "sitelinks": 3,
-      "pageviews": 0
+      "pageviews": 989
     },
     {
       "wikidata_id": "Q24204370",
@@ -6162,9 +6578,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 29,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 736
+      "pageviews": 753
     },
     {
       "wikidata_id": "Q24204674",
@@ -6188,9 +6604,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 26,
+      "popularity": 31,
       "sitelinks": 5,
-      "pageviews": 545
+      "pageviews": 675
     },
     {
       "wikidata_id": "Q24204691",
@@ -6214,7 +6630,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -6266,7 +6682,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -6318,9 +6734,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 28,
+      "popularity": 30,
       "sitelinks": 3,
-      "pageviews": 684
+      "pageviews": 666
+    },
+    {
+      "wikidata_id": "Q25069916",
+      "osm_id": null,
+      "name_en": "Ydrousa",
+      "name_pt": null,
+      "description_en": "small island near Voula, Attica, Greece",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 37.83555,
+      "lng": 23.74566,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/%CE%9A%CE%B1%CF%84%CF%81%CE%B1%CE%BC%CE%BF%CE%BD%CE%AE%CF%83%CE%B9_3977.jpg/960px-%CE%9A%CE%B1%CF%84%CF%81%CE%B1%CE%BC%CE%BF%CE%BD%CE%AE%CF%83%CE%B9_3977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "C messier",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%B1%CF%84%CF%81%CE%B1%CE%BC%CE%BF%CE%BD%CE%AE%CF%83%CE%B9_3977.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 7,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q25106019",
@@ -6344,9 +6786,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 28,
+      "popularity": 30,
       "sitelinks": 9,
-      "pageviews": 682
+      "pageviews": 663
     },
     {
       "wikidata_id": "Q27972598",
@@ -6427,32 +6869,6 @@
       "pageviews": 0
     },
     {
-      "wikidata_id": "Q27981492",
-      "osm_id": null,
-      "name_en": "Agios Nikólaos Ragavás",
-      "name_pt": null,
-      "description_en": "medieval orthodox church building in Athens, Greece",
-      "description_pt": "Igreja da Grécia",
-      "category": "church",
-      "lat": 37.9725,
-      "lng": 23.7291667,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%9D%CE%B9%CE%BA%CE%BF%CE%BB%CE%AC%CE%BF%CF%85_%CE%A1%CE%B1%CE%B3%CE%BA%CE%B1%CE%B2%CE%AC_2982.jpg/960px-%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%9D%CE%B9%CE%BA%CE%BF%CE%BB%CE%AC%CE%BF%CF%85_%CE%A1%CE%B1%CE%B3%CE%BA%CE%B1%CE%B2%CE%AC_2982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "C messier",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%9D%CE%B9%CE%BA%CE%BF%CE%BB%CE%AC%CE%BF%CF%85_%CE%A1%CE%B1%CE%B3%CE%BA%CE%B1%CE%B2%CE%AC_2982.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 3,
-      "sitelinks": 3,
-      "pageviews": 0
-    },
-    {
       "wikidata_id": "Q27981494",
       "osm_id": "way/769770247",
       "name_en": "Sotira Kotaki church (Athens)",
@@ -6474,7 +6890,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -6526,9 +6942,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 52,
       "sitelinks": 13,
-      "pageviews": 6473
+      "pageviews": 6377
     },
     {
       "wikidata_id": "Q28519111",
@@ -6552,9 +6968,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 47,
       "sitelinks": 8,
-      "pageviews": 3830
+      "pageviews": 3615
     },
     {
       "wikidata_id": "Q28519113",
@@ -6578,9 +6994,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 850
+      "pageviews": 966
     },
     {
       "wikidata_id": "Q28802717",
@@ -6604,9 +7020,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 41,
+      "popularity": 42,
       "sitelinks": 5,
-      "pageviews": 2411
+      "pageviews": 2309
     },
     {
       "wikidata_id": "Q33119180",
@@ -6630,9 +7046,9 @@
       "opening_hours": "We-Th, Sa-Mo 10:00-18:00; Fr 10:00-20:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 8,
-      "pageviews": 3294
+      "pageviews": 3179
     },
     {
       "wikidata_id": "Q33422723",
@@ -6656,9 +7072,9 @@
       "opening_hours": "Mo-Fr 09:00-13:00; Tu 12:30-16:30",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 6,
-      "pageviews": 1022
+      "pageviews": 848
     },
     {
       "wikidata_id": "Q37105676",
@@ -6682,35 +7098,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 31,
+      "popularity": 33,
       "sitelinks": 6,
-      "pageviews": 875
-    },
-    {
-      "wikidata_id": "Q38279664",
-      "osm_id": "node/1389212431",
-      "name_en": "Koutouki Cave",
-      "name_pt": null,
-      "description_en": "Cave near Athens",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 37.946046,
-      "lng": 23.828831,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%CE%A3%CF%80%CE%AE%CE%BB%CE%B1%CE%B9%CE%BF_%CE%9A%CE%BF%CF%85%CF%84%CE%BF%CF%8D%CE%BA%CE%B9_3508.jpg/960px-%CE%A3%CF%80%CE%AE%CE%BB%CE%B1%CE%B9%CE%BF_%CE%9A%CE%BF%CF%85%CF%84%CE%BF%CF%8D%CE%BA%CE%B9_3508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "C messier",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:%CE%A3%CF%80%CE%AE%CE%BB%CE%B1%CE%B9%CE%BF_%CE%9A%CE%BF%CF%85%CF%84%CE%BF%CF%8D%CE%BA%CE%B9_3508.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": "yes",
-      "avg_visit_minutes": 20,
-      "popularity": 3,
-      "sitelinks": 3,
-      "pageviews": 0
+      "pageviews": 859
     },
     {
       "wikidata_id": "Q38284288",
@@ -6762,7 +7152,7 @@
       "avg_visit_minutes": 30,
       "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 2402
+      "pageviews": 2060
     },
     {
       "wikidata_id": "Q47397242",
@@ -6786,9 +7176,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 18,
+      "popularity": 22,
       "sitelinks": 3,
-      "pageviews": 250
+      "pageviews": 280
     },
     {
       "wikidata_id": "Q48743497",
@@ -6812,9 +7202,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 895
+      "pageviews": 804
     },
     {
       "wikidata_id": "Q56397482",
@@ -6838,9 +7228,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 32,
+      "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 941
+      "pageviews": 1215
     },
     {
       "wikidata_id": "Q56397916",
@@ -6864,9 +7254,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 16,
+      "popularity": 18,
       "sitelinks": 3,
-      "pageviews": 189
+      "pageviews": 184
     },
     {
       "wikidata_id": "Q57163914",
@@ -6890,35 +7280,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 34,
       "sitelinks": 5,
-      "pageviews": 972
-    },
-    {
-      "wikidata_id": "Q59165188",
-      "osm_id": "way/321114256",
-      "name_en": "Benaki Museum of Islamic Art",
-      "name_pt": "Museu Benaki de Arte Islâmica",
-      "description_en": "museum in Thiseio, Athens",
-      "description_pt": null,
-      "category": "museum",
-      "lat": 37.9791667,
-      "lng": 23.7202778,
-      "image_url": null,
-      "image_author": null,
-      "image_license": null,
-      "image_license_url": null,
-      "image_page_url": null,
-      "is_unesco": false,
-      "website": "https://www.benaki.gr/index.php?option=com_buildings&view=building&id=15&lang=en",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": "Th-Su 10:00-18:00",
-      "fee": null,
-      "avg_visit_minutes": 90,
-      "popularity": 3,
-      "sitelinks": 3,
-      "pageviews": 0
+      "pageviews": 981
     },
     {
       "wikidata_id": "Q63561393",
@@ -6942,9 +7306,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 23,
+      "popularity": 26,
       "sitelinks": 3,
-      "pageviews": 415
+      "pageviews": 407
     },
     {
       "wikidata_id": "Q64699224",
@@ -6968,9 +7332,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 36,
+      "popularity": 37,
       "sitelinks": 3,
-      "pageviews": 1403
+      "pageviews": 1314
     },
     {
       "wikidata_id": "Q65229287",
@@ -6994,35 +7358,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 24,
+      "popularity": 26,
       "sitelinks": 4,
-      "pageviews": 459
-    },
-    {
-      "wikidata_id": "Q65238154",
-      "osm_id": null,
-      "name_en": "Temple of Kronos and Rhea",
-      "name_pt": null,
-      "description_en": "small temple south of the Olympieon in Athens",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 37.9683333,
-      "lng": 23.7336111,
-      "image_url": null,
-      "image_author": null,
-      "image_license": null,
-      "image_license_url": null,
-      "image_page_url": null,
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 3,
-      "sitelinks": 3,
-      "pageviews": 0
+      "pageviews": 417
     },
     {
       "wikidata_id": "Q65245649",
@@ -7072,9 +7410,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 20,
+      "popularity": 22,
       "sitelinks": 1,
-      "pageviews": 296
+      "pageviews": 292
     },
     {
       "wikidata_id": "Q78033066",
@@ -7098,9 +7436,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 20,
+      "popularity": 21,
       "sitelinks": 3,
-      "pageviews": 293
+      "pageviews": 246
     },
     {
       "wikidata_id": "Q91777689",
@@ -7150,9 +7488,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 9,
+      "popularity": 11,
       "sitelinks": 5,
-      "pageviews": 94
+      "pageviews": 91
     },
     {
       "wikidata_id": "Q97215490",
@@ -7176,9 +7514,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 3,
-      "pageviews": 2835
+      "pageviews": 2836
     },
     {
       "wikidata_id": "Q97355702",
@@ -7202,9 +7540,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 25,
+      "popularity": 26,
       "sitelinks": 1,
-      "pageviews": 462
+      "pageviews": 411
     },
     {
       "wikidata_id": "Q100804227",
@@ -7228,35 +7566,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 37,
       "sitelinks": 4,
-      "pageviews": 1321
-    },
-    {
-      "wikidata_id": "Q104473775",
-      "osm_id": "way/451699264",
-      "name_en": "Church of Hagios Demetrios Loumbardiaris",
-      "name_pt": null,
-      "description_en": "Orthodox church building in Athens",
-      "description_pt": "Igreja da Grécia",
-      "category": "church",
-      "lat": 37.97,
-      "lng": 23.7202778,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/The_Church_of_Saint_Demetrius_Loumbardiaris_on_May_28%2C_2020.jpg/960px-The_Church_of_Saint_Demetrius_Loumbardiaris_on_May_28%2C_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "George E. Koronaios",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:The_Church_of_Saint_Demetrius_Loumbardiaris_on_May_28,_2020.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 3,
-      "sitelinks": 3,
-      "pageviews": 0
+      "pageviews": 1281
     },
     {
       "wikidata_id": "Q104527429",
@@ -7282,7 +7594,7 @@
       "avg_visit_minutes": 90,
       "popularity": 26,
       "sitelinks": 8,
-      "pageviews": 519
+      "pageviews": 433
     },
     {
       "wikidata_id": "Q104773090",
@@ -7334,7 +7646,7 @@
       "avg_visit_minutes": 30,
       "popularity": 31,
       "sitelinks": 3,
-      "pageviews": 866
+      "pageviews": 743
     },
     {
       "wikidata_id": "Q111632444",
@@ -7358,9 +7670,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 59,
       "sitelinks": 8,
-      "pageviews": 14056
+      "pageviews": 13265
     },
     {
       "wikidata_id": "Q114647815",
@@ -7384,34 +7696,8 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 5,
-      "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q115244179",
-      "osm_id": "way/82123930",
-      "name_en": "Saint Nicholas church",
-      "name_pt": null,
-      "description_en": "church in Pefkakia, Athens, Greece",
-      "description_pt": "Igreja da Grécia",
-      "category": "church",
-      "lat": 37.9833333,
-      "lng": 23.7388889,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Attica_06-13_Athens_37_View_from_Lycabettus_-_StNicholas_Church.jpg/960px-Attica_06-13_Athens_37_View_from_Lycabettus_-_StNicholas_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "A.Savin",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_37_View_from_Lycabettus_-_StNicholas_Church.jpg",
-      "is_unesco": false,
-      "website": "https://www.agnikolaos.gr/",
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 3,
-      "sitelinks": 3,
       "pageviews": 0
     },
     {
@@ -7424,11 +7710,11 @@
       "category": "museum",
       "lat": 37.9755,
       "lng": 23.7308,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Maria_Callas_Museum.jpg/960px-Maria_Callas_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Michael Bednarek",
-      "image_license": "CC0",
-      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Maria_Callas_Museum.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Maria_Callas_Museum%2C_Athens.jpg/960px-Maria_Callas_Museum%2C_Athens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "L'OrfeoGreco",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Maria_Callas_Museum,_Athens.jpg",
       "is_unesco": false,
       "website": "https://mariacallasmuseum.gr",
       "wikipedia_en": "Maria Callas Museum",
@@ -7436,9 +7722,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 6,
-      "pageviews": 1240
+      "pageviews": 1113
     },
     {
       "wikidata_id": "Q123834838",
@@ -7462,9 +7748,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 49,
       "sitelinks": 3,
-      "pageviews": 4638
+      "pageviews": 4687
     },
     {
       "wikidata_id": "Q131350761",
@@ -7488,9 +7774,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 11,
+      "popularity": 17,
       "sitelinks": 6,
-      "pageviews": 116
+      "pageviews": 167
+    },
+    {
+      "wikidata_id": "Q134583703",
+      "osm_id": "way/1357216068",
+      "name_en": "Doukissa Plakentias bridge",
+      "name_pt": null,
+      "description_en": "bridge in Melissia built by Duchess of Plaisance",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 38.0455859,
+      "lng": 23.8349279,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/%CE%93%CE%AD%CF%86%CF%85%CF%81%CE%B1_%CE%94%CE%BF%CF%85%CE%BA%CE%AF%CF%83%CF%83%CE%B7%CF%82_%CE%A0%CE%BB%CE%B1%CE%BA%CE%B5%CE%BD%CF%84%CE%AF%CE%B1%CF%82_-_panoramio.jpg/960px-%CE%93%CE%AD%CF%86%CF%85%CF%81%CE%B1_%CE%94%CE%BF%CF%85%CE%BA%CE%AF%CF%83%CF%83%CE%B7%CF%82_%CE%A0%CE%BB%CE%B1%CE%BA%CE%B5%CE%BD%CF%84%CE%AF%CE%B1%CF%82_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Dimorsitanos",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:%CE%93%CE%AD%CF%86%CF%85%CF%81%CE%B1_%CE%94%CE%BF%CF%85%CE%BA%CE%AF%CF%83%CF%83%CE%B7%CF%82_%CE%A0%CE%BB%CE%B1%CE%BA%CE%B5%CE%BD%CF%84%CE%AF%CE%B1%CF%82_-_panoramio.jpg",
+      "is_unesco": false,
+      "website": "https://urbanlife.gr/urban-city/gefyra-doukissis-plakentias/",
+      "wikipedia_en": "Doukissis Plakentias Bridge",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 11,
+      "sitelinks": 1,
+      "pageviews": 87
     }
   ]
 }

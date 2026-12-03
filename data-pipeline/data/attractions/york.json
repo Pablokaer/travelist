@@ -1,7 +1,7 @@
 {
   "city": "york",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,7 @@
       "avg_visit_minutes": 90,
       "popularity": 89,
       "sitelinks": 24,
-      "pageviews": 63160
+      "pageviews": 59206
     },
     {
       "wikidata_id": "Q252575",
@@ -54,7 +54,7 @@
       "avg_visit_minutes": 30,
       "popularity": 100,
       "sitelinks": 42,
-      "pageviews": 178762
+      "pageviews": 167917
     },
     {
       "wikidata_id": "Q514750",
@@ -80,7 +80,7 @@
       "avg_visit_minutes": 30,
       "popularity": 49,
       "sitelinks": 5,
-      "pageviews": 1728
+      "pageviews": 1594
     },
     {
       "wikidata_id": "Q579958",
@@ -92,21 +92,47 @@
       "category": "museum",
       "lat": 53.9598,
       "lng": -1.09771,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/NRM_line_up.jpg/960px-NRM_line_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": null,
-      "image_license": "CC BY 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:NRM_line_up.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/York_-_National_Railway_Museum_-_04.jpg/960px-York_-_National_Railway_Museum_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Benjamin Smith",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:York_-_National_Railway_Museum_-_04.jpg",
       "is_unesco": false,
       "website": "https://www.railwaymuseum.org.uk/",
       "wikipedia_en": "National Railway Museum",
       "wikipedia_pt": null,
       "opening_hours": "Mo-Su 10:00-17:00; Dec 24-Dec 26 off",
-      "fee": "yes",
+      "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 86,
+      "popularity": 87,
       "sitelinks": 23,
-      "pageviews": 51596
+      "pageviews": 49382
+    },
+    {
+      "wikidata_id": "Q645772",
+      "osm_id": null,
+      "name_en": "Yorkshire Wheel",
+      "name_pt": null,
+      "description_en": "former Ferris wheels in York, England",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 53.96,
+      "lng": -1.0955556,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/York_Wheel_Full.jpg/960px-York_Wheel_Full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Xtrememachineuk at English Wikipedia",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:York_Wheel_Full.jpg",
+      "is_unesco": false,
+      "website": "http://www.freijwheels.com/our-wheels.php?city=York",
+      "wikipedia_en": "Yorkshire Wheel",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 45,
+      "sitelinks": 4,
+      "pageviews": 1063
     },
     {
       "wikidata_id": "Q958954",
@@ -130,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 89,
+      "popularity": 90,
       "sitelinks": 23,
-      "pageviews": 68468
+      "pageviews": 65380
     },
     {
       "wikidata_id": "Q1553813",
@@ -156,9 +182,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 64,
       "sitelinks": 4,
-      "pageviews": 5623
+      "pageviews": 6024
     },
     {
       "wikidata_id": "Q1704043",
@@ -182,9 +208,9 @@
       "opening_hours": "Apr-Oct 10:00-17:00; Nov-Mar 10:00-16:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 75,
+      "popularity": 76,
       "sitelinks": 9,
-      "pageviews": 18916
+      "pageviews": 18134
     },
     {
       "wikidata_id": "Q2024016",
@@ -196,11 +222,11 @@
       "category": "museum",
       "lat": 53.9556,
       "lng": -1.07827,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/York_Castle_Museum.jpg/960px-York_Castle_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Jitka Erbenová ( cheva )",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:York_Castle_Museum.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/York_-_Castle_Museum_-_1.jpg/960px-York_-_Castle_Museum_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Benjamin Smith",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:York_-_Castle_Museum_-_1.jpg",
       "is_unesco": false,
       "website": "https://www.yorkcastlemuseum.org.uk/",
       "wikipedia_en": "York Castle Museum",
@@ -210,7 +236,7 @@
       "avg_visit_minutes": 90,
       "popularity": 66,
       "sitelinks": 9,
-      "pageviews": 7738
+      "pageviews": 7182
     },
     {
       "wikidata_id": "Q2086562",
@@ -222,11 +248,11 @@
       "category": "museum",
       "lat": 53.9618,
       "lng": -1.08744,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Yorkshire_Museum_%2828704608265%29.jpg/960px-Yorkshire_Museum_%2828704608265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Tim Green from Bradford",
-      "image_license": "CC BY 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Yorkshire_Museum_(28704608265).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/York_-_Yorkshire_Museum_-_2.jpg/960px-York_-_Yorkshire_Museum_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Benjamin Smith",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:York_-_Yorkshire_Museum_-_2.jpg",
       "is_unesco": false,
       "website": "http://www.yorkshiremuseum.org.uk",
       "wikipedia_en": "Yorkshire Museum",
@@ -236,7 +262,7 @@
       "avg_visit_minutes": 90,
       "popularity": 67,
       "sitelinks": 15,
-      "pageviews": 8937
+      "pageviews": 8201
     },
     {
       "wikidata_id": "Q2647818",
@@ -262,7 +288,7 @@
       "avg_visit_minutes": 30,
       "popularity": 57,
       "sitelinks": 4,
-      "pageviews": 3685
+      "pageviews": 3307
     },
     {
       "wikidata_id": "Q2647826",
@@ -288,7 +314,7 @@
       "avg_visit_minutes": 30,
       "popularity": 48,
       "sitelinks": 3,
-      "pageviews": 1536
+      "pageviews": 1453
     },
     {
       "wikidata_id": "Q2883914",
@@ -314,7 +340,7 @@
       "avg_visit_minutes": 90,
       "popularity": 61,
       "sitelinks": 6,
-      "pageviews": 4999
+      "pageviews": 4583
     },
     {
       "wikidata_id": "Q3572609",
@@ -340,7 +366,7 @@
       "avg_visit_minutes": 30,
       "popularity": 61,
       "sitelinks": 5,
-      "pageviews": 5071
+      "pageviews": 4766
     },
     {
       "wikidata_id": "Q4205980",
@@ -352,11 +378,11 @@
       "category": "castle",
       "lat": 53.9553,
       "lng": -1.081,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/City_walls_attached_to_tower_place.jpg/960px-City_walls_attached_to_tower_place.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Jhsteel",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:City_walls_attached_to_tower_place.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/York_-_City_walls_-_1.jpg/960px-York_-_City_walls_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Benjamin Smith",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:York_-_City_walls_-_1.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "York city walls",
@@ -366,7 +392,7 @@
       "avg_visit_minutes": 90,
       "popularity": 83,
       "sitelinks": 11,
-      "pageviews": 37631
+      "pageviews": 35097
     },
     {
       "wikidata_id": "Q4763423",
@@ -390,9 +416,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 57,
+      "popularity": 56,
       "sitelinks": 4,
-      "pageviews": 3628
+      "pageviews": 2913
     },
     {
       "wikidata_id": "Q4848305",
@@ -416,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 59,
+      "popularity": 60,
       "sitelinks": 7,
-      "pageviews": 4399
+      "pageviews": 4139
     },
     {
       "wikidata_id": "Q4857921",
@@ -442,9 +468,9 @@
       "opening_hours": "Mo-Sa 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 67,
+      "popularity": 63,
       "sitelinks": 4,
-      "pageviews": 8899
+      "pageviews": 5499
     },
     {
       "wikidata_id": "Q4861158",
@@ -468,9 +494,9 @@
       "opening_hours": "Apr-Oct 10:00-17:00; Nov-Mar 10:00-16:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 58,
       "sitelinks": 3,
-      "pageviews": 3628
+      "pageviews": 3578
     },
     {
       "wikidata_id": "Q4888052",
@@ -494,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 64,
+      "popularity": 65,
       "sitelinks": 4,
-      "pageviews": 6905
+      "pageviews": 6452
     },
     {
       "wikidata_id": "Q4928925",
@@ -520,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 21,
+      "popularity": 20,
       "sitelinks": 2,
-      "pageviews": 135
+      "pageviews": 106
     },
     {
       "wikidata_id": "Q5168641",
@@ -546,7 +572,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 24,
+      "popularity": 25,
       "sitelinks": 1,
       "pageviews": 174
     },
@@ -572,9 +598,9 @@
       "opening_hours": "10:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 44,
       "sitelinks": 1,
-      "pageviews": 1182
+      "pageviews": 966
     },
     {
       "wikidata_id": "Q5210471",
@@ -600,7 +626,7 @@
       "avg_visit_minutes": 45,
       "popularity": 70,
       "sitelinks": 4,
-      "pageviews": 12078
+      "pageviews": 10978
     },
     {
       "wikidata_id": "Q5594856",
@@ -626,7 +652,7 @@
       "avg_visit_minutes": 30,
       "popularity": 59,
       "sitelinks": 4,
-      "pageviews": 4391
+      "pageviews": 3790
     },
     {
       "wikidata_id": "Q5745745",
@@ -652,7 +678,7 @@
       "avg_visit_minutes": 30,
       "popularity": 48,
       "sitelinks": 2,
-      "pageviews": 1537
+      "pageviews": 1426
     },
     {
       "wikidata_id": "Q6481692",
@@ -676,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 38,
       "sitelinks": 3,
-      "pageviews": 692
+      "pageviews": 574
     },
     {
       "wikidata_id": "Q6751751",
@@ -702,9 +728,9 @@
       "opening_hours": "We-Su 10:30-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 55,
+      "popularity": 56,
       "sitelinks": 2,
-      "pageviews": 2977
+      "pageviews": 2826
     },
     {
       "wikidata_id": "Q6818359",
@@ -730,7 +756,7 @@
       "avg_visit_minutes": 90,
       "popularity": 63,
       "sitelinks": 3,
-      "pageviews": 6008
+      "pageviews": 5639
     },
     {
       "wikidata_id": "Q7084690",
@@ -754,9 +780,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 1043
+      "pageviews": 1048
     },
     {
       "wikidata_id": "Q7272020",
@@ -780,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 28,
+      "popularity": 32,
       "sitelinks": 2,
-      "pageviews": 261
+      "pageviews": 314
     },
     {
       "wikidata_id": "Q7372266",
@@ -806,9 +832,9 @@
       "opening_hours": "Mo-Fr 09:00-22:00; Sa-Su 08:00-22:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 51,
+      "popularity": 52,
       "sitelinks": 3,
-      "pageviews": 2141
+      "pageviews": 2115
     },
     {
       "wikidata_id": "Q7588164",
@@ -832,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 43,
       "sitelinks": 2,
-      "pageviews": 1045
+      "pageviews": 899
     },
     {
       "wikidata_id": "Q7592955",
@@ -858,9 +884,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 3,
-      "pageviews": 1338
+      "pageviews": 1231
     },
     {
       "wikidata_id": "Q7593628",
@@ -884,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 26,
+      "popularity": 31,
       "sitelinks": 1,
-      "pageviews": 219
+      "pageviews": 288
     },
     {
       "wikidata_id": "Q7594874",
@@ -912,7 +938,7 @@
       "avg_visit_minutes": 30,
       "popularity": 60,
       "sitelinks": 7,
-      "pageviews": 4811
+      "pageviews": 4316
     },
     {
       "wikidata_id": "Q7594998",
@@ -936,9 +962,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 58,
+      "popularity": 57,
       "sitelinks": 6,
-      "pageviews": 3808
+      "pageviews": 3306
     },
     {
       "wikidata_id": "Q7595635",
@@ -964,7 +990,7 @@
       "avg_visit_minutes": 30,
       "popularity": 60,
       "sitelinks": 4,
-      "pageviews": 4689
+      "pageviews": 4372
     },
     {
       "wikidata_id": "Q7836749",
@@ -990,7 +1016,7 @@
       "avg_visit_minutes": 90,
       "popularity": 66,
       "sitelinks": 5,
-      "pageviews": 7809
+      "pageviews": 7392
     },
     {
       "wikidata_id": "Q8055361",
@@ -1002,11 +1028,11 @@
       "category": "museum",
       "lat": 53.9630556,
       "lng": -1.0863889,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/1257852_City_Art_Gallery%2C_Exhibition_Square_York_20240520_0048.jpg/960px-1257852_City_Art_Gallery%2C_Exhibition_Square_York_20240520_0048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Tilman2007",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/York_-_York_Art_Gallery.jpg/960px-York_-_York_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Benjamin Smith",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:1257852_City_Art_Gallery,_Exhibition_Square_York_20240520_0048.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:York_-_York_Art_Gallery.jpg",
       "is_unesco": false,
       "website": "http://www.yorkartgallery.org.uk/",
       "wikipedia_en": "York Art Gallery",
@@ -1015,8 +1041,8 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 56,
-      "sitelinks": 10,
-      "pageviews": 3288
+      "sitelinks": 9,
+      "pageviews": 2901
     },
     {
       "wikidata_id": "Q8055363",
@@ -1040,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 25,
+      "popularity": 24,
       "sitelinks": 1,
-      "pageviews": 198
+      "pageviews": 159
     },
     {
       "wikidata_id": "Q8055440",
@@ -1066,9 +1092,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 59,
       "sitelinks": 3,
-      "pageviews": 4041
+      "pageviews": 3700
     },
     {
       "wikidata_id": "Q8055505",
@@ -1092,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 2,
-      "pageviews": 1944
+      "pageviews": 1833
     },
     {
       "wikidata_id": "Q8055589",
@@ -1118,9 +1144,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 38,
       "sitelinks": 2,
-      "pageviews": 570
+      "pageviews": 545
     },
     {
       "wikidata_id": "Q8055672",
@@ -1144,9 +1170,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 64,
+      "popularity": 65,
       "sitelinks": 3,
-      "pageviews": 7011
+      "pageviews": 6503
     },
     {
       "wikidata_id": "Q8055731",
@@ -1170,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 2,
-      "pageviews": 1415
+      "pageviews": 1371
     },
     {
       "wikidata_id": "Q12073377",
@@ -1196,9 +1222,9 @@
       "opening_hours": "We-Su 10:00-18:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 59,
       "sitelinks": 2,
-      "pageviews": 4034
+      "pageviews": 3890
     },
     {
       "wikidata_id": "Q13528974",
@@ -1224,7 +1250,7 @@
       "avg_visit_minutes": 45,
       "popularity": 46,
       "sitelinks": 4,
-      "pageviews": 1327
+      "pageviews": 1221
     },
     {
       "wikidata_id": "Q15129917",
@@ -1248,9 +1274,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 35,
       "sitelinks": 3,
-      "pageviews": 503
+      "pageviews": 446
     },
     {
       "wikidata_id": "Q15261808",
@@ -1276,7 +1302,7 @@
       "avg_visit_minutes": 20,
       "popularity": 30,
       "sitelinks": 2,
-      "pageviews": 311
+      "pageviews": 263
     },
     {
       "wikidata_id": "Q15978988",
@@ -1302,7 +1328,7 @@
       "avg_visit_minutes": 90,
       "popularity": 58,
       "sitelinks": 5,
-      "pageviews": 3958
+      "pageviews": 3628
     },
     {
       "wikidata_id": "Q16890333",
@@ -1326,9 +1352,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 3,
-      "pageviews": 320
+      "pageviews": 311
     },
     {
       "wikidata_id": "Q16900362",
@@ -1352,9 +1378,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 30,
+      "popularity": 31,
       "sitelinks": 2,
-      "pageviews": 303
+      "pageviews": 304
     },
     {
       "wikidata_id": "Q17530528",
@@ -1380,7 +1406,7 @@
       "avg_visit_minutes": 30,
       "popularity": 31,
       "sitelinks": 2,
-      "pageviews": 318
+      "pageviews": 289
     },
     {
       "wikidata_id": "Q17530531",
@@ -1404,9 +1430,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 2,
-      "pageviews": 323
+      "pageviews": 336
     },
     {
       "wikidata_id": "Q17530536",
@@ -1430,9 +1456,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 3,
-      "pageviews": 1201
+      "pageviews": 1141
     },
     {
       "wikidata_id": "Q17530540",
@@ -1458,11 +1484,11 @@
       "avg_visit_minutes": 90,
       "popularity": 53,
       "sitelinks": 2,
-      "pageviews": 2369
+      "pageviews": 2317
     },
     {
       "wikidata_id": "Q17530543",
-      "osm_id": null,
+      "osm_id": "way/675322664",
       "name_en": "The Norman House",
       "name_pt": null,
       "description_en": "Grade I listed building and scheduled monument in York, North Yorkshire, England, UK",
@@ -1484,7 +1510,7 @@
       "avg_visit_minutes": 20,
       "popularity": 55,
       "sitelinks": 2,
-      "pageviews": 2905
+      "pageviews": 2579
     },
     {
       "wikidata_id": "Q17530545",
@@ -1510,7 +1536,7 @@
       "avg_visit_minutes": 30,
       "popularity": 44,
       "sitelinks": 3,
-      "pageviews": 1102
+      "pageviews": 952
     },
     {
       "wikidata_id": "Q17530561",
@@ -1534,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 3,
-      "pageviews": 1456
+      "pageviews": 1394
     },
     {
       "wikidata_id": "Q17530580",
@@ -1548,11 +1574,11 @@
       "category": "landmark",
       "lat": 53.9603,
       "lng": -1.08717,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Lendal_Tower_and_River_Ouse.JPG/960px-Lendal_Tower_and_River_Ouse.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Mango salsa",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lendal_Tower_and_River_Ouse.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Tour_Lendal_York_2.jpg/960px-Tour_Lendal_York_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Chabe01",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Tour_Lendal_York_2.jpg",
       "is_unesco": false,
       "website": "http://lendaltower.com/",
       "wikipedia_en": "Lendal Tower",
@@ -1562,7 +1588,7 @@
       "avg_visit_minutes": 20,
       "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 1225
+      "pageviews": 1093
     },
     {
       "wikidata_id": "Q17530600",
@@ -1586,9 +1612,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 3,
-      "pageviews": 1311
+      "pageviews": 1344
     },
     {
       "wikidata_id": "Q17530619",
@@ -1612,9 +1638,9 @@
       "opening_hours": "limited",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 4,
-      "pageviews": 7444
+      "pageviews": 7298
     },
     {
       "wikidata_id": "Q17530659",
@@ -1638,9 +1664,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 48,
       "sitelinks": 2,
-      "pageviews": 1890
+      "pageviews": 1373
     },
     {
       "wikidata_id": "Q17530668",
@@ -1666,7 +1692,7 @@
       "avg_visit_minutes": 30,
       "popularity": 37,
       "sitelinks": 2,
-      "pageviews": 569
+      "pageviews": 510
     },
     {
       "wikidata_id": "Q17534216",
@@ -1690,9 +1716,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 36,
       "sitelinks": 2,
-      "pageviews": 444
+      "pageviews": 449
     },
     {
       "wikidata_id": "Q17534467",
@@ -1716,9 +1742,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 11,
+      "popularity": 22,
       "sitelinks": 2,
-      "pageviews": 53
+      "pageviews": 125
     },
     {
       "wikidata_id": "Q17536494",
@@ -1742,9 +1768,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 1135
+      "pageviews": 1079
     },
     {
       "wikidata_id": "Q17536549",
@@ -1770,7 +1796,7 @@
       "avg_visit_minutes": 30,
       "popularity": 29,
       "sitelinks": 2,
-      "pageviews": 268
+      "pageviews": 242
     },
     {
       "wikidata_id": "Q17538222",
@@ -1796,7 +1822,7 @@
       "avg_visit_minutes": 30,
       "popularity": 39,
       "sitelinks": 2,
-      "pageviews": 704
+      "pageviews": 633
     },
     {
       "wikidata_id": "Q17539556",
@@ -1820,9 +1846,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 26,
+      "popularity": 24,
       "sitelinks": 2,
-      "pageviews": 210
+      "pageviews": 148
     },
     {
       "wikidata_id": "Q17542368",
@@ -1846,9 +1872,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 35,
+      "popularity": 34,
       "sitelinks": 2,
-      "pageviews": 469
+      "pageviews": 405
     },
     {
       "wikidata_id": "Q17549217",
@@ -1872,9 +1898,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 34,
       "sitelinks": 2,
-      "pageviews": 367
+      "pageviews": 394
     },
     {
       "wikidata_id": "Q17549273",
@@ -1900,7 +1926,7 @@
       "avg_visit_minutes": 20,
       "popularity": 29,
       "sitelinks": 2,
-      "pageviews": 284
+      "pageviews": 239
     },
     {
       "wikidata_id": "Q17549385",
@@ -1924,9 +1950,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 45,
       "sitelinks": 3,
-      "pageviews": 1252
+      "pageviews": 1056
     },
     {
       "wikidata_id": "Q17549428",
@@ -1952,7 +1978,7 @@
       "avg_visit_minutes": 30,
       "popularity": 52,
       "sitelinks": 2,
-      "pageviews": 2156
+      "pageviews": 2100
     },
     {
       "wikidata_id": "Q17549464",
@@ -1976,9 +2002,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 48,
       "sitelinks": 2,
-      "pageviews": 1327
+      "pageviews": 1444
     },
     {
       "wikidata_id": "Q17549551",
@@ -2002,9 +2028,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 2,
-      "pageviews": 1293
+      "pageviews": 1244
     },
     {
       "wikidata_id": "Q17549679",
@@ -2030,7 +2056,7 @@
       "avg_visit_minutes": 30,
       "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 1136
+      "pageviews": 1104
     },
     {
       "wikidata_id": "Q17549993",
@@ -2056,7 +2082,7 @@
       "avg_visit_minutes": 30,
       "popularity": 50,
       "sitelinks": 2,
-      "pageviews": 1855
+      "pageviews": 1649
     },
     {
       "wikidata_id": "Q17550033",
@@ -2080,9 +2106,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 11,
+      "popularity": 24,
       "sitelinks": 2,
-      "pageviews": 54
+      "pageviews": 162
     },
     {
       "wikidata_id": "Q17550117",
@@ -2106,9 +2132,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 34,
       "sitelinks": 2,
-      "pageviews": 476
+      "pageviews": 399
     },
     {
       "wikidata_id": "Q17550121",
@@ -2132,9 +2158,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 2,
-      "pageviews": 360
+      "pageviews": 341
     },
     {
       "wikidata_id": "Q17550137",
@@ -2160,7 +2186,7 @@
       "avg_visit_minutes": 30,
       "popularity": 36,
       "sitelinks": 2,
-      "pageviews": 505
+      "pageviews": 487
     },
     {
       "wikidata_id": "Q17550139",
@@ -2186,7 +2212,7 @@
       "avg_visit_minutes": 30,
       "popularity": 29,
       "sitelinks": 2,
-      "pageviews": 274
+      "pageviews": 250
     },
     {
       "wikidata_id": "Q17554562",
@@ -2210,9 +2236,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 751
+      "pageviews": 932
     },
     {
       "wikidata_id": "Q17554761",
@@ -2238,7 +2264,7 @@
       "avg_visit_minutes": 20,
       "popularity": 33,
       "sitelinks": 2,
-      "pageviews": 403
+      "pageviews": 345
     },
     {
       "wikidata_id": "Q17671373",
@@ -2262,9 +2288,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 43,
       "sitelinks": 2,
-      "pageviews": 1058
+      "pageviews": 925
     },
     {
       "wikidata_id": "Q18210399",
@@ -2288,9 +2314,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 54,
       "sitelinks": 2,
-      "pageviews": 2846
+      "pageviews": 2527
     },
     {
       "wikidata_id": "Q20128209",
@@ -2314,9 +2340,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 2,
-      "pageviews": 1164
+      "pageviews": 1170
     },
     {
       "wikidata_id": "Q22919983",
@@ -2340,9 +2366,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 46,
       "sitelinks": 4,
-      "pageviews": 1452
+      "pageviews": 1214
     },
     {
       "wikidata_id": "Q26388451",
@@ -2366,9 +2392,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 24,
+      "popularity": 32,
       "sitelinks": 2,
-      "pageviews": 170
+      "pageviews": 315
     },
     {
       "wikidata_id": "Q26425445",
@@ -2386,15 +2412,15 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Bishopthorpe,_St_Andrew%27s_Church_-_geograph.org.uk_-_229592.jpg",
       "is_unesco": false,
-      "website": "https://standrewsbishopthorpe.weebly.com/contact-us1.html",
+      "website": "https://bishopthorperoadparishes.com/st-andrews/",
       "wikipedia_en": "St Andrew's Church, Bishopthorpe",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 2,
-      "pageviews": 449
+      "pageviews": 422
     },
     {
       "wikidata_id": "Q26442058",
@@ -2418,9 +2444,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 27,
+      "popularity": 29,
       "sitelinks": 2,
-      "pageviews": 238
+      "pageviews": 242
     },
     {
       "wikidata_id": "Q26443192",
@@ -2446,7 +2472,7 @@
       "avg_visit_minutes": 30,
       "popularity": 28,
       "sitelinks": 2,
-      "pageviews": 253
+      "pageviews": 219
     },
     {
       "wikidata_id": "Q26460135",
@@ -2472,7 +2498,7 @@
       "avg_visit_minutes": 30,
       "popularity": 46,
       "sitelinks": 2,
-      "pageviews": 1291
+      "pageviews": 1219
     },
     {
       "wikidata_id": "Q26460206",
@@ -2496,9 +2522,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 37,
       "sitelinks": 2,
-      "pageviews": 503
+      "pageviews": 520
     },
     {
       "wikidata_id": "Q26460253",
@@ -2524,7 +2550,7 @@
       "avg_visit_minutes": 30,
       "popularity": 32,
       "sitelinks": 2,
-      "pageviews": 379
+      "pageviews": 328
     },
     {
       "wikidata_id": "Q26461306",
@@ -2548,9 +2574,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 26,
+      "popularity": 25,
       "sitelinks": 2,
-      "pageviews": 203
+      "pageviews": 170
     },
     {
       "wikidata_id": "Q26468496",
@@ -2576,7 +2602,7 @@
       "avg_visit_minutes": 30,
       "popularity": 37,
       "sitelinks": 2,
-      "pageviews": 575
+      "pageviews": 507
     },
     {
       "wikidata_id": "Q26485460",
@@ -2600,9 +2626,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 27,
+      "popularity": 26,
       "sitelinks": 2,
-      "pageviews": 225
+      "pageviews": 192
     },
     {
       "wikidata_id": "Q26547771",
@@ -2626,9 +2652,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 37,
       "sitelinks": 2,
-      "pageviews": 537
+      "pageviews": 506
+    },
+    {
+      "wikidata_id": "Q26547910",
+      "osm_id": null,
+      "name_en": "Victoria Bar Chapel",
+      "name_pt": null,
+      "description_en": "Grade II listed building in York, North Yorkshire, England, UK",
+      "description_pt": null,
+      "category": "church",
+      "lat": 53.954265,
+      "lng": -1.08607,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Victoria_Bar_Chapel%2C_York.jpg/960px-Victoria_Bar_Chapel%2C_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Malcolmxl5",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Victoria_Bar_Chapel,_York.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Victoria Bar Chapel",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 30,
+      "popularity": 5,
+      "sitelinks": 2,
+      "pageviews": 27
     },
     {
       "wikidata_id": "Q26547978",
@@ -2652,9 +2704,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 2,
-      "pageviews": 328
+      "pageviews": 324
     },
     {
       "wikidata_id": "Q26548760",
@@ -2678,9 +2730,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 36,
       "sitelinks": 2,
-      "pageviews": 449
+      "pageviews": 452
     },
     {
       "wikidata_id": "Q26548886",
@@ -2706,7 +2758,7 @@
       "avg_visit_minutes": 30,
       "popularity": 31,
       "sitelinks": 2,
-      "pageviews": 328
+      "pageviews": 289
     },
     {
       "wikidata_id": "Q26549193",
@@ -2732,7 +2784,7 @@
       "avg_visit_minutes": 20,
       "popularity": 40,
       "sitelinks": 2,
-      "pageviews": 768
+      "pageviews": 665
     },
     {
       "wikidata_id": "Q26550367",
@@ -2756,9 +2808,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 33,
       "sitelinks": 2,
-      "pageviews": 419
+      "pageviews": 350
     },
     {
       "wikidata_id": "Q26550425",
@@ -2770,11 +2822,11 @@
       "category": "church",
       "lat": 53.959773,
       "lng": -1.081163,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/St_Sampson%2C_York_%281%29.jpg/960px-St_Sampson%2C_York_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Chris06",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/York_-_St_Sampsons_Church.jpg/960px-York_-_St_Sampsons_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Benjamin Smith",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:St_Sampson,_York_(1).jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:York_-_St_Sampsons_Church.jpg",
       "is_unesco": false,
       "website": "https://stsampsonscentre.co.uk/",
       "wikipedia_en": "St Sampson's Church, York",
@@ -2782,9 +2834,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 43,
       "sitelinks": 2,
-      "pageviews": 1063
+      "pageviews": 897
     },
     {
       "wikidata_id": "Q26596356",
@@ -2808,9 +2860,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 5,
+      "popularity": 13,
       "sitelinks": 2,
-      "pageviews": 31
+      "pageviews": 56
     },
     {
       "wikidata_id": "Q26601471",
@@ -2834,9 +2886,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 25,
+      "popularity": 31,
       "sitelinks": 2,
-      "pageviews": 196
+      "pageviews": 290
     },
     {
       "wikidata_id": "Q26602088",
@@ -2860,9 +2912,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 23,
+      "popularity": 26,
       "sitelinks": 2,
-      "pageviews": 161
+      "pageviews": 194
     },
     {
       "wikidata_id": "Q26619571",
@@ -2886,9 +2938,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 38,
       "sitelinks": 2,
-      "pageviews": 762
+      "pageviews": 539
     },
     {
       "wikidata_id": "Q26657146",
@@ -2912,9 +2964,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 37,
       "sitelinks": 2,
-      "pageviews": 629
+      "pageviews": 513
     },
     {
       "wikidata_id": "Q26669119",
@@ -2938,9 +2990,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 38,
       "sitelinks": 2,
-      "pageviews": 598
+      "pageviews": 582
     },
     {
       "wikidata_id": "Q26670547",
@@ -2966,7 +3018,7 @@
       "avg_visit_minutes": 30,
       "popularity": 38,
       "sitelinks": 2,
-      "pageviews": 616
+      "pageviews": 565
     },
     {
       "wikidata_id": "Q26677189",
@@ -2992,7 +3044,7 @@
       "avg_visit_minutes": 30,
       "popularity": 34,
       "sitelinks": 2,
-      "pageviews": 425
+      "pageviews": 379
     },
     {
       "wikidata_id": "Q41235388",
@@ -3018,7 +3070,7 @@
       "avg_visit_minutes": 90,
       "popularity": 55,
       "sitelinks": 2,
-      "pageviews": 3051
+      "pageviews": 2727
     },
     {
       "wikidata_id": "Q45112549",
@@ -3044,7 +3096,7 @@
       "avg_visit_minutes": 90,
       "popularity": 22,
       "sitelinks": 2,
-      "pageviews": 148
+      "pageviews": 126
     },
     {
       "wikidata_id": "Q46996724",
@@ -3068,9 +3120,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 42,
       "sitelinks": 1,
-      "pageviews": 948
+      "pageviews": 843
     },
     {
       "wikidata_id": "Q56479453",
@@ -3094,9 +3146,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 54,
+      "popularity": 55,
       "sitelinks": 2,
-      "pageviews": 2798
+      "pageviews": 2573
     },
     {
       "wikidata_id": "Q65053401",
@@ -3122,7 +3174,7 @@
       "avg_visit_minutes": 20,
       "popularity": 32,
       "sitelinks": 3,
-      "pageviews": 358
+      "pageviews": 333
     },
     {
       "wikidata_id": "Q98414085",
@@ -3148,7 +3200,7 @@
       "avg_visit_minutes": 20,
       "popularity": 52,
       "sitelinks": 1,
-      "pageviews": 2154
+      "pageviews": 2041
     },
     {
       "wikidata_id": "Q98414086",
@@ -3172,9 +3224,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 2,
-      "pageviews": 1329
+      "pageviews": 1267
     },
     {
       "wikidata_id": "Q100248601",
@@ -3198,9 +3250,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 882
+      "pageviews": 933
     },
     {
       "wikidata_id": "Q104858776",
@@ -3224,9 +3276,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 1095
+      "pageviews": 1104
     },
     {
       "wikidata_id": "Q104859600",
@@ -3252,7 +3304,7 @@
       "avg_visit_minutes": 30,
       "popularity": 51,
       "sitelinks": 2,
-      "pageviews": 2071
+      "pageviews": 1832
     },
     {
       "wikidata_id": "Q105105536",
@@ -3278,7 +3330,7 @@
       "avg_visit_minutes": 30,
       "popularity": 23,
       "sitelinks": 2,
-      "pageviews": 164
+      "pageviews": 143
     },
     {
       "wikidata_id": "Q105105544",
@@ -3302,9 +3354,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 13,
+      "popularity": 18,
       "sitelinks": 2,
-      "pageviews": 62
+      "pageviews": 93
     },
     {
       "wikidata_id": "Q105105691",
@@ -3328,9 +3380,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 30,
+      "popularity": 31,
       "sitelinks": 2,
-      "pageviews": 313
+      "pageviews": 283
     },
     {
       "wikidata_id": "Q105105767",
@@ -3354,9 +3406,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 30,
+      "popularity": 31,
       "sitelinks": 2,
-      "pageviews": 309
+      "pageviews": 285
     },
     {
       "wikidata_id": "Q105105806",
@@ -3380,9 +3432,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 32,
       "sitelinks": 2,
-      "pageviews": 417
+      "pageviews": 310
     },
     {
       "wikidata_id": "Q105105844",
@@ -3406,9 +3458,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 25,
+      "popularity": 26,
       "sitelinks": 2,
-      "pageviews": 188
+      "pageviews": 178
     },
     {
       "wikidata_id": "Q107490245",
@@ -3432,9 +3484,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 34,
       "sitelinks": 2,
-      "pageviews": 411
+      "pageviews": 402
     },
     {
       "wikidata_id": "Q108402694",
@@ -3458,9 +3510,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 2,
-      "pageviews": 779
+      "pageviews": 707
     },
     {
       "wikidata_id": "Q108607039",
@@ -3486,7 +3538,7 @@
       "avg_visit_minutes": 20,
       "popularity": 63,
       "sitelinks": 3,
-      "pageviews": 6354
+      "pageviews": 5599
     },
     {
       "wikidata_id": "Q108607314",
@@ -3510,9 +3562,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 34,
       "sitelinks": 2,
-      "pageviews": 376
+      "pageviews": 406
     },
     {
       "wikidata_id": "Q108607483",
@@ -3536,9 +3588,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 2,
-      "pageviews": 440
+      "pageviews": 429
     },
     {
       "wikidata_id": "Q111936599",
@@ -3562,9 +3614,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 40,
       "sitelinks": 2,
-      "pageviews": 815
+      "pageviews": 651
     },
     {
       "wikidata_id": "Q113212621",
@@ -3588,9 +3640,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 931
+      "pageviews": 947
     },
     {
       "wikidata_id": "Q113256217",
@@ -3614,9 +3666,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 42,
       "sitelinks": 2,
-      "pageviews": 1040
+      "pageviews": 827
     },
     {
       "wikidata_id": "Q116507246",
@@ -3642,7 +3694,7 @@
       "avg_visit_minutes": 45,
       "popularity": 43,
       "sitelinks": 2,
-      "pageviews": 981
+      "pageviews": 926
     },
     {
       "wikidata_id": "Q127375981",
@@ -3668,7 +3720,7 @@
       "avg_visit_minutes": 20,
       "popularity": 38,
       "sitelinks": 2,
-      "pageviews": 647
+      "pageviews": 571
     },
     {
       "wikidata_id": "Q130336060",
@@ -3692,9 +3744,9 @@
       "opening_hours": "24/7",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 27,
+      "popularity": 28,
       "sitelinks": 2,
-      "pageviews": 227
+      "pageviews": 218
     },
     {
       "wikidata_id": "Q131143333",
@@ -3720,7 +3772,7 @@
       "avg_visit_minutes": 45,
       "popularity": 35,
       "sitelinks": 2,
-      "pageviews": 482
+      "pageviews": 412
     },
     {
       "wikidata_id": "Q131550796",
@@ -3744,9 +3796,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 35,
       "sitelinks": 2,
-      "pageviews": 392
+      "pageviews": 412
     },
     {
       "wikidata_id": "Q131550801",
@@ -3772,7 +3824,7 @@
       "avg_visit_minutes": 30,
       "popularity": 31,
       "sitelinks": 2,
-      "pageviews": 328
+      "pageviews": 299
     },
     {
       "wikidata_id": "Q135359331",
@@ -3796,9 +3848,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 30,
+      "popularity": 33,
       "sitelinks": 2,
-      "pageviews": 311
+      "pageviews": 342
     },
     {
       "wikidata_id": "Q135427966",
@@ -3824,7 +3876,33 @@
       "avg_visit_minutes": 20,
       "popularity": 32,
       "sitelinks": 2,
-      "pageviews": 350
+      "pageviews": 327
+    },
+    {
+      "wikidata_id": "Q141777413",
+      "osm_id": "way/237170631",
+      "name_en": "Severus Hill",
+      "name_pt": null,
+      "description_en": "hill in York, England",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.959529,
+      "lng": -1.117001,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Severus Hill",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 18,
+      "sitelinks": 1,
+      "pageviews": 87
     }
   ]
 }

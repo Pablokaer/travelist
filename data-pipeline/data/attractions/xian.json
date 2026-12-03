@@ -1,7 +1,7 @@
 {
   "city": "xian",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 94,
-      "sitelinks": 142,
-      "pageviews": 467153
+      "popularity": 93,
+      "sitelinks": 143,
+      "pageviews": 453781
     },
     {
       "wikidata_id": "Q47672",
@@ -53,34 +53,8 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 100,
-      "sitelinks": 90,
-      "pageviews": 831529
-    },
-    {
-      "wikidata_id": "Q641427",
-      "osm_id": "way/256711574",
-      "name_en": "Stele Forest",
-      "name_pt": null,
-      "description_en": "collection of ancient, medieval, and early modern Chinese stellas in Xi'an",
-      "description_pt": null,
-      "category": "museum",
-      "lat": 34.2557292,
-      "lng": 108.9482014,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%E7%A2%91%E6%9E%9710%E5%8F%B7.JPG/960px-%E7%A2%91%E6%9E%9710%E5%8F%B7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "蒋亦炯",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:%E7%A2%91%E6%9E%9710%E5%8F%B7.JPG",
-      "is_unesco": false,
-      "website": "http://www.beilin-museum.com/",
-      "wikipedia_en": "Stele Forest",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 90,
-      "popularity": 51,
-      "sitelinks": 17,
-      "pageviews": 10586
+      "sitelinks": 91,
+      "pageviews": 841769
     },
     {
       "wikidata_id": "Q806929",
@@ -106,7 +80,7 @@
       "avg_visit_minutes": 20,
       "popularity": 55,
       "sitelinks": 26,
-      "pageviews": 14738
+      "pageviews": 13632
     },
     {
       "wikidata_id": "Q820842",
@@ -132,7 +106,7 @@
       "avg_visit_minutes": 20,
       "popularity": 68,
       "sitelinks": 40,
-      "pageviews": 46376
+      "pageviews": 44072
     },
     {
       "wikidata_id": "Q836192",
@@ -156,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 30,
+      "popularity": 31,
       "sitelinks": 5,
-      "pageviews": 1565
+      "pageviews": 1555
     },
     {
       "wikidata_id": "Q844360",
@@ -184,7 +158,7 @@
       "avg_visit_minutes": 90,
       "popularity": 53,
       "sitelinks": 13,
-      "pageviews": 12093
+      "pageviews": 11590
     },
     {
       "wikidata_id": "Q910180",
@@ -209,8 +183,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 90,
-      "sitelinks": 37,
-      "pageviews": 339440
+      "sitelinks": 38,
+      "pageviews": 337172
     },
     {
       "wikidata_id": "Q1047061",
@@ -234,9 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 71,
+      "popularity": 70,
       "sitelinks": 37,
-      "pageviews": 59235
+      "pageviews": 56254
     },
     {
       "wikidata_id": "Q1073538",
@@ -262,7 +236,7 @@
       "avg_visit_minutes": 20,
       "popularity": 58,
       "sitelinks": 20,
-      "pageviews": 19741
+      "pageviews": 18817
     },
     {
       "wikidata_id": "Q1151087",
@@ -286,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 57,
       "sitelinks": 15,
-      "pageviews": 19870
+      "pageviews": 17034
     },
     {
       "wikidata_id": "Q1151210",
@@ -314,7 +288,7 @@
       "avg_visit_minutes": 90,
       "popularity": 51,
       "sitelinks": 12,
-      "pageviews": 10235
+      "pageviews": 9923
     },
     {
       "wikidata_id": "Q1158530",
@@ -338,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 64,
+      "popularity": 65,
       "sitelinks": 20,
-      "pageviews": 33815
+      "pageviews": 33199
     },
     {
       "wikidata_id": "Q1179018",
@@ -392,7 +366,7 @@
       "avg_visit_minutes": 20,
       "popularity": 52,
       "sitelinks": 22,
-      "pageviews": 11384
+      "pageviews": 10776
     },
     {
       "wikidata_id": "Q1334336",
@@ -416,9 +390,9 @@
       "opening_hours": "Mo-Su 08:00-18:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 61,
+      "popularity": 60,
       "sitelinks": 21,
-      "pageviews": 24473
+      "pageviews": 22811
     },
     {
       "wikidata_id": "Q1688891",
@@ -430,11 +404,11 @@
       "category": "landmark",
       "lat": 34.3807131,
       "lng": 109.2078511,
-      "image_url": null,
-      "image_author": null,
-      "image_license": null,
-      "image_license_url": null,
-      "image_page_url": null,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Jiangzhai_settlement_model%2C_Yangshao_culture%2C_Lintong%2C_Shaanxi.jpg/960px-Jiangzhai_settlement_model%2C_Yangshao_culture%2C_Lintong%2C_Shaanxi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Prof. Gary Lee Todd",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Jiangzhai_settlement_model,_Yangshao_culture,_Lintong,_Shaanxi.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Jiangzhai",
@@ -442,9 +416,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 34,
       "sitelinks": 9,
-      "pageviews": 2082
+      "pageviews": 1991
     },
     {
       "wikidata_id": "Q2360265",
@@ -468,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 54,
       "sitelinks": 4,
-      "pageviews": 8798
+      "pageviews": 12474
     },
     {
       "wikidata_id": "Q2742315",
@@ -496,7 +470,7 @@
       "avg_visit_minutes": 20,
       "popularity": 48,
       "sitelinks": 14,
-      "pageviews": 7517
+      "pageviews": 7140
     },
     {
       "wikidata_id": "Q2942334",
@@ -522,7 +496,33 @@
       "avg_visit_minutes": 30,
       "popularity": 37,
       "sitelinks": 11,
-      "pageviews": 2839
+      "pageviews": 2682
+    },
+    {
+      "wikidata_id": "Q3051521",
+      "osm_id": "relation/21251434",
+      "name_en": "Weiyang Palace",
+      "name_pt": null,
+      "description_en": "former imperial Chinese palace in Weiyang District, Xi'an, Shaanxi, China",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 34.3044444,
+      "lng": 108.8572222,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Historic_Site_of_Weiyang_Palace_08_2013-09.JPG/960px-Historic_Site_of_Weiyang_Palace_08_2013-09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "猫猫的日记本",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Historic_Site_of_Weiyang_Palace_08_2013-09.JPG",
+      "is_unesco": true,
+      "website": null,
+      "wikipedia_en": "Weiyang Palace",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 62,
+      "sitelinks": 14,
+      "pageviews": 25766
     },
     {
       "wikidata_id": "Q3267631",
@@ -548,7 +548,7 @@
       "avg_visit_minutes": 20,
       "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 2709
+      "pageviews": 2523
     },
     {
       "wikidata_id": "Q4133842",
@@ -574,7 +574,7 @@
       "avg_visit_minutes": 20,
       "popularity": 55,
       "sitelinks": 10,
-      "pageviews": 14537
+      "pageviews": 14166
     },
     {
       "wikidata_id": "Q4155168",
@@ -598,9 +598,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 6,
-      "pageviews": 2307
+      "pageviews": 2238
     },
     {
       "wikidata_id": "Q5370929",
@@ -626,7 +626,7 @@
       "avg_visit_minutes": 20,
       "popularity": 42,
       "sitelinks": 8,
-      "pageviews": 4640
+      "pageviews": 4378
     },
     {
       "wikidata_id": "Q6501000",
@@ -652,7 +652,7 @@
       "avg_visit_minutes": 20,
       "popularity": 86,
       "sitelinks": 44,
-      "pageviews": 241690
+      "pageviews": 227909
     },
     {
       "wikidata_id": "Q7682722",
@@ -678,7 +678,7 @@
       "avg_visit_minutes": 45,
       "popularity": 55,
       "sitelinks": 5,
-      "pageviews": 15201
+      "pageviews": 14554
     },
     {
       "wikidata_id": "Q8030399",
@@ -702,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 26,
+      "popularity": 27,
       "sitelinks": 6,
-      "pageviews": 1112
+      "pageviews": 1089
     },
     {
       "wikidata_id": "Q8044016",
@@ -728,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 35,
+      "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 2450
+      "pageviews": 2356
     },
     {
       "wikidata_id": "Q10038732",
@@ -759,6 +759,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q10519071",
+      "osm_id": "way/256711574",
+      "name_en": "Xi'an Beilin Museum",
+      "name_pt": null,
+      "description_en": "history museum in Beilin, Xi'an",
+      "description_pt": null,
+      "category": "museum",
+      "lat": 34.255,
+      "lng": 108.9483333,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": "http://www.beilin-museum.com/",
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": "Mo-Su 09:00-17:00",
+      "fee": "yes",
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q10565990",
       "osm_id": "node/310338331",
       "name_en": "Qinglong Temple",
@@ -782,7 +808,33 @@
       "avg_visit_minutes": 20,
       "popularity": 38,
       "sitelinks": 6,
-      "pageviews": 3245
+      "pageviews": 2870
+    },
+    {
+      "wikidata_id": "Q10894249",
+      "osm_id": null,
+      "name_en": "Xingqinggong Park",
+      "name_pt": null,
+      "description_en": "park in Xi'an, China",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 34.255,
+      "lng": 108.9788889,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%E7%A2%91%E6%9E%97_%E5%85%B4%E5%BA%86%E5%AE%AB%E5%8D%97%E9%97%A8.jpg/960px-%E7%A2%91%E6%9E%97_%E5%85%B4%E5%BA%86%E5%AE%AB%E5%8D%97%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Liuxingy",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:%E7%A2%91%E6%9E%97_%E5%85%B4%E5%BA%86%E5%AE%AB%E5%8D%97%E9%97%A8.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Xingqinggong Park",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 30,
+      "sitelinks": 5,
+      "pageviews": 1409
     },
     {
       "wikidata_id": "Q11061833",
@@ -806,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 6,
-      "pageviews": 2319
+      "pageviews": 2168
     },
     {
       "wikidata_id": "Q11065242",
@@ -834,7 +886,33 @@
       "avg_visit_minutes": 90,
       "popularity": 5,
       "sitelinks": 4,
-      "pageviews": 166
+      "pageviews": 146
+    },
+    {
+      "wikidata_id": "Q11133390",
+      "osm_id": null,
+      "name_en": "Site of Capital Chang'an of Han",
+      "name_pt": null,
+      "description_en": null,
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 34.30502,
+      "lng": 108.85863,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Historic_Site_of_Weiyang_Palace_05_2013-09.JPG/960px-Historic_Site_of_Weiyang_Palace_05_2013-09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "猫猫的日记本",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Historic_Site_of_Weiyang_Palace_05_2013-09.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q11658092",
@@ -860,7 +938,7 @@
       "avg_visit_minutes": 20,
       "popularity": 14,
       "sitelinks": 4,
-      "pageviews": 363
+      "pageviews": 323
     },
     {
       "wikidata_id": "Q15911545",
@@ -884,9 +962,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 16,
+      "popularity": 17,
       "sitelinks": 4,
-      "pageviews": 456
+      "pageviews": 440
     },
     {
       "wikidata_id": "Q15919802",
@@ -910,9 +988,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 21,
+      "popularity": 22,
       "sitelinks": 5,
-      "pageviews": 722
+      "pageviews": 675
     },
     {
       "wikidata_id": "Q15928831",
@@ -938,7 +1016,7 @@
       "avg_visit_minutes": 90,
       "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 3767
+      "pageviews": 3610
     },
     {
       "wikidata_id": "Q15929741",
@@ -988,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 42,
       "sitelinks": 4,
-      "pageviews": 4269
+      "pageviews": 4118
     },
     {
       "wikidata_id": "Q112131870",
@@ -1014,9 +1092,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 33,
       "sitelinks": 3,
-      "pageviews": 2856
+      "pageviews": 1807
     },
     {
       "wikidata_id": "Q112300373",
@@ -1040,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 15,
+      "popularity": 16,
       "sitelinks": 3,
-      "pageviews": 409
+      "pageviews": 397
     },
     {
       "wikidata_id": "Q139718789",
@@ -1068,7 +1146,7 @@
       "avg_visit_minutes": 75,
       "popularity": 49,
       "sitelinks": 5,
-      "pageviews": 8496
+      "pageviews": 7970
     }
   ]
 }

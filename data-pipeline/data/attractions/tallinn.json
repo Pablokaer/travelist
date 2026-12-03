@@ -1,9 +1,61 @@
 {
   "city": "tallinn",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
+    {
+      "wikidata_id": "Q171196",
+      "osm_id": null,
+      "name_en": "Toompea",
+      "name_pt": null,
+      "description_en": "hill in Tallinn, Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.4369444,
+      "lng": 24.74,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Tallinn_Toompea_Upper_Old_Town_2013.jpg/960px-Tallinn_Toompea_Upper_Old_Town_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Ivar Leidus",
+      "image_license": "CC BY-SA 3.0 ee",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Tallinn_Toompea_Upper_Old_Town_2013.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Toompea",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 78,
+      "sitelinks": 34,
+      "pageviews": 8212
+    },
+    {
+      "wikidata_id": "Q202694",
+      "osm_id": null,
+      "name_en": "Kumbli",
+      "name_pt": null,
+      "description_en": "island in Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.5758333,
+      "lng": 24.7944444,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kumbli_%28Maa-amet_kaldaerofoto_20200405_ID3240717%29.jpg/960px-Kumbli_%28Maa-amet_kaldaerofoto_20200405_ID3240717%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Maa-amet",
+      "image_license": "Open data",
+      "image_license_url": "https://geoportaal.maaamet.ee/opendata-licence",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kumbli_(Maa-amet_kaldaerofoto_20200405_ID3240717).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Kumbli",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 15,
+      "sitelinks": 11,
+      "pageviews": 221
+    },
     {
       "wikidata_id": "Q282994",
       "osm_id": "relation/3502080",
@@ -28,7 +80,85 @@
       "avg_visit_minutes": 90,
       "popularity": 73,
       "sitelinks": 22,
-      "pageviews": 6425
+      "pageviews": 6055
+    },
+    {
+      "wikidata_id": "Q334761",
+      "osm_id": null,
+      "name_en": "Lake Ülemiste",
+      "name_pt": null,
+      "description_en": "lake in Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.3993,
+      "lng": 24.7689,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Airplane_landing_at_Tallinn_Airport.jpg/960px-Airplane_landing_at_Tallinn_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Hannu",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Airplane_landing_at_Tallinn_Airport.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Lake Ülemiste",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 60,
+      "sitelinks": 47,
+      "pageviews": 2891
+    },
+    {
+      "wikidata_id": "Q380699",
+      "osm_id": "relation/400983",
+      "name_en": "Aegna",
+      "name_pt": "Aegna",
+      "description_en": "island in Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.5805556,
+      "lng": 24.7577778,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/%C3%95huvaade_Aegna_saarest.jpg/960px-%C3%95huvaade_Aegna_saarest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Mait Metsur, aerofotod.ee",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:%C3%95huvaade_Aegna_saarest.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Aegna",
+      "wikipedia_pt": "Aegna",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 64,
+      "sitelinks": 35,
+      "pageviews": 3805
+    },
+    {
+      "wikidata_id": "Q493248",
+      "osm_id": null,
+      "name_en": "Kräsuli",
+      "name_pt": null,
+      "description_en": "island in Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.5746,
+      "lng": 24.7864,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Krasuli_sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Mmh",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Krasuli_sea.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Kräsuli",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 18,
+      "sitelinks": 11,
+      "pageviews": 261
     },
     {
       "wikidata_id": "Q568214",
@@ -52,9 +182,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 30,
-      "popularity": 96,
+      "popularity": 95,
       "sitelinks": 41,
-      "pageviews": 22029
+      "pageviews": 21288
     },
     {
       "wikidata_id": "Q613788",
@@ -78,9 +208,35 @@
       "opening_hours": "Mo-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 81,
+      "popularity": 80,
       "sitelinks": 36,
-      "pageviews": 9817
+      "pageviews": 9438
+    },
+    {
+      "wikidata_id": "Q621853",
+      "osm_id": null,
+      "name_en": "Lake Harku",
+      "name_pt": null,
+      "description_en": "lake in Tallinn, Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.4166667,
+      "lng": 24.6166667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Harku_j%C3%A4rv_2012.jpg/960px-Harku_j%C3%A4rv_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Ivar Leidus",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Harku_j%C3%A4rv_2012.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Lake Harku",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 31,
+      "sitelinks": 24,
+      "pageviews": 563
     },
     {
       "wikidata_id": "Q625590",
@@ -104,9 +260,9 @@
       "opening_hours": "Mo-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 57,
       "sitelinks": 17,
-      "pageviews": 2763
+      "pageviews": 2550
     },
     {
       "wikidata_id": "Q692269",
@@ -132,7 +288,7 @@
       "avg_visit_minutes": 20,
       "popularity": 70,
       "sitelinks": 13,
-      "pageviews": 5426
+      "pageviews": 5113
     },
     {
       "wikidata_id": "Q720876",
@@ -158,7 +314,33 @@
       "avg_visit_minutes": 90,
       "popularity": 69,
       "sitelinks": 11,
-      "pageviews": 5002
+      "pageviews": 4914
+    },
+    {
+      "wikidata_id": "Q726803",
+      "osm_id": "relation/3502102",
+      "name_en": "Tallinn Old Town",
+      "name_pt": "Centro Histórico de Tallinn",
+      "description_en": "UNESCO World Heritage site",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 59.4372222,
+      "lng": 24.7452778,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Old_Town_of_Tallinn%2C_Tallinn%2C_Estonia_-_panoramio_%2858%29.jpg/960px-Old_Town_of_Tallinn%2C_Tallinn%2C_Estonia_-_panoramio_%2858%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Ben Bender",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Old_Town_of_Tallinn,_Tallinn,_Estonia_-_panoramio_(58).jpg",
+      "is_unesco": true,
+      "website": null,
+      "wikipedia_en": "Tallinn Old Town",
+      "wikipedia_pt": "Centro Histórico de Tallinn",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 96,
+      "sitelinks": 34,
+      "pageviews": 23415
     },
     {
       "wikidata_id": "Q777726",
@@ -184,7 +366,7 @@
       "avg_visit_minutes": 30,
       "popularity": 62,
       "sitelinks": 21,
-      "pageviews": 3374
+      "pageviews": 3276
     },
     {
       "wikidata_id": "Q834511",
@@ -208,9 +390,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 30,
-      "popularity": 94,
+      "popularity": 93,
       "sitelinks": 35,
-      "pageviews": 20474
+      "pageviews": 19429
     },
     {
       "wikidata_id": "Q857516",
@@ -234,9 +416,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 30,
       "sitelinks": 7,
-      "pageviews": 601
+      "pageviews": 536
     },
     {
       "wikidata_id": "Q859010",
@@ -260,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 89,
+      "popularity": 88,
       "sitelinks": 43,
-      "pageviews": 15449
+      "pageviews": 14675
     },
     {
       "wikidata_id": "Q904057",
@@ -286,9 +468,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 78,
+      "popularity": 77,
       "sitelinks": 28,
-      "pageviews": 8425
+      "pageviews": 7889
     },
     {
       "wikidata_id": "Q914562",
@@ -312,9 +494,9 @@
       "opening_hours": "May-Sep Mo-Su 11:00-18:00; Oct-Apr Tu-Su 11:00-18:00; PH off",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 73,
+      "popularity": 72,
       "sitelinks": 26,
-      "pageviews": 6137
+      "pageviews": 5775
     },
     {
       "wikidata_id": "Q919611",
@@ -338,9 +520,35 @@
       "opening_hours": "Th 10:00-20:00; Tu-We,Fr-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 74,
+      "popularity": 73,
       "sitelinks": 30,
-      "pageviews": 6525
+      "pageviews": 6056
+    },
+    {
+      "wikidata_id": "Q928130",
+      "osm_id": null,
+      "name_en": "Tõnismägi",
+      "name_pt": null,
+      "description_en": "hill in Tallinn",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.4295194,
+      "lng": 24.7392583,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/T%C3%B5nism%C3%A4gi%2C_27_May_2007.jpg/960px-T%C3%B5nism%C3%A4gi%2C_27_May_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Reimgild",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:T%C3%B5nism%C3%A4gi,_27_May_2007.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Tõnismägi",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 42,
+      "sitelinks": 7,
+      "pageviews": 1027
     },
     {
       "wikidata_id": "Q928267",
@@ -364,9 +572,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 90,
+      "popularity": 89,
       "sitelinks": 28,
-      "pageviews": 16442
+      "pageviews": 15393
     },
     {
       "wikidata_id": "Q937320",
@@ -390,9 +598,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 77,
+      "popularity": 76,
       "sitelinks": 32,
-      "pageviews": 7722
+      "pageviews": 7274
     },
     {
       "wikidata_id": "Q1070298",
@@ -416,9 +624,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 70,
+      "popularity": 68,
       "sitelinks": 19,
-      "pageviews": 5341
+      "pageviews": 4701
     },
     {
       "wikidata_id": "Q1253709",
@@ -442,9 +650,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 84,
+      "popularity": 83,
       "sitelinks": 19,
-      "pageviews": 11598
+      "pageviews": 10858
     },
     {
       "wikidata_id": "Q1254067",
@@ -468,9 +676,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
+      "popularity": 52,
       "sitelinks": 8,
-      "pageviews": 2595
+      "pageviews": 1878
     },
     {
       "wikidata_id": "Q1365010",
@@ -494,9 +702,9 @@
       "opening_hours": "10:00-19:00",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 81,
+      "popularity": 80,
       "sitelinks": 28,
-      "pageviews": 9924
+      "pageviews": 9092
     },
     {
       "wikidata_id": "Q1420569",
@@ -520,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 76,
+      "popularity": 75,
       "sitelinks": 30,
-      "pageviews": 7224
+      "pageviews": 7056
     },
     {
       "wikidata_id": "Q1533091",
@@ -546,9 +754,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 48,
       "sitelinks": 9,
-      "pageviews": 1633
+      "pageviews": 1481
     },
     {
       "wikidata_id": "Q1589028",
@@ -598,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 49,
       "sitelinks": 14,
-      "pageviews": 1692
+      "pageviews": 1535
     },
     {
       "wikidata_id": "Q1810907",
@@ -626,7 +834,7 @@
       "avg_visit_minutes": 30,
       "popularity": 100,
       "sitelinks": 26,
-      "pageviews": 28174
+      "pageviews": 29169
     },
     {
       "wikidata_id": "Q2044838",
@@ -676,9 +884,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 71,
+      "popularity": 69,
       "sitelinks": 30,
-      "pageviews": 5678
+      "pageviews": 5072
     },
     {
       "wikidata_id": "Q2089605",
@@ -702,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 79,
+      "popularity": 77,
       "sitelinks": 22,
-      "pageviews": 8920
+      "pageviews": 7912
     },
     {
       "wikidata_id": "Q2089915",
@@ -756,7 +964,7 @@
       "avg_visit_minutes": 90,
       "popularity": 29,
       "sitelinks": 9,
-      "pageviews": 543
+      "pageviews": 501
     },
     {
       "wikidata_id": "Q2301260",
@@ -780,9 +988,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 59,
+      "popularity": 58,
       "sitelinks": 19,
-      "pageviews": 2801
+      "pageviews": 2702
     },
     {
       "wikidata_id": "Q2304576",
@@ -806,9 +1014,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 50,
       "sitelinks": 22,
-      "pageviews": 1785
+      "pageviews": 1618
     },
     {
       "wikidata_id": "Q2322737",
@@ -834,7 +1042,7 @@
       "avg_visit_minutes": 30,
       "popularity": 62,
       "sitelinks": 23,
-      "pageviews": 3419
+      "pageviews": 3212
     },
     {
       "wikidata_id": "Q2529281",
@@ -858,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 58,
       "sitelinks": 25,
-      "pageviews": 2950
+      "pageviews": 2669
     },
     {
       "wikidata_id": "Q2541547",
@@ -884,9 +1092,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 53,
       "sitelinks": 14,
-      "pageviews": 2322
+      "pageviews": 1997
     },
     {
       "wikidata_id": "Q2705653",
@@ -910,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 70,
+      "popularity": 68,
       "sitelinks": 14,
-      "pageviews": 5266
+      "pageviews": 4719
     },
     {
       "wikidata_id": "Q3136517",
@@ -938,7 +1146,7 @@
       "avg_visit_minutes": 30,
       "popularity": 52,
       "sitelinks": 14,
-      "pageviews": 1900
+      "pageviews": 1838
     },
     {
       "wikidata_id": "Q3739625",
@@ -962,9 +1170,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 34,
       "sitelinks": 12,
-      "pageviews": 804
+      "pageviews": 672
     },
     {
       "wikidata_id": "Q3742946",
@@ -1016,7 +1224,7 @@
       "avg_visit_minutes": 30,
       "popularity": 35,
       "sitelinks": 11,
-      "pageviews": 749
+      "pageviews": 713
     },
     {
       "wikidata_id": "Q3771645",
@@ -1040,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 30,
+      "popularity": 31,
       "sitelinks": 8,
-      "pageviews": 561
+      "pageviews": 572
     },
     {
       "wikidata_id": "Q3852986",
@@ -1066,9 +1274,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
+      "popularity": 64,
       "sitelinks": 6,
-      "pageviews": 3679
+      "pageviews": 3625
     },
     {
       "wikidata_id": "Q3860574",
@@ -1092,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 54,
+      "popularity": 53,
       "sitelinks": 15,
-      "pageviews": 2133
+      "pageviews": 1995
     },
     {
       "wikidata_id": "Q4061036",
@@ -1124,7 +1332,7 @@
     },
     {
       "wikidata_id": "Q4080259",
-      "osm_id": "way/47009578",
+      "osm_id": "relation/21628450",
       "name_en": "Köismäe Tower",
       "name_pt": null,
       "description_en": "wall tower in Tallinn",
@@ -1248,9 +1456,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 31,
       "sitelinks": 7,
-      "pageviews": 641
+      "pageviews": 568
     },
     {
       "wikidata_id": "Q4404493",
@@ -1274,9 +1482,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 53,
+      "popularity": 52,
       "sitelinks": 10,
-      "pageviews": 2017
+      "pageviews": 1887
     },
     {
       "wikidata_id": "Q4505300",
@@ -1300,9 +1508,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 23,
+      "popularity": 22,
       "sitelinks": 5,
-      "pageviews": 381
+      "pageviews": 339
     },
     {
       "wikidata_id": "Q4997684",
@@ -1328,7 +1536,7 @@
       "avg_visit_minutes": 20,
       "popularity": 40,
       "sitelinks": 3,
-      "pageviews": 974
+      "pageviews": 934
     },
     {
       "wikidata_id": "Q5251189",
@@ -1354,7 +1562,7 @@
       "avg_visit_minutes": 20,
       "popularity": 49,
       "sitelinks": 3,
-      "pageviews": 1633
+      "pageviews": 1530
     },
     {
       "wikidata_id": "Q5401903",
@@ -1378,9 +1586,61 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 79,
+      "popularity": 77,
       "sitelinks": 9,
-      "pageviews": 8673
+      "pageviews": 7886
+    },
+    {
+      "wikidata_id": "Q6477480",
+      "osm_id": null,
+      "name_en": "Lake Raku",
+      "name_pt": null,
+      "description_en": "lake and quarry in Harju County, Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.3577778,
+      "lng": 24.7458333,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Raku_j%C3%A4rv11.JPG/960px-Raku_j%C3%A4rv11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Marko Vainu",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Raku_j%C3%A4rv11.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Lake Raku",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 44,
+      "sitelinks": 9,
+      "pageviews": 1157
+    },
+    {
+      "wikidata_id": "Q6478063",
+      "osm_id": null,
+      "name_en": "Lake Tooma",
+      "name_pt": null,
+      "description_en": "lake in Tallinn",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.43995,
+      "lng": 24.9022083,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tooma_j%C3%A4rv.JPG/960px-Tooma_j%C3%A4rv.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Marko Vainu",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Tooma_j%C3%A4rv.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Lake Tooma",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 9,
+      "sitelinks": 3,
+      "pageviews": 162
     },
     {
       "wikidata_id": "Q6950303",
@@ -1404,9 +1664,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 25,
+      "popularity": 20,
       "sitelinks": 4,
-      "pageviews": 420
+      "pageviews": 305
     },
     {
       "wikidata_id": "Q7722735",
@@ -1430,9 +1690,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 75,
-      "popularity": 90,
+      "popularity": 89,
       "sitelinks": 32,
-      "pageviews": 16572
+      "pageviews": 15455
     },
     {
       "wikidata_id": "Q7935262",
@@ -1456,9 +1716,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 33,
       "sitelinks": 9,
-      "pageviews": 705
+      "pageviews": 634
     },
     {
       "wikidata_id": "Q8498329",
@@ -1482,9 +1742,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 28,
+      "popularity": 27,
       "sitelinks": 9,
-      "pageviews": 505
+      "pageviews": 450
     },
     {
       "wikidata_id": "Q10676856",
@@ -1534,9 +1794,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 66,
+      "popularity": 67,
       "sitelinks": 13,
-      "pageviews": 4279
+      "pageviews": 4432
     },
     {
       "wikidata_id": "Q12357690",
@@ -1560,9 +1820,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 38,
       "sitelinks": 2,
-      "pageviews": 1091
+      "pageviews": 851
     },
     {
       "wikidata_id": "Q12359825",
@@ -1587,7 +1847,7 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 4,
-      "sitelinks": 5,
+      "sitelinks": 6,
       "pageviews": 0
     },
     {
@@ -1614,7 +1874,7 @@
       "avg_visit_minutes": 90,
       "popularity": 41,
       "sitelinks": 17,
-      "pageviews": 1050
+      "pageviews": 966
     },
     {
       "wikidata_id": "Q12362209",
@@ -1742,9 +2002,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 26,
+      "popularity": 25,
       "sitelinks": 6,
-      "pageviews": 462
+      "pageviews": 397
     },
     {
       "wikidata_id": "Q12363524",
@@ -1796,7 +2056,7 @@
       "avg_visit_minutes": 20,
       "popularity": 5,
       "sitelinks": 3,
-      "pageviews": 141
+      "pageviews": 126
     },
     {
       "wikidata_id": "Q12364012",
@@ -1820,9 +2080,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 29,
+      "popularity": 21,
       "sitelinks": 9,
-      "pageviews": 526
+      "pageviews": 320
     },
     {
       "wikidata_id": "Q12364656",
@@ -1846,9 +2106,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 90,
+      "popularity": 45,
       "sitelinks": 4,
-      "pageviews": 16424
+      "pageviews": 1246
     },
     {
       "wikidata_id": "Q12365990",
@@ -1874,7 +2134,7 @@
       "avg_visit_minutes": 75,
       "popularity": 70,
       "sitelinks": 10,
-      "pageviews": 5370
+      "pageviews": 5338
     },
     {
       "wikidata_id": "Q12365996",
@@ -1898,9 +2158,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 53,
+      "popularity": 52,
       "sitelinks": 10,
-      "pageviews": 2098
+      "pageviews": 1898
     },
     {
       "wikidata_id": "Q12368278",
@@ -1976,9 +2236,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 40,
       "sitelinks": 3,
-      "pageviews": 1037
+      "pageviews": 958
     },
     {
       "wikidata_id": "Q12368829",
@@ -2002,13 +2262,13 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 26,
+      "popularity": 23,
       "sitelinks": 7,
-      "pageviews": 456
+      "pageviews": 345
     },
     {
       "wikidata_id": "Q12368923",
-      "osm_id": "way/201095320",
+      "osm_id": "relation/21628446",
       "name_en": "Loewenschede Tower",
       "name_pt": null,
       "description_en": "wall tower in Tallinn",
@@ -2106,9 +2366,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
-      "sitelinks": 3,
-      "pageviews": 1377
+      "popularity": 44,
+      "sitelinks": 4,
+      "pageviews": 1174
     },
     {
       "wikidata_id": "Q12371200",
@@ -2315,7 +2575,7 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 4,
-      "sitelinks": 5,
+      "sitelinks": 6,
       "pageviews": 0
     },
     {
@@ -2340,9 +2600,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 20,
+      "popularity": 21,
       "sitelinks": 4,
-      "pageviews": 320
+      "pageviews": 312
     },
     {
       "wikidata_id": "Q12375370",
@@ -2366,8 +2626,8 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 3,
-      "sitelinks": 4,
+      "popularity": 4,
+      "sitelinks": 5,
       "pageviews": 0
     },
     {
@@ -2444,9 +2704,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 28,
+      "popularity": 27,
       "sitelinks": 7,
-      "pageviews": 520
+      "pageviews": 442
     },
     {
       "wikidata_id": "Q12376144",
@@ -2470,9 +2730,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 26,
+      "popularity": 27,
       "sitelinks": 7,
-      "pageviews": 463
+      "pageviews": 439
     },
     {
       "wikidata_id": "Q12376146",
@@ -2496,9 +2756,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 26,
+      "popularity": 24,
       "sitelinks": 8,
-      "pageviews": 459
+      "pageviews": 378
     },
     {
       "wikidata_id": "Q12376267",
@@ -2600,9 +2860,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 16,
-      "sitelinks": 8,
-      "pageviews": 257
+      "popularity": 29,
+      "sitelinks": 9,
+      "pageviews": 513
     },
     {
       "wikidata_id": "Q12378761",
@@ -2629,6 +2889,32 @@
       "popularity": 3,
       "sitelinks": 4,
       "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q14404771",
+      "osm_id": null,
+      "name_en": "Liivakari",
+      "name_pt": null,
+      "description_en": "island in Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.4642833,
+      "lng": 24.5739917,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Liivakari2.png/960px-Liivakari2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "VillaK",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Liivakari2.png",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Liivakari",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 13,
+      "sitelinks": 4,
+      "pageviews": 198
     },
     {
       "wikidata_id": "Q14954945",
@@ -2704,9 +2990,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 29,
+      "popularity": 30,
       "sitelinks": 7,
-      "pageviews": 534
+      "pageviews": 540
     },
     {
       "wikidata_id": "Q14955500",
@@ -2730,9 +3016,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 18,
+      "popularity": 21,
       "sitelinks": 3,
-      "pageviews": 293
+      "pageviews": 323
     },
     {
       "wikidata_id": "Q14955540",
@@ -2834,9 +3120,9 @@
       "opening_hours": "Su 09:00-14:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 604
+      "pageviews": 678
     },
     {
       "wikidata_id": "Q15429221",
@@ -2887,7 +3173,7 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 4,
-      "sitelinks": 5,
+      "sitelinks": 6,
       "pageviews": 0
     },
     {
@@ -2912,8 +3198,8 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 4,
-      "sitelinks": 6,
+      "popularity": 5,
+      "sitelinks": 7,
       "pageviews": 0
     },
     {
@@ -2938,9 +3224,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 11,
-      "pageviews": 591
+      "pageviews": 582
+    },
+    {
+      "wikidata_id": "Q16409521",
+      "osm_id": "relation/395241",
+      "name_en": "Lasnamäe Quarry",
+      "name_pt": null,
+      "description_en": "quarry and lake in Tallinn, Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.4319222,
+      "lng": 24.8028083,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Lasnamae_karjaar3.jpg/960px-Lasnamae_karjaar3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Mmh",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lasnamae_karjaar3.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 3,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q16409553",
@@ -2966,6 +3278,32 @@
       "avg_visit_minutes": 45,
       "popularity": 3,
       "sitelinks": 4,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q16410345",
+      "osm_id": "way/49775014",
+      "name_en": "Pikakari Beach",
+      "name_pt": null,
+      "description_en": "beach in Tallinn, Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.4738722,
+      "lng": 24.7224889,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paljassare_beach.JPG/960px-Paljassare_beach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Андера",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Paljassare_beach.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 3,
+      "sitelinks": 3,
       "pageviews": 0
     },
     {
@@ -3094,9 +3432,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 35,
       "sitelinks": 7,
-      "pageviews": 822
+      "pageviews": 714
     },
     {
       "wikidata_id": "Q18175773",
@@ -3120,9 +3458,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 45,
+      "popularity": 44,
       "sitelinks": 6,
-      "pageviews": 1304
+      "pageviews": 1183
     },
     {
       "wikidata_id": "Q18176967",
@@ -3333,6 +3671,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q21635499",
+      "osm_id": null,
+      "name_en": "Pirita Beach",
+      "name_pt": null,
+      "description_en": "beach in Tallinn (Estonia)",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.4773472,
+      "lng": 24.8351278,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Pirita_beach_7759546582.jpg/960px-Pirita_beach_7759546582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Frank Jania",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pirita_beach_7759546582.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 3,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q21855663",
       "osm_id": null,
       "name_en": "Tallinn Mosque",
@@ -3354,9 +3718,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 9,
-      "pageviews": 1897
+      "pageviews": 1976
+    },
+    {
+      "wikidata_id": "Q23888703",
+      "osm_id": null,
+      "name_en": "Pandju",
+      "name_pt": null,
+      "description_en": "island in Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.5505556,
+      "lng": 24.7844444,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Pandju_%28Maa-amet_kaldaerofoto_20200329_ID3226209%29.jpg/960px-Pandju_%28Maa-amet_kaldaerofoto_20200329_ID3226209%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Maa-amet",
+      "image_license": "Open data",
+      "image_license_url": "https://geoportaal.maaamet.ee/opendata-licence",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pandju_(Maa-amet_kaldaerofoto_20200329_ID3226209).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 5,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q23890582",
@@ -3411,6 +3801,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q23890594",
+      "osm_id": "way/25822293",
+      "name_en": "Pelgurand",
+      "name_pt": null,
+      "description_en": "beach in Tallinn, Estonia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 59.44234,
+      "lng": 24.68406,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Stroomi_beach_at_sunset.jpg/960px-Stroomi_beach_at_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Jaanus Silla",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Stroomi_beach_at_sunset.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 3,
+      "sitelinks": 4,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q23890595",
       "osm_id": null,
       "name_en": "Merimets",
@@ -3458,9 +3874,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 14,
+      "popularity": 16,
       "sitelinks": 2,
-      "pageviews": 234
+      "pageviews": 242
     },
     {
       "wikidata_id": "Q25517743",
@@ -3510,9 +3926,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 44,
       "sitelinks": 8,
-      "pageviews": 669
+      "pageviews": 1200
     },
     {
       "wikidata_id": "Q30116063",
@@ -3546,7 +3962,7 @@
       "name_en": "Pirita Bridge",
       "name_pt": null,
       "description_en": "bridge in Estonia",
-      "description_pt": null,
+      "description_pt": "ponte na Estónia",
       "category": "landmark",
       "lat": 59.4658278,
       "lng": 24.8319,
@@ -3744,9 +4160,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 30,
+      "popularity": 29,
       "sitelinks": 4,
-      "pageviews": 583
+      "pageviews": 500
     },
     {
       "wikidata_id": "Q56295448",
@@ -3926,9 +4342,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 32,
+      "popularity": 38,
       "sitelinks": 2,
-      "pageviews": 644
+      "pageviews": 855
     },
     {
       "wikidata_id": "Q107249331",
@@ -3952,9 +4368,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 39,
       "sitelinks": 7,
-      "pageviews": 1008
+      "pageviews": 882
     },
     {
       "wikidata_id": "Q117054151",
@@ -4030,9 +4446,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 21,
+      "popularity": 33,
       "sitelinks": 1,
-      "pageviews": 353
+      "pageviews": 627
     }
   ]
 }

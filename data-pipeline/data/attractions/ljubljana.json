@@ -1,7 +1,7 @@
 {
   "city": "ljubljana",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 58,
       "sitelinks": 4,
-      "pageviews": 1309
+      "pageviews": 1280
     },
     {
       "wikidata_id": "Q148327",
@@ -52,9 +52,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 94,
+      "popularity": 92,
       "sitelinks": 23,
-      "pageviews": 13464
+      "pageviews": 12605
     },
     {
       "wikidata_id": "Q338245",
@@ -78,9 +78,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 72,
-      "sitelinks": 23,
-      "pageviews": 2775
+      "popularity": 69,
+      "sitelinks": 24,
+      "pageviews": 2622
     },
     {
       "wikidata_id": "Q557229",
@@ -130,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 96,
+      "popularity": 95,
       "sitelinks": 25,
-      "pageviews": 16405
+      "pageviews": 15376
     },
     {
       "wikidata_id": "Q676315",
@@ -156,9 +156,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 88,
-      "sitelinks": 24,
-      "pageviews": 9176
+      "popularity": 87,
+      "sitelinks": 25,
+      "pageviews": 8828
+    },
+    {
+      "wikidata_id": "Q936796",
+      "osm_id": null,
+      "name_en": "Šmarna gora",
+      "name_pt": null,
+      "description_en": "mountain",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 46.1297,
+      "lng": 14.4636,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ljubljana_%28169%29_%283897559690%29.jpg/960px-Ljubljana_%28169%29_%283897559690%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "János Korom Dr. from Wien, Austria",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Ljubljana_(169)_(3897559690).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Mount Saint Mary",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 75,
+      "sitelinks": 11,
+      "pageviews": 3854
     },
     {
       "wikidata_id": "Q1236564",
@@ -176,15 +202,15 @@
       "image_license_url": null,
       "image_page_url": "https://commons.wikimedia.org/wiki/File:StNicholas-Ljubljana.JPG",
       "is_unesco": false,
-      "website": "http://www.stolnica.com/",
+      "website": "https://stolnica.si/",
       "wikipedia_en": "Ljubljana Cathedral",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 92,
+      "popularity": 91,
       "sitelinks": 29,
-      "pageviews": 11783
+      "pageviews": 11216
     },
     {
       "wikidata_id": "Q1262088",
@@ -208,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 60,
       "sitelinks": 12,
-      "pageviews": 786
+      "pageviews": 1409
     },
     {
       "wikidata_id": "Q1311779",
@@ -234,9 +260,9 @@
       "opening_hours": "Tu-Su 10:00-18:00; Mo off; Dec 24, Dec 31 10:00-14:00; Jan 1, Jan 2, May 1, Nov 1, Dec 25, Dec 26 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 62,
-      "sitelinks": 7,
-      "pageviews": 1324
+      "popularity": 58,
+      "sitelinks": 8,
+      "pageviews": 1216
     },
     {
       "wikidata_id": "Q1410977",
@@ -286,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 82,
-      "sitelinks": 21,
-      "pageviews": 5730
+      "popularity": 80,
+      "sitelinks": 22,
+      "pageviews": 5450
     },
     {
       "wikidata_id": "Q1889515",
@@ -312,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 84,
+      "popularity": 81,
       "sitelinks": 22,
-      "pageviews": 6796
+      "pageviews": 6057
     },
     {
       "wikidata_id": "Q1953536",
@@ -338,9 +364,9 @@
       "opening_hours": "Tu-We,Fr-Su 10:00-18:00; Th 10:00-20:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 74,
+      "popularity": 72,
       "sitelinks": 23,
-      "pageviews": 3223
+      "pageviews": 3116
     },
     {
       "wikidata_id": "Q2033282",
@@ -364,9 +390,9 @@
       "opening_hours": "Mo-Su 10:00-18:00; Th 10:00-20:00; Jan 1, May 1, Nov 1, Dec 25 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 74,
+      "popularity": 70,
       "sitelinks": 21,
-      "pageviews": 3109
+      "pageviews": 2744
     },
     {
       "wikidata_id": "Q2075156",
@@ -391,8 +417,8 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 100,
-      "sitelinks": 31,
-      "pageviews": 21660
+      "sitelinks": 32,
+      "pageviews": 20933
     },
     {
       "wikidata_id": "Q2363829",
@@ -416,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 80,
+      "popularity": 78,
       "sitelinks": 11,
-      "pageviews": 5059
+      "pageviews": 4714
     },
     {
       "wikidata_id": "Q2428528",
@@ -442,9 +468,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 83,
-      "sitelinks": 17,
-      "pageviews": 6231
+      "popularity": 81,
+      "sitelinks": 18,
+      "pageviews": 5829
     },
     {
       "wikidata_id": "Q3034795",
@@ -456,21 +482,21 @@
       "category": "park",
       "lat": 46.040173,
       "lng": 14.5144294,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Ljubljana_Botanic_Garden_-_pond.jpg/960px-Ljubljana_Botanic_Garden_-_pond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Yerpo",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Ljubljana_Botanic_Garden_-_pond.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Botani%C4%8Dni_vrt_Ljubljana_%28I%C5%BEanska%2C_2025%29.jpg/960px-Botani%C4%8Dni_vrt_Ljubljana_%28I%C5%BEanska%2C_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Petar Milošević",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Botani%C4%8Dni_vrt_Ljubljana_(I%C5%BEanska,_2025).jpg",
       "is_unesco": false,
       "website": "http://www.botanicni-vrt.si",
       "wikipedia_en": "Ljubljana Botanical Garden",
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "Nov-Mar 07:30-17:00; Apr-May,Sep-Oct 07:30-19:00; Jun-Aug 07:30-20:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 57,
-      "sitelinks": 15,
-      "pageviews": 916
+      "popularity": 52,
+      "sitelinks": 16,
+      "pageviews": 821
     },
     {
       "wikidata_id": "Q3052347",
@@ -494,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 66,
+      "popularity": 62,
       "sitelinks": 5,
-      "pageviews": 1815
+      "pageviews": 1666
     },
     {
       "wikidata_id": "Q3394818",
@@ -520,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
+      "popularity": 52,
       "sitelinks": 11,
-      "pageviews": 915
+      "pageviews": 827
     },
     {
       "wikidata_id": "Q3397488",
@@ -546,9 +572,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
-      "sitelinks": 10,
-      "pageviews": 1658
+      "popularity": 61,
+      "sitelinks": 11,
+      "pageviews": 1524
     },
     {
       "wikidata_id": "Q3402496",
@@ -572,9 +598,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 40,
       "sitelinks": 4,
-      "pageviews": 384
+      "pageviews": 375
     },
     {
       "wikidata_id": "Q3402569",
@@ -598,9 +624,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 46,
       "sitelinks": 6,
-      "pageviews": 608
+      "pageviews": 550
     },
     {
       "wikidata_id": "Q3408931",
@@ -624,9 +650,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 50,
       "sitelinks": 8,
-      "pageviews": 802
+      "pageviews": 753
     },
     {
       "wikidata_id": "Q3408981",
@@ -650,9 +676,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 47,
       "sitelinks": 4,
-      "pageviews": 613
+      "pageviews": 608
     },
     {
       "wikidata_id": "Q3408986",
@@ -676,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 61,
+      "popularity": 57,
       "sitelinks": 4,
-      "pageviews": 1217
+      "pageviews": 1171
     },
     {
       "wikidata_id": "Q3436372",
@@ -702,9 +728,9 @@
       "opening_hours": "Jan,Dec: 09:00-16:30; Feb-Mar,Nov: 09:00-17:00; Oct: 09:00-18:00; Apr-Sep: 09:00-19:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 68,
+      "popularity": 63,
       "sitelinks": 21,
-      "pageviews": 2067
+      "pageviews": 1807
     },
     {
       "wikidata_id": "Q3444329",
@@ -728,9 +754,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 74,
-      "sitelinks": 16,
-      "pageviews": 3182
+      "popularity": 72,
+      "sitelinks": 17,
+      "pageviews": 3103
     },
     {
       "wikidata_id": "Q3666739",
@@ -754,9 +780,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 51,
       "sitelinks": 11,
-      "pageviews": 953
+      "pageviews": 800
     },
     {
       "wikidata_id": "Q3701603",
@@ -780,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 73,
-      "sitelinks": 11,
-      "pageviews": 2951
+      "popularity": 70,
+      "sitelinks": 12,
+      "pageviews": 2749
     },
     {
       "wikidata_id": "Q4348812",
@@ -806,9 +832,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 51,
+      "popularity": 44,
       "sitelinks": 9,
-      "pageviews": 580
+      "pageviews": 501
     },
     {
       "wikidata_id": "Q4789286",
@@ -832,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 44,
+      "popularity": 37,
       "sitelinks": 7,
-      "pageviews": 343
+      "pageviews": 300
     },
     {
       "wikidata_id": "Q4806369",
@@ -858,9 +884,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 64,
       "sitelinks": 7,
-      "pageviews": 1140
+      "pageviews": 1864
+    },
+    {
+      "wikidata_id": "Q4862541",
+      "osm_id": null,
+      "name_en": "Golovec",
+      "name_pt": null,
+      "description_en": "hill in Slowenia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 46.0444444,
+      "lng": 14.5263889,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Golovec",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 56,
+      "sitelinks": 6,
+      "pageviews": 1096
     },
     {
       "wikidata_id": "Q5002466",
@@ -884,9 +936,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 73,
-      "sitelinks": 11,
-      "pageviews": 2979
+      "popularity": 70,
+      "sitelinks": 12,
+      "pageviews": 2712
     },
     {
       "wikidata_id": "Q5016732",
@@ -910,9 +962,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 55,
       "sitelinks": 6,
-      "pageviews": 1111
+      "pageviews": 1042
     },
     {
       "wikidata_id": "Q5032503",
@@ -936,9 +988,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 70,
-      "sitelinks": 8,
-      "pageviews": 2331
+      "popularity": 65,
+      "sitelinks": 9,
+      "pageviews": 1989
     },
     {
       "wikidata_id": "Q5138810",
@@ -962,9 +1014,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 64,
       "sitelinks": 10,
-      "pageviews": 2030
+      "pageviews": 1831
     },
     {
       "wikidata_id": "Q5139497",
@@ -988,9 +1040,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 49,
       "sitelinks": 4,
-      "pageviews": 781
+      "pageviews": 686
     },
     {
       "wikidata_id": "Q5160826",
@@ -1014,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 79,
+      "popularity": 76,
       "sitelinks": 15,
-      "pageviews": 4782
+      "pageviews": 4099
     },
     {
       "wikidata_id": "Q5427715",
@@ -1040,9 +1092,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 36,
       "sitelinks": 7,
-      "pageviews": 320
+      "pageviews": 280
     },
     {
       "wikidata_id": "Q5511158",
@@ -1066,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 282
+      "pageviews": 278
     },
     {
       "wikidata_id": "Q5532013",
@@ -1092,9 +1144,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 38,
       "sitelinks": 5,
-      "pageviews": 449
+      "pageviews": 327
     },
     {
       "wikidata_id": "Q5593500",
@@ -1118,9 +1170,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 41,
       "sitelinks": 6,
-      "pageviews": 438
+      "pageviews": 404
     },
     {
       "wikidata_id": "Q5611887",
@@ -1144,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 53,
+      "popularity": 46,
       "sitelinks": 5,
-      "pageviews": 684
+      "pageviews": 571
     },
     {
       "wikidata_id": "Q5792650",
@@ -1170,9 +1222,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 55,
-      "sitelinks": 6,
-      "pageviews": 816
+      "popularity": 49,
+      "sitelinks": 7,
+      "pageviews": 706
     },
     {
       "wikidata_id": "Q5923351",
@@ -1196,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 49,
       "sitelinks": 7,
-      "pageviews": 741
+      "pageviews": 706
     },
     {
       "wikidata_id": "Q6176579",
@@ -1210,11 +1262,11 @@
       "category": "landmark",
       "lat": 46.0437314,
       "lng": 14.5053799,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Jek_Bridge_-_Ljubljana_Slovenia.JPG/960px-Jek_Bridge_-_Ljubljana_Slovenia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Doremo",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Jek_Bridge_-_Ljubljana_Slovenia.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Grada%C5%A1%C4%8Dica_river_mouth_Ljubljanica_in_Ljubljana_2026-01-21_02.jpg/960px-Grada%C5%A1%C4%8Dica_river_mouth_Ljubljanica_in_Ljubljana_2026-01-21_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Leonhard Lenz",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Grada%C5%A1%C4%8Dica_river_mouth_Ljubljanica_in_Ljubljana_2026-01-21_02.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Jek Bridge",
@@ -1222,9 +1274,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 298
+      "pageviews": 282
     },
     {
       "wikidata_id": "Q6379391",
@@ -1248,9 +1300,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 34,
       "sitelinks": 2,
-      "pageviews": 281
+      "pageviews": 257
+    },
+    {
+      "wikidata_id": "Q6433068",
+      "osm_id": null,
+      "name_en": "Koseze Pond",
+      "name_pt": null,
+      "description_en": "body of water",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 46.0673194,
+      "lng": 14.4688222,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kose%C5%A1ki_bajer.jpg/960px-Kose%C5%A1ki_bajer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Nataša Sedminek",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kose%C5%A1ki_bajer.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Koseze Pond",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 55,
+      "sitelinks": 5,
+      "pageviews": 1019
     },
     {
       "wikidata_id": "Q6438656",
@@ -1274,9 +1352,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 68,
+      "popularity": 63,
       "sitelinks": 7,
-      "pageviews": 2011
+      "pageviews": 1714
     },
     {
       "wikidata_id": "Q6660940",
@@ -1300,9 +1378,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 76,
-      "sitelinks": 12,
-      "pageviews": 3712
+      "popularity": 74,
+      "sitelinks": 13,
+      "pageviews": 3656
     },
     {
       "wikidata_id": "Q6660951",
@@ -1326,9 +1404,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 56,
       "sitelinks": 6,
-      "pageviews": 1206
+      "pageviews": 1090
     },
     {
       "wikidata_id": "Q6970519",
@@ -1352,9 +1430,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 68,
-      "sitelinks": 11,
-      "pageviews": 2108
+      "popularity": 65,
+      "sitelinks": 13,
+      "pageviews": 2005
     },
     {
       "wikidata_id": "Q7242492",
@@ -1378,9 +1456,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 85,
+      "popularity": 80,
       "sitelinks": 7,
-      "pageviews": 7010
+      "pageviews": 5570
     },
     {
       "wikidata_id": "Q7253026",
@@ -1404,9 +1482,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 43,
       "sitelinks": 5,
-      "pageviews": 480
+      "pageviews": 456
     },
     {
       "wikidata_id": "Q7314417",
@@ -1430,9 +1508,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 69,
+      "popularity": 65,
       "sitelinks": 12,
-      "pageviews": 2208
+      "pageviews": 1999
     },
     {
       "wikidata_id": "Q7541826",
@@ -1456,9 +1534,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 70,
-      "sitelinks": 14,
-      "pageviews": 2338
+      "popularity": 66,
+      "sitelinks": 15,
+      "pageviews": 2196
     },
     {
       "wikidata_id": "Q7591302",
@@ -1482,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 45,
       "sitelinks": 7,
-      "pageviews": 518
+      "pageviews": 540
     },
     {
       "wikidata_id": "Q7844773",
@@ -1508,9 +1586,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
-      "sitelinks": 13,
-      "pageviews": 1263
+      "popularity": 58,
+      "sitelinks": 14,
+      "pageviews": 1237
     },
     {
       "wikidata_id": "Q7936314",
@@ -1534,9 +1612,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
-      "sitelinks": 5,
-      "pageviews": 772
+      "popularity": 50,
+      "sitelinks": 6,
+      "pageviews": 716
     },
     {
       "wikidata_id": "Q7939330",
@@ -1560,9 +1638,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 54,
       "sitelinks": 5,
-      "pageviews": 990
+      "pageviews": 962
     },
     {
       "wikidata_id": "Q7939337",
@@ -1586,9 +1664,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
-      "sitelinks": 7,
-      "pageviews": 951
+      "popularity": 52,
+      "sitelinks": 8,
+      "pageviews": 843
     },
     {
       "wikidata_id": "Q9154149",
@@ -1638,9 +1716,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 64,
-      "sitelinks": 10,
-      "pageviews": 1555
+      "popularity": 60,
+      "sitelinks": 11,
+      "pageviews": 1463
+    },
+    {
+      "wikidata_id": "Q10977425",
+      "osm_id": null,
+      "name_en": "Rožnik Hill",
+      "name_pt": null,
+      "description_en": "hill in Ljubljana",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 46.0556333,
+      "lng": 14.4769111,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Postcard_of_Ljubljana%2C_Ro%C5%BEnik_inn_%283%29.jpg/960px-Postcard_of_Ljubljana%2C_Ro%C5%BEnik_inn_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Vekoslav Kramarič",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Postcard_of_Ljubljana,_Ro%C5%BEnik_inn_(3).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Rožnik (hill)",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 52,
+      "sitelinks": 4,
+      "pageviews": 844
     },
     {
       "wikidata_id": "Q11120360",
@@ -1690,9 +1794,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 52,
-      "sitelinks": 9,
-      "pageviews": 641
+      "popularity": 47,
+      "sitelinks": 10,
+      "pageviews": 600
     },
     {
       "wikidata_id": "Q11234584",
@@ -1713,12 +1817,12 @@
       "website": "https://www.mg-lj.si/",
       "wikipedia_en": "Museum of Modern Art (Ljubljana)",
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "Tu-Su 10:00-18:00; Jul-Aug Th 10:00-20:00; Dec 24,31 10:00-15:00; Jan 01,May 01,Nov 01,Dec 25 off",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 64,
+      "popularity": 59,
       "sitelinks": 14,
-      "pageviews": 1486
+      "pageviews": 1340
     },
     {
       "wikidata_id": "Q12034073",
@@ -1742,9 +1846,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 77,
-      "sitelinks": 20,
-      "pageviews": 3924
+      "popularity": 74,
+      "sitelinks": 21,
+      "pageviews": 3573
     },
     {
       "wikidata_id": "Q12060836",
@@ -1768,9 +1872,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 50,
+      "popularity": 43,
       "sitelinks": 6,
-      "pageviews": 542
+      "pageviews": 459
     },
     {
       "wikidata_id": "Q12760398",
@@ -1872,9 +1976,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 60,
+      "popularity": 55,
       "sitelinks": 5,
-      "pageviews": 1110
+      "pageviews": 1005
+    },
+    {
+      "wikidata_id": "Q12786981",
+      "osm_id": null,
+      "name_en": "Cicelj",
+      "name_pt": null,
+      "description_en": "mountain in Slovenia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 46.1106111,
+      "lng": 14.72655,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cicelj_-_Sv._Miklavz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Tbddl at Slovenian Wikipedia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Cicelj_-_Sv._Miklavz.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q12789566",
@@ -1895,12 +2025,12 @@
       "website": "https://www.galerijaskuc.si/",
       "wikipedia_en": "Škuc Gallery",
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "Tu-Su 12:00-19:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 45,
-      "sitelinks": 5,
-      "pageviews": 392
+      "popularity": 40,
+      "sitelinks": 6,
+      "pageviews": 373
     },
     {
       "wikidata_id": "Q12794311",
@@ -1924,6 +2054,32 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
+      "popularity": 4,
+      "sitelinks": 4,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q12794440",
+      "osm_id": "node/1690584793",
+      "name_en": "Kucelj",
+      "name_pt": null,
+      "description_en": "hill in Slovenia",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 45.9919,
+      "lng": 14.7378,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
       "popularity": 4,
       "sitelinks": 4,
       "pageviews": 0
@@ -1999,7 +2155,7 @@
       "website": "http://www.muzej-nz.si",
       "wikipedia_en": null,
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "Tu-Su 10:00-18:00; Dec 24,31 10:00-15:00; Jan 01,May 01-02,Nov 01,Dec 25 off",
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 4,
@@ -2011,7 +2167,7 @@
       "osm_id": null,
       "name_en": "Museum of architecture and design",
       "name_pt": null,
-      "description_en": null,
+      "description_en": "museum in Slovenia",
       "description_pt": "Museu em Liubliana, Eslovénia",
       "category": "museum",
       "lat": 46.050603,
@@ -2075,14 +2231,14 @@
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Slovenia_Ethnographic_Museum,_Ljubljana.jpg",
       "is_unesco": false,
       "website": "http://www.etno-muzej.si",
-      "wikipedia_en": null,
+      "wikipedia_en": "Slovene Ethnographic Museum",
       "wikipedia_pt": null,
       "opening_hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-20:00; Mo off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 5,
-      "sitelinks": 6,
-      "pageviews": 0
+      "popularity": 7,
+      "sitelinks": 7,
+      "pageviews": 42
     },
     {
       "wikidata_id": "Q12803454",
@@ -2204,15 +2360,15 @@
       "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:St._Anthony_of_Padua_Parish_Church_(Ljubljana)_03.jpg",
       "is_unesco": false,
-      "website": null,
+      "website": "https://www.zupnija-vic.si/index.php/content/display/448/20/20",
       "wikipedia_en": "St. Anthony of Padua Church, Ljubljana",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 4,
+      "popularity": 5,
       "sitelinks": 3,
-      "pageviews": 0
+      "pageviews": 36
     },
     {
       "wikidata_id": "Q13567597",
@@ -2236,9 +2392,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 5,
+      "popularity": 26,
       "sitelinks": 7,
-      "pageviews": 20
+      "pageviews": 145
     },
     {
       "wikidata_id": "Q15250525",
@@ -2262,9 +2418,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 47,
       "sitelinks": 5,
-      "pageviews": 688
+      "pageviews": 589
     },
     {
       "wikidata_id": "Q15645583",
@@ -2288,9 +2444,9 @@
       "opening_hours": "Mo off; Tu-Su 10:00-18:00; Dec 25, Dec 26, Jan 1 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 54,
-      "sitelinks": 9,
-      "pageviews": 756
+      "popularity": 48,
+      "sitelinks": 10,
+      "pageviews": 646
     },
     {
       "wikidata_id": "Q15890934",
@@ -2444,9 +2600,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 37,
       "sitelinks": 3,
-      "pageviews": 329
+      "pageviews": 308
     },
     {
       "wikidata_id": "Q18396736",
@@ -2496,9 +2652,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 29,
       "sitelinks": 4,
-      "pageviews": 221
+      "pageviews": 184
     },
     {
       "wikidata_id": "Q19933399",
@@ -2574,9 +2730,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 56,
+      "popularity": 49,
       "sitelinks": 3,
-      "pageviews": 837
+      "pageviews": 687
     },
     {
       "wikidata_id": "Q21202390",
@@ -2614,11 +2770,11 @@
       "category": "other",
       "lat": 46.0495278,
       "lng": 14.5047222,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Philharmonic_of_Slovenia.jpg/960px-Philharmonic_of_Slovenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Ramón from Llanera, España",
-      "image_license": "CC BY-SA 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Philharmonic_of_Slovenia.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ljubljanska_Filharmonija_Oktober_2026_01.png/960px-Ljubljanska_Filharmonija_Oktober_2026_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "GeographieMan",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Ljubljanska_Filharmonija_Oktober_2026_01.png",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
@@ -2652,9 +2808,9 @@
       "opening_hours": "Tu-Su, PH 10:00-18:00; Dec 24, Dec 31 10:00-14:00; Dec 25, Jan 1 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 49,
+      "popularity": 42,
       "sitelinks": 9,
-      "pageviews": 505
+      "pageviews": 442
     },
     {
       "wikidata_id": "Q60355826",
@@ -2762,7 +2918,7 @@
     },
     {
       "wikidata_id": "Q113815224",
-      "osm_id": null,
+      "osm_id": "relation/17338938",
       "name_en": "Pogačar Square",
       "name_pt": null,
       "description_en": "square in Ljubljana",
@@ -2805,12 +2961,12 @@
       "website": "https://www.racunalniski-muzej.si/",
       "wikipedia_en": "Computer History Museum Slovenia",
       "wikipedia_pt": null,
-      "opening_hours": "Th,Fr 16:00-20:00; Sa 10:00-16:00",
+      "opening_hours": "Th-Fr 16:00-20:00; Sa 10:00-16:00; Su,PH off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 53,
-      "sitelinks": 9,
-      "pageviews": 674
+      "popularity": 46,
+      "sitelinks": 10,
+      "pageviews": 568
     }
   ]
 }

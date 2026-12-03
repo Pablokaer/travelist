@@ -41,6 +41,7 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
 
 ### Data
 
+- Scheduled data refresh (2026-12-03, D-042): countries, city-summaries, attractions updated from their sources; the data gate restored 2 value(s) that got worse and flagged 0 change(s) for review.
 - Monthly climate (Open-Meteo, 2022–2024), facts (population, founding year, beaches) and price estimates for all 198 cities: new pipeline commands `climate`, `facts` and `prices`, and new seeds `70_city_climate.sql`, `80_city_facts.sql` and `90_city_prices.sql` (D-084).
 
 ### Fixed

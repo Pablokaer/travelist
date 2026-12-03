@@ -1,7 +1,7 @@
 {
   "city": "buzios",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 37,
       "sitelinks": 2,
-      "pageviews": 1513
+      "pageviews": 1268
     },
     {
       "wikidata_id": "Q10352384",
@@ -52,9 +52,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 36,
+      "popularity": 31,
       "sitelinks": 4,
-      "pageviews": 1394
+      "pageviews": 1118
     },
     {
       "wikidata_id": "Q10352593",
@@ -106,7 +106,7 @@
       "avg_visit_minutes": 90,
       "popularity": 5,
       "sitelinks": 4,
-      "pageviews": 666
+      "pageviews": 689
     },
     {
       "wikidata_id": "Q10353151",
@@ -132,7 +132,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 4,
-      "pageviews": 6286
+      "pageviews": 4112
     }
   ]
 }

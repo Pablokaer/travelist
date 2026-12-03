@@ -1,7 +1,7 @@
 {
   "city": "malacca",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 56,
       "sitelinks": 13,
-      "pageviews": 1876
+      "pageviews": 1789
     },
     {
       "wikidata_id": "Q1954873",
@@ -53,8 +53,8 @@
       "fee": "yes",
       "avg_visit_minutes": 20,
       "popularity": 88,
-      "sitelinks": 11,
-      "pageviews": 13276
+      "sitelinks": 12,
+      "pageviews": 11989
     },
     {
       "wikidata_id": "Q1955098",
@@ -80,7 +80,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 20,
-      "pageviews": 25795
+      "pageviews": 23915
     },
     {
       "wikidata_id": "Q2178942",
@@ -104,9 +104,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 79,
+      "popularity": 80,
       "sitelinks": 9,
-      "pageviews": 7874
+      "pageviews": 7164
     },
     {
       "wikidata_id": "Q3237825",
@@ -130,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 76,
+      "popularity": 77,
       "sitelinks": 15,
-      "pageviews": 6701
+      "pageviews": 6184
     },
     {
       "wikidata_id": "Q3407645",
@@ -156,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 48,
       "sitelinks": 12,
-      "pageviews": 1186
+      "pageviews": 1115
     },
     {
       "wikidata_id": "Q3408536",
@@ -182,9 +182,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 61,
       "sitelinks": 11,
-      "pageviews": 2646
+      "pageviews": 2371
     },
     {
       "wikidata_id": "Q4837359",
@@ -208,9 +208,9 @@
       "opening_hours": "Mo-Th 10:00-13:00, 14:00-17:00; Fr-Su 09:45-16:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 60,
+      "popularity": 62,
       "sitelinks": 7,
-      "pageviews": 2744
+      "pageviews": 2486
     },
     {
       "wikidata_id": "Q4986887",
@@ -234,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 74,
+      "popularity": 75,
       "sitelinks": 5,
-      "pageviews": 5914
+      "pageviews": 5465
     },
     {
       "wikidata_id": "Q5108702",
@@ -260,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 84,
+      "popularity": 85,
       "sitelinks": 10,
-      "pageviews": 10326
+      "pageviews": 9693
     },
     {
       "wikidata_id": "Q6740790",
@@ -270,7 +270,7 @@
       "name_en": "Malacca Coastal Bridge",
       "name_pt": null,
       "description_en": "bridge in Malaysia",
-      "description_pt": null,
+      "description_pt": "ponte na Malásia",
       "category": "landmark",
       "lat": 2.1892,
       "lng": 102.244,
@@ -286,9 +286,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 25,
+      "popularity": 29,
       "sitelinks": 1,
-      "pageviews": 359
+      "pageviews": 363
     },
     {
       "wikidata_id": "Q6740809",
@@ -312,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 66,
+      "popularity": 67,
       "sitelinks": 9,
-      "pageviews": 3840
+      "pageviews": 3448
     },
     {
       "wikidata_id": "Q7336631",
@@ -338,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 29,
+      "popularity": 35,
       "sitelinks": 5,
-      "pageviews": 456
+      "pageviews": 515
     },
     {
       "wikidata_id": "Q7338517",
@@ -364,9 +364,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 72,
+      "popularity": 74,
       "sitelinks": 7,
-      "pageviews": 5360
+      "pageviews": 5023
     },
     {
       "wikidata_id": "Q7338528",
@@ -390,9 +390,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 73,
+      "popularity": 74,
       "sitelinks": 5,
-      "pageviews": 5482
+      "pageviews": 5071
     },
     {
       "wikidata_id": "Q7353928",
@@ -416,9 +416,9 @@
       "opening_hours": "Sa-Th 09:00-17:00; Fr 09:00-12:15, 14:45-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 74,
+      "popularity": 75,
       "sitelinks": 10,
-      "pageviews": 5911
+      "pageviews": 5396
     },
     {
       "wikidata_id": "Q7368081",
@@ -442,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 72,
+      "popularity": 73,
       "sitelinks": 9,
-      "pageviews": 5318
+      "pageviews": 4892
     },
     {
       "wikidata_id": "Q7382682",
@@ -468,9 +468,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 46,
       "sitelinks": 4,
-      "pageviews": 918
+      "pageviews": 942
     },
     {
       "wikidata_id": "Q7386272",
@@ -494,9 +494,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 45,
       "sitelinks": 4,
-      "pageviews": 994
+      "pageviews": 939
     },
     {
       "wikidata_id": "Q7393320",
@@ -520,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 8,
-      "pageviews": 508
+      "pageviews": 415
     },
     {
       "wikidata_id": "Q7393370",
@@ -546,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 7,
-      "pageviews": 534
+      "pageviews": 457
     },
     {
       "wikidata_id": "Q7393382",
@@ -572,9 +572,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 6,
-      "pageviews": 781
+      "pageviews": 660
     },
     {
       "wikidata_id": "Q7393435",
@@ -598,9 +598,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 31,
+      "popularity": 37,
       "sitelinks": 3,
-      "pageviews": 511
+      "pageviews": 557
     },
     {
       "wikidata_id": "Q7393518",
@@ -624,9 +624,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 33,
+      "popularity": 34,
       "sitelinks": 9,
-      "pageviews": 562
+      "pageviews": 467
     },
     {
       "wikidata_id": "Q7393527",
@@ -650,9 +650,9 @@
       "opening_hours": "Mo-Th 09:00-17:00; Fr-Su 09:00-19:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 7,
-      "pageviews": 3450
+      "pageviews": 3132
     },
     {
       "wikidata_id": "Q7393548",
@@ -676,9 +676,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 9,
-      "pageviews": 556
+      "pageviews": 442
     },
     {
       "wikidata_id": "Q7393564",
@@ -702,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 980
+      "pageviews": 857
     },
     {
       "wikidata_id": "Q7393576",
@@ -728,9 +728,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 33,
+      "popularity": 35,
       "sitelinks": 6,
-      "pageviews": 567
+      "pageviews": 515
     },
     {
       "wikidata_id": "Q7406951",
@@ -754,9 +754,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 48,
       "sitelinks": 5,
-      "pageviews": 1201
+      "pageviews": 1095
     },
     {
       "wikidata_id": "Q7591055",
@@ -782,7 +782,7 @@
       "avg_visit_minutes": 30,
       "popularity": 87,
       "sitelinks": 9,
-      "pageviews": 12116
+      "pageviews": 11103
     },
     {
       "wikidata_id": "Q7833451",
@@ -806,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 49,
       "sitelinks": 12,
-      "pageviews": 1271
+      "pageviews": 1173
     },
     {
       "wikidata_id": "Q10283722",
@@ -834,7 +834,7 @@
       "avg_visit_minutes": 90,
       "popularity": 5,
       "sitelinks": 1,
-      "pageviews": 118
+      "pageviews": 85
     },
     {
       "wikidata_id": "Q12697616",
@@ -858,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 15,
-      "popularity": 68,
+      "popularity": 70,
       "sitelinks": 5,
-      "pageviews": 4225
+      "pageviews": 4001
     },
     {
       "wikidata_id": "Q12701400",
@@ -884,9 +884,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 36,
+      "popularity": 39,
       "sitelinks": 3,
-      "pageviews": 668
+      "pageviews": 639
     },
     {
       "wikidata_id": "Q15893855",
@@ -910,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 1124
+      "pageviews": 1093
     },
     {
       "wikidata_id": "Q19457660",
@@ -938,7 +938,7 @@
       "avg_visit_minutes": 90,
       "popularity": 55,
       "sitelinks": 7,
-      "pageviews": 1962
+      "pageviews": 1628
     },
     {
       "wikidata_id": "Q19458283",
@@ -962,9 +962,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 30,
+      "popularity": 31,
       "sitelinks": 4,
-      "pageviews": 479
+      "pageviews": 408
     },
     {
       "wikidata_id": "Q19572830",
@@ -988,9 +988,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 7,
-      "pageviews": 534
+      "pageviews": 438
     },
     {
       "wikidata_id": "Q19572835",
@@ -1014,9 +1014,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 36,
+      "popularity": 40,
       "sitelinks": 4,
-      "pageviews": 697
+      "pageviews": 665
     },
     {
       "wikidata_id": "Q19572840",
@@ -1040,9 +1040,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 39,
       "sitelinks": 6,
-      "pageviews": 760
+      "pageviews": 654
     },
     {
       "wikidata_id": "Q19646340",
@@ -1066,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 55,
       "sitelinks": 4,
-      "pageviews": 1844
+      "pageviews": 1655
     },
     {
       "wikidata_id": "Q19646404",
@@ -1092,9 +1092,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 47,
       "sitelinks": 5,
-      "pageviews": 1125
+      "pageviews": 1038
     },
     {
       "wikidata_id": "Q19646417",
@@ -1118,9 +1118,9 @@
       "opening_hours": "Mo-Th 09:00-17:30; Fr-Su 09:00-18:30",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 59,
+      "popularity": 62,
       "sitelinks": 3,
-      "pageviews": 2558
+      "pageviews": 2435
     },
     {
       "wikidata_id": "Q19646423",
@@ -1144,9 +1144,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 43,
       "sitelinks": 2,
-      "pageviews": 767
+      "pageviews": 807
     },
     {
       "wikidata_id": "Q19646453",
@@ -1170,9 +1170,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 28,
+      "popularity": 31,
       "sitelinks": 3,
-      "pageviews": 445
+      "pageviews": 408
     },
     {
       "wikidata_id": "Q20716035",
@@ -1196,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 53,
+      "popularity": 55,
       "sitelinks": 7,
-      "pageviews": 1772
+      "pageviews": 1672
     },
     {
       "wikidata_id": "Q24943576",
@@ -1222,9 +1222,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 764
+      "pageviews": 715
     },
     {
       "wikidata_id": "Q123279284",
@@ -1248,9 +1248,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 52,
       "sitelinks": 1,
-      "pageviews": 1467
+      "pageviews": 1358
+    },
+    {
+      "wikidata_id": "Q123279393",
+      "osm_id": null,
+      "name_en": "Statue of Saint Francis Xavier, Malacca",
+      "name_pt": null,
+      "description_en": "statue in Malaysia",
+      "description_pt": null,
+      "category": "monument",
+      "lat": 2.19273,
+      "lng": 102.24919,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/St._Francis_Xavier_in_Melaka.jpg/960px-St._Francis_Xavier_in_Melaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Irwan Shah Bin Abdullah / https://ehalal.io/muslim-friendly-travel-2024/Malacca",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:St._Francis_Xavier_in_Melaka.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Statue of Saint Francis Xavier, Malacca",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 38,
+      "sitelinks": 1,
+      "pageviews": 596
     },
     {
       "wikidata_id": "Q123964982",
@@ -1274,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 51,
       "sitelinks": 2,
-      "pageviews": 1424
+      "pageviews": 1308
     },
     {
       "wikidata_id": "Q133091321",
@@ -1300,9 +1326,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 972
+      "pageviews": 881
     }
   ]
 }

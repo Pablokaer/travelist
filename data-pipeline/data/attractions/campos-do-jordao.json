@@ -1,7 +1,7 @@
 {
   "city": "campos-do-jordao",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,7 @@
       "avg_visit_minutes": 90,
       "popularity": 5,
       "sitelinks": 3,
-      "pageviews": 127
+      "pageviews": 109
     },
     {
       "wikidata_id": "Q8536456",
@@ -54,7 +54,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 6,
-      "pageviews": 10584
+      "pageviews": 9906
     },
     {
       "wikidata_id": "Q9698230",
@@ -78,9 +78,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 13,
+      "popularity": 14,
       "sitelinks": 1,
-      "pageviews": 181
+      "pageviews": 166
     },
     {
       "wikidata_id": "Q10298267",
@@ -106,7 +106,7 @@
       "avg_visit_minutes": 90,
       "popularity": 55,
       "sitelinks": 3,
-      "pageviews": 1300
+      "pageviews": 1147
     },
     {
       "wikidata_id": "Q10343927",
@@ -132,7 +132,7 @@
       "avg_visit_minutes": 75,
       "popularity": 92,
       "sitelinks": 3,
-      "pageviews": 7419
+      "pageviews": 6743
     },
     {
       "wikidata_id": "Q10344999",
@@ -156,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 39,
       "sitelinks": 3,
-      "pageviews": 591
+      "pageviews": 543
     },
     {
       "wikidata_id": "Q21019917",
@@ -182,9 +182,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 20,
+      "popularity": 18,
       "sitelinks": 1,
-      "pageviews": 252
+      "pageviews": 202
     },
     {
       "wikidata_id": "Q21020175",
@@ -208,9 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 32,
+      "popularity": 31,
       "sitelinks": 1,
-      "pageviews": 450
+      "pageviews": 376
     },
     {
       "wikidata_id": "Q27044278",
@@ -234,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 25,
+      "popularity": 26,
       "sitelinks": 2,
-      "pageviews": 325
+      "pageviews": 299
     },
     {
       "wikidata_id": "Q28220490",
@@ -260,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 9,
+      "popularity": 7,
       "sitelinks": 2,
-      "pageviews": 151
+      "pageviews": 119
     },
     {
       "wikidata_id": "Q28680231",
@@ -286,9 +286,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 84,
+      "popularity": 85,
       "sitelinks": 5,
-      "pageviews": 5090
+      "pageviews": 4849
     }
   ]
 }

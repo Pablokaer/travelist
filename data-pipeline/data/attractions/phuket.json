@@ -1,7 +1,7 @@
 {
   "city": "phuket",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,7 @@
       "avg_visit_minutes": 30,
       "popularity": 33,
       "sitelinks": 7,
-      "pageviews": 8513
+      "pageviews": 7361
     },
     {
       "wikidata_id": "Q630024",
@@ -54,7 +54,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 25,
-      "pageviews": 30691
+      "pageviews": 28883
     },
     {
       "wikidata_id": "Q1548655",
@@ -78,9 +78,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 95,
-      "sitelinks": 16,
-      "pageviews": 27621
+      "popularity": 97,
+      "sitelinks": 17,
+      "pageviews": 26980
+    },
+    {
+      "wikidata_id": "Q2089159",
+      "osm_id": null,
+      "name_en": "Phuket FantaSea",
+      "name_pt": null,
+      "description_en": "theme park in Phuket, Thailand",
+      "description_pt": null,
+      "category": "park",
+      "lat": 7.9558,
+      "lng": 98.2868,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Phuket_FantaSea_%286548117563%29.jpg/960px-Phuket_FantaSea_%286548117563%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Walter Lim from Singapore, Singapore",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Phuket_FantaSea_(6548117563).jpg",
+      "is_unesco": false,
+      "website": "http://www.phuketfantasea.fun/",
+      "wikipedia_en": "Phuket FantaSea",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 45,
+      "popularity": 59,
+      "sitelinks": 5,
+      "pageviews": 12509
     },
     {
       "wikidata_id": "Q6631981",
@@ -130,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 37,
       "sitelinks": 6,
-      "pageviews": 9338
+      "pageviews": 8036
     },
     {
       "wikidata_id": "Q13424403",
@@ -158,7 +184,7 @@
       "avg_visit_minutes": 90,
       "popularity": 5,
       "sitelinks": 3,
-      "pageviews": 4941
+      "pageviews": 4191
     },
     {
       "wikidata_id": "Q13424404",
@@ -182,9 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 53,
       "sitelinks": 8,
-      "pageviews": 12647
+      "pageviews": 11060
     },
     {
       "wikidata_id": "Q14220372",
@@ -210,7 +236,7 @@
       "avg_visit_minutes": 90,
       "popularity": 13,
       "sitelinks": 9,
-      "pageviews": 5804
+      "pageviews": 4924
     },
     {
       "wikidata_id": "Q17063772",
@@ -234,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 42,
       "sitelinks": 2,
-      "pageviews": 9430
+      "pageviews": 8819
     },
     {
       "wikidata_id": "Q21159965",
@@ -261,7 +287,7 @@
       "fee": null,
       "avg_visit_minutes": 90,
       "popularity": 5,
-      "sitelinks": 4,
+      "sitelinks": 5,
       "pageviews": 0
     },
     {
@@ -286,7 +312,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 5,
+      "popularity": 4,
       "sitelinks": 4,
       "pageviews": 0
     },

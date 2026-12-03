@@ -1,7 +1,7 @@
 {
   "city": "bath",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 83,
+      "popularity": 84,
       "sitelinks": 10,
-      "pageviews": 36024
+      "pageviews": 34751
     },
     {
       "wikidata_id": "Q622992",
@@ -52,9 +52,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 76,
+      "popularity": 77,
       "sitelinks": 8,
-      "pageviews": 21251
+      "pageviews": 20390
     },
     {
       "wikidata_id": "Q2450190",
@@ -78,9 +78,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 80,
+      "popularity": 81,
       "sitelinks": 25,
-      "pageviews": 29313
+      "pageviews": 28043
     },
     {
       "wikidata_id": "Q2540426",
@@ -106,7 +106,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 21,
-      "pageviews": 140969
+      "pageviews": 135632
     },
     {
       "wikidata_id": "Q2743722",
@@ -130,9 +130,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 60,
+      "popularity": 61,
       "sitelinks": 6,
-      "pageviews": 5790
+      "pageviews": 5442
     },
     {
       "wikidata_id": "Q3328433",
@@ -156,9 +156,9 @@
       "opening_hours": "Tu-Sa 10:00-17:00; Su 12:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 5,
-      "pageviews": 1127
+      "pageviews": 1046
     },
     {
       "wikidata_id": "Q3369709",
@@ -182,9 +182,9 @@
       "opening_hours": "Feb-Dec Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 55,
       "sitelinks": 8,
-      "pageviews": 3457
+      "pageviews": 3350
     },
     {
       "wikidata_id": "Q4375431",
@@ -208,9 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 40,
       "sitelinks": 3,
-      "pageviews": 1029
+      "pageviews": 962
     },
     {
       "wikidata_id": "Q4729355",
@@ -234,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 34,
       "sitelinks": 2,
-      "pageviews": 602
+      "pageviews": 586
     },
     {
       "wikidata_id": "Q4868883",
@@ -260,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 2,
-      "pageviews": 2539
+      "pageviews": 2390
     },
     {
       "wikidata_id": "Q4868887",
@@ -286,9 +286,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 28,
+      "popularity": 30,
       "sitelinks": 1,
-      "pageviews": 439
+      "pageviews": 428
     },
     {
       "wikidata_id": "Q4868941",
@@ -312,9 +312,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 3,
-      "pageviews": 1312
+      "pageviews": 1234
     },
     {
       "wikidata_id": "Q4868973",
@@ -338,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 55,
+      "popularity": 56,
       "sitelinks": 3,
-      "pageviews": 3736
+      "pageviews": 3719
     },
     {
       "wikidata_id": "Q4868983",
@@ -364,9 +364,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 1,
-      "pageviews": 2290
+      "pageviews": 2127
     },
     {
       "wikidata_id": "Q4878706",
@@ -390,9 +390,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 64,
+      "popularity": 65,
       "sitelinks": 5,
-      "pageviews": 8155
+      "pageviews": 7581
     },
     {
       "wikidata_id": "Q4986599",
@@ -416,9 +416,9 @@
       "opening_hours": "Tu-Fr 14:00-17:00; Sa,Su 10:30-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 1131
+      "pageviews": 1079
     },
     {
       "wikidata_id": "Q5108670",
@@ -442,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 39,
+      "popularity": 40,
       "sitelinks": 2,
-      "pageviews": 1064
+      "pageviews": 949
     },
     {
       "wikidata_id": "Q5116953",
@@ -468,9 +468,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 41,
+      "popularity": 43,
       "sitelinks": 2,
-      "pageviews": 1216
+      "pageviews": 1209
     },
     {
       "wikidata_id": "Q5117679",
@@ -494,9 +494,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 21,
+      "popularity": 26,
       "sitelinks": 3,
-      "pageviews": 262
+      "pageviews": 299
     },
     {
       "wikidata_id": "Q5132072",
@@ -520,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 1963
+      "pageviews": 1822
     },
     {
       "wikidata_id": "Q5193751",
@@ -546,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 31,
+      "popularity": 33,
       "sitelinks": 5,
-      "pageviews": 554
+      "pageviews": 522
     },
     {
       "wikidata_id": "Q5314709",
@@ -572,9 +572,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 22,
+      "popularity": 23,
       "sitelinks": 1,
-      "pageviews": 274
+      "pageviews": 228
     },
     {
       "wikidata_id": "Q5436742",
@@ -593,14 +593,14 @@
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Fashion_Museum_and_Assembly_Rooms_Bath.jpg",
       "is_unesco": false,
       "website": "https://www.fashionmuseum.co.uk",
-      "wikipedia_en": "Fashion Museum, Bath",
+      "wikipedia_en": "Fashion Museum Bath",
       "wikipedia_pt": null,
       "opening_hours": "10:30-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 15,
       "sitelinks": 6,
-      "pageviews": 3131
+      "pageviews": 121
     },
     {
       "wikidata_id": "Q5594977",
@@ -624,13 +624,13 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 73,
+      "popularity": 74,
       "sitelinks": 4,
-      "pageviews": 16745
+      "pageviews": 16389
     },
     {
       "wikidata_id": "Q5615874",
-      "osm_id": null,
+      "osm_id": "way/122519644",
       "name_en": "Guildhall",
       "name_pt": null,
       "description_en": "Grade I listed seat of local government in Bath and North East Somerset, England, UK",
@@ -650,9 +650,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 56,
       "sitelinks": 6,
-      "pageviews": 3767
+      "pageviews": 3557
     },
     {
       "wikidata_id": "Q5878811",
@@ -676,9 +676,9 @@
       "opening_hours": "Mo-Sa 10:00-17:00; Su 11:00-17:00; PH 11:00-17:00; Dec 24-26 off; Jan 1 off",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 5,
-      "pageviews": 8402
+      "pageviews": 8044
     },
     {
       "wikidata_id": "Q6151132",
@@ -702,9 +702,9 @@
       "opening_hours": "Mo-Su 10:00-16:30; Sa 10:00-17:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 62,
+      "popularity": 63,
       "sitelinks": 11,
-      "pageviews": 6484
+      "pageviews": 6446
     },
     {
       "wikidata_id": "Q6665815",
@@ -728,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 37,
       "sitelinks": 2,
-      "pageviews": 789
+      "pageviews": 757
     },
     {
       "wikidata_id": "Q6842179",
@@ -756,7 +756,7 @@
       "avg_visit_minutes": 90,
       "popularity": 68,
       "sitelinks": 4,
-      "pageviews": 10733
+      "pageviews": 9739
     },
     {
       "wikidata_id": "Q6842313",
@@ -780,9 +780,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 2,
-      "pageviews": 552
+      "pageviews": 513
     },
     {
       "wikidata_id": "Q7084669",
@@ -806,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 39,
       "sitelinks": 3,
-      "pageviews": 967
+      "pageviews": 887
     },
     {
       "wikidata_id": "Q7140611",
@@ -832,9 +832,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 34,
       "sitelinks": 3,
-      "pageviews": 623
+      "pageviews": 600
     },
     {
       "wikidata_id": "Q7270509",
@@ -858,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
-      "sitelinks": 6,
-      "pageviews": 3863
+      "popularity": 56,
+      "sitelinks": 7,
+      "pageviews": 3719
     },
     {
       "wikidata_id": "Q7365565",
@@ -884,9 +884,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 35,
+      "popularity": 36,
       "sitelinks": 2,
-      "pageviews": 760
+      "pageviews": 687
     },
     {
       "wikidata_id": "Q7374979",
@@ -910,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 54,
+      "popularity": 56,
       "sitelinks": 4,
-      "pageviews": 3681
+      "pageviews": 3563
     },
     {
       "wikidata_id": "Q7593474",
@@ -936,7 +936,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 35,
       "sitelinks": 3,
       "pageviews": 647
     },
@@ -962,9 +962,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 51,
+      "popularity": 52,
       "sitelinks": 4,
-      "pageviews": 2782
+      "pageviews": 2546
     },
     {
       "wikidata_id": "Q7594276",
@@ -988,9 +988,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 2,
-      "pageviews": 1700
+      "pageviews": 1592
     },
     {
       "wikidata_id": "Q7594705",
@@ -1014,9 +1014,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 26,
+      "popularity": 27,
       "sitelinks": 3,
-      "pageviews": 390
+      "pageviews": 335
     },
     {
       "wikidata_id": "Q7594741",
@@ -1040,9 +1040,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 1427
+      "pageviews": 1294
     },
     {
       "wikidata_id": "Q7594776",
@@ -1066,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 1590
+      "pageviews": 1420
     },
     {
       "wikidata_id": "Q7595470",
@@ -1092,9 +1092,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 2,
-      "pageviews": 737
+      "pageviews": 629
     },
     {
       "wikidata_id": "Q7595587",
@@ -1118,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 3,
-      "pageviews": 956
+      "pageviews": 944
     },
     {
       "wikidata_id": "Q7734910",
@@ -1144,9 +1144,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 3,
-      "pageviews": 3064
+      "pageviews": 2808
     },
     {
       "wikidata_id": "Q7926563",
@@ -1170,9 +1170,9 @@
       "opening_hours": "PH,Tu-Su 10:00-17:00; Mo off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 48,
+      "popularity": 49,
       "sitelinks": 4,
-      "pageviews": 2192
+      "pageviews": 2006
     },
     {
       "wikidata_id": "Q7926596",
@@ -1196,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 43,
       "sitelinks": 2,
-      "pageviews": 1301
+      "pageviews": 1209
     },
     {
       "wikidata_id": "Q12407055",
@@ -1222,9 +1222,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 11,
-      "pageviews": 8832
+      "pageviews": 8499
     },
     {
       "wikidata_id": "Q13550196",
@@ -1248,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 55,
+      "popularity": 56,
       "sitelinks": 4,
-      "pageviews": 3690
+      "pageviews": 3517
     },
     {
       "wikidata_id": "Q15045840",
@@ -1274,9 +1274,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 3,
-      "pageviews": 1361
+      "pageviews": 1270
     },
     {
       "wikidata_id": "Q15210277",
@@ -1300,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 22,
+      "popularity": 23,
       "sitelinks": 4,
-      "pageviews": 264
+      "pageviews": 239
     },
     {
       "wikidata_id": "Q15253657",
@@ -1326,9 +1326,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 25,
+      "popularity": 28,
       "sitelinks": 2,
-      "pageviews": 361
+      "pageviews": 341
     },
     {
       "wikidata_id": "Q15260368",
@@ -1352,9 +1352,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 3,
-      "pageviews": 564
+      "pageviews": 491
     },
     {
       "wikidata_id": "Q15263396",
@@ -1378,9 +1378,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 3,
-      "pageviews": 2933
+      "pageviews": 2859
     },
     {
       "wikidata_id": "Q15713135",
@@ -1404,9 +1404,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 26,
+      "popularity": 28,
       "sitelinks": 2,
-      "pageviews": 372
+      "pageviews": 346
     },
     {
       "wikidata_id": "Q15978892",
@@ -1430,9 +1430,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
+      "popularity": 64,
       "sitelinks": 3,
-      "pageviews": 7353
+      "pageviews": 7094
     },
     {
       "wikidata_id": "Q17531548",
@@ -1456,9 +1456,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 29,
+      "popularity": 31,
       "sitelinks": 2,
-      "pageviews": 480
+      "pageviews": 452
     },
     {
       "wikidata_id": "Q17531984",
@@ -1482,9 +1482,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 2,
-      "pageviews": 2509
+      "pageviews": 2395
     },
     {
       "wikidata_id": "Q17532141",
@@ -1510,7 +1510,7 @@
       "avg_visit_minutes": 20,
       "popularity": 5,
       "sitelinks": 2,
-      "pageviews": 70
+      "pageviews": 53
     },
     {
       "wikidata_id": "Q17532251",
@@ -1536,7 +1536,7 @@
       "avg_visit_minutes": 30,
       "popularity": 30,
       "sitelinks": 3,
-      "pageviews": 524
+      "pageviews": 432
     },
     {
       "wikidata_id": "Q17532741",
@@ -1560,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 22,
+      "popularity": 26,
       "sitelinks": 2,
-      "pageviews": 284
+      "pageviews": 313
     },
     {
       "wikidata_id": "Q18162319",
@@ -1586,9 +1586,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 36,
       "sitelinks": 2,
-      "pageviews": 731
+      "pageviews": 700
     },
     {
       "wikidata_id": "Q21521452",
@@ -1612,9 +1612,9 @@
       "opening_hours": "Mo-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 59,
       "sitelinks": 3,
-      "pageviews": 4827
+      "pageviews": 4718
     },
     {
       "wikidata_id": "Q61946985",
@@ -1632,15 +1632,15 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Bath_parade_gardens.JPG",
       "is_unesco": false,
-      "website": "https://www.bathnes.gov.uk/services/sport-leisure-and-parks/parks-opening-times-and-locations/parade-gardens",
+      "website": "https://www.bathnes.gov.uk/visit-parade-gardens",
       "wikipedia_en": "Parade Gardens",
       "wikipedia_pt": null,
       "opening_hours": "Apr-Oct Mo-Su 10:00-18:00; Nov-Mar Mo-Su 10:00-15:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 48,
+      "popularity": 49,
       "sitelinks": 3,
-      "pageviews": 2188
+      "pageviews": 2059
     },
     {
       "wikidata_id": "Q115241555",
@@ -1664,9 +1664,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 63,
       "sitelinks": 3,
-      "pageviews": 5329
+      "pageviews": 6196
     },
     {
       "wikidata_id": "Q117280477",
@@ -1690,9 +1690,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 1370
+      "pageviews": 1291
     },
     {
       "wikidata_id": "Q135839184",
@@ -1716,9 +1716,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 34,
       "sitelinks": 1,
-      "pageviews": 673
+      "pageviews": 606
     }
   ]
 }

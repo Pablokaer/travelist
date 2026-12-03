@@ -1,7 +1,7 @@
 {
   "city": "kuala-lumpur",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 52,
+      "popularity": 69,
       "sitelinks": 17,
-      "pageviews": 6727
+      "pageviews": 6313
     },
     {
       "wikidata_id": "Q43335",
@@ -52,9 +52,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 72,
+      "popularity": 81,
       "sitelinks": 22,
-      "pageviews": 25956
+      "pageviews": 23306
     },
     {
       "wikidata_id": "Q576601",
@@ -78,9 +78,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 66,
       "sitelinks": 11,
-      "pageviews": 4810
+      "pageviews": 4514
     },
     {
       "wikidata_id": "Q687629",
@@ -105,8 +105,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 100,
-      "sitelinks": 42,
-      "pageviews": 182023
+      "sitelinks": 43,
+      "pageviews": 169339
     },
     {
       "wikidata_id": "Q724745",
@@ -130,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 73,
-      "sitelinks": 14,
-      "pageviews": 29392
+      "popularity": 81,
+      "sitelinks": 15,
+      "pageviews": 23183
     },
     {
       "wikidata_id": "Q917630",
@@ -156,9 +156,9 @@
       "opening_hours": "09:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 70,
       "sitelinks": 25,
-      "pageviews": 7619
+      "pageviews": 6690
     },
     {
       "wikidata_id": "Q1041262",
@@ -182,9 +182,9 @@
       "opening_hours": "Mo-Su 10:00-22:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
-      "sitelinks": 13,
-      "pageviews": 9573
+      "popularity": 72,
+      "sitelinks": 14,
+      "pageviews": 8681
     },
     {
       "wikidata_id": "Q1142942",
@@ -208,9 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 53,
+      "popularity": 70,
       "sitelinks": 15,
-      "pageviews": 7468
+      "pageviews": 6689
     },
     {
       "wikidata_id": "Q1143296",
@@ -234,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 75,
       "sitelinks": 33,
-      "pageviews": 13094
+      "pageviews": 12201
     },
     {
       "wikidata_id": "Q1356818",
@@ -260,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 79,
       "sitelinks": 36,
-      "pageviews": 20834
+      "pageviews": 19153
     },
     {
       "wikidata_id": "Q2474998",
@@ -286,9 +286,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 65,
       "sitelinks": 20,
-      "pageviews": 4660
+      "pageviews": 4203
     },
     {
       "wikidata_id": "Q2494864",
@@ -312,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 70,
       "sitelinks": 6,
-      "pageviews": 7286
+      "pageviews": 6919
     },
     {
       "wikidata_id": "Q2639733",
@@ -338,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 78,
+      "popularity": 87,
       "sitelinks": 11,
-      "pageviews": 41280
+      "pageviews": 40934
     },
     {
       "wikidata_id": "Q2660049",
@@ -364,9 +364,9 @@
       "opening_hours": "09:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 52,
+      "popularity": 69,
       "sitelinks": 19,
-      "pageviews": 6669
+      "pageviews": 6085
     },
     {
       "wikidata_id": "Q2998295",
@@ -390,9 +390,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 63,
+      "popularity": 80,
       "sitelinks": 5,
-      "pageviews": 14822
+      "pageviews": 19334
     },
     {
       "wikidata_id": "Q3015254",
@@ -413,12 +413,12 @@
       "website": null,
       "wikipedia_en": "Royal Malaysian Police Museum",
       "wikipedia_pt": null,
-      "opening_hours": "Tu-Su 10:00-18:00; Fr 12:30-14:30 off \"Friday's prayer\"",
+      "opening_hours": "Tu-Th, Sa-Su 10:00-17:00; Fr 10:00-12:30, 14:30-17:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 32,
-      "sitelinks": 7,
-      "pageviews": 1741
+      "popularity": 56,
+      "sitelinks": 8,
+      "pageviews": 1503
     },
     {
       "wikidata_id": "Q3043065",
@@ -442,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 80,
       "sitelinks": 22,
-      "pageviews": 20830
+      "pageviews": 19663
     },
     {
       "wikidata_id": "Q3294835",
@@ -468,9 +468,9 @@
       "opening_hours": "Mo-Fr 09:00-19:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 62,
       "sitelinks": 7,
-      "pageviews": 3411
+      "pageviews": 3102
     },
     {
       "wikidata_id": "Q3330187",
@@ -494,9 +494,9 @@
       "opening_hours": "Mo-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 64,
       "sitelinks": 21,
-      "pageviews": 4231
+      "pageviews": 3698
     },
     {
       "wikidata_id": "Q3396984",
@@ -520,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 62,
       "sitelinks": 15,
-      "pageviews": 3526
+      "pageviews": 3150
     },
     {
       "wikidata_id": "Q3407638",
@@ -546,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 26,
+      "popularity": 53,
       "sitelinks": 10,
-      "pageviews": 1183
+      "pageviews": 1147
     },
     {
       "wikidata_id": "Q3408450",
@@ -572,9 +572,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 10,
+      "popularity": 42,
       "sitelinks": 9,
-      "pageviews": 381
+      "pageviews": 357
     },
     {
       "wikidata_id": "Q4654181",
@@ -598,9 +598,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 30,
+      "popularity": 55,
       "sitelinks": 3,
-      "pageviews": 1476
+      "pageviews": 1352
     },
     {
       "wikidata_id": "Q4665631",
@@ -624,9 +624,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 15,
+      "popularity": 45,
       "sitelinks": 9,
-      "pageviews": 533
+      "pageviews": 495
     },
     {
       "wikidata_id": "Q4702183",
@@ -650,9 +650,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 8,
+      "popularity": 42,
       "sitelinks": 11,
-      "pageviews": 349
+      "pageviews": 343
     },
     {
       "wikidata_id": "Q4703464",
@@ -676,9 +676,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 6,
+      "popularity": 40,
       "sitelinks": 10,
-      "pageviews": 295
+      "pageviews": 296
     },
     {
       "wikidata_id": "Q4704484",
@@ -702,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 7,
+      "popularity": 39,
       "sitelinks": 7,
-      "pageviews": 323
+      "pageviews": 264
     },
     {
       "wikidata_id": "Q4704867",
@@ -728,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 21,
+      "popularity": 49,
       "sitelinks": 9,
-      "pageviews": 844
+      "pageviews": 754
     },
     {
       "wikidata_id": "Q4748715",
@@ -754,9 +754,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 5,
+      "popularity": 41,
       "sitelinks": 7,
-      "pageviews": 275
+      "pageviews": 306
     },
     {
       "wikidata_id": "Q4845058",
@@ -780,9 +780,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 66,
       "sitelinks": 7,
-      "pageviews": 4756
+      "pageviews": 4426
     },
     {
       "wikidata_id": "Q4984255",
@@ -806,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 63,
       "sitelinks": 4,
-      "pageviews": 3642
+      "pageviews": 3264
     },
     {
       "wikidata_id": "Q4986912",
@@ -832,9 +832,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 61,
       "sitelinks": 3,
-      "pageviews": 2799
+      "pageviews": 2806
     },
     {
       "wikidata_id": "Q5091837",
@@ -858,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 59,
       "sitelinks": 2,
-      "pageviews": 2194
+      "pageviews": 2125
     },
     {
       "wikidata_id": "Q5268050",
@@ -884,9 +884,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 41,
-      "sitelinks": 13,
-      "pageviews": 3326
+      "popularity": 62,
+      "sitelinks": 14,
+      "pageviews": 3071
     },
     {
       "wikidata_id": "Q5552448",
@@ -910,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 67,
       "sitelinks": 11,
-      "pageviews": 5627
+      "pageviews": 5243
     },
     {
       "wikidata_id": "Q6332465",
@@ -936,35 +936,9 @@
       "opening_hours": "07:00-22:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 58,
-      "sitelinks": 11,
-      "pageviews": 10430
-    },
-    {
-      "wikidata_id": "Q6393909",
-      "osm_id": null,
-      "name_en": "Kerinchi Pylon",
-      "name_pt": null,
-      "description_en": "transmission tower in Kerinchi, Kuala Lumpur, Malaysia",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 3.1169,
-      "lng": 101.664,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Kerinchi_Pylon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_author": "Cmglee",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kerinchi_Pylon.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Kerinchi Pylon",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 33,
-      "sitelinks": 2,
-      "pageviews": 1848
+      "popularity": 73,
+      "sitelinks": 12,
+      "pageviews": 9695
     },
     {
       "wikidata_id": "Q6440990",
@@ -988,9 +962,9 @@
       "opening_hours": "09:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 36,
+      "popularity": 59,
       "sitelinks": 7,
-      "pageviews": 2275
+      "pageviews": 2103
     },
     {
       "wikidata_id": "Q6679799",
@@ -1014,9 +988,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 82,
-      "sitelinks": 14,
-      "pageviews": 52348
+      "popularity": 88,
+      "sitelinks": 15,
+      "pageviews": 47798
     },
     {
       "wikidata_id": "Q6738654",
@@ -1040,9 +1014,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 71,
       "sitelinks": 5,
-      "pageviews": 7955
+      "pageviews": 8105
     },
     {
       "wikidata_id": "Q6796899",
@@ -1066,9 +1040,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 23,
+      "popularity": 51,
       "sitelinks": 4,
-      "pageviews": 950
+      "pageviews": 911
     },
     {
       "wikidata_id": "Q6973386",
@@ -1092,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 29,
+      "popularity": 55,
       "sitelinks": 6,
-      "pageviews": 1451
+      "pageviews": 1360
     },
     {
       "wikidata_id": "Q7261706",
@@ -1118,9 +1092,9 @@
       "opening_hours": "09:00-17:00; Fr off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 68,
       "sitelinks": 4,
-      "pageviews": 6789
+      "pageviews": 5744
     },
     {
       "wikidata_id": "Q7334402",
@@ -1144,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 17,
+      "popularity": 46,
       "sitelinks": 4,
-      "pageviews": 638
+      "pageviews": 551
     },
     {
       "wikidata_id": "Q7393569",
@@ -1170,9 +1144,9 @@
       "opening_hours": "Mo-Th 09:00-13:00,14:00-17:00; Fr 09:00-12:15,14:45-17:00; Sa,Su,PH off",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 15,
+      "popularity": 45,
       "sitelinks": 8,
-      "pageviews": 531
+      "pageviews": 466
     },
     {
       "wikidata_id": "Q7393613",
@@ -1196,9 +1170,9 @@
       "opening_hours": "Mo-Su 9:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 25,
+      "popularity": 52,
       "sitelinks": 8,
-      "pageviews": 1102
+      "pageviews": 1037
     },
     {
       "wikidata_id": "Q7399970",
@@ -1222,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 8,
+      "popularity": 39,
       "sitelinks": 8,
-      "pageviews": 327
+      "pageviews": 255
     },
     {
       "wikidata_id": "Q7408028",
@@ -1248,9 +1222,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 61,
       "sitelinks": 3,
-      "pageviews": 2831
+      "pageviews": 2627
     },
     {
       "wikidata_id": "Q7586152",
@@ -1269,14 +1243,14 @@
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Gopuram_-_Sri_Maha_Mariamman_Koyil_KL_-_2022-05.jpg",
       "is_unesco": false,
       "website": "https://www.kuala-lumpur.ws/attractions/sri-mahamariamman-temple.htm",
-      "wikipedia_en": "Sri MahaMariamman Temple, Kuala Lumpur",
+      "wikipedia_en": "Sri Maha Mariamman Temple, Kuala Lumpur",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 46,
       "sitelinks": 10,
-      "pageviews": 7683
+      "pageviews": 564
     },
     {
       "wikidata_id": "Q7586271",
@@ -1300,9 +1274,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 29,
+      "popularity": 54,
       "sitelinks": 4,
-      "pageviews": 1420
+      "pageviews": 1317
     },
     {
       "wikidata_id": "Q7588006",
@@ -1326,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 27,
+      "popularity": 53,
       "sitelinks": 4,
-      "pageviews": 1277
+      "pageviews": 1124
     },
     {
       "wikidata_id": "Q7852754",
@@ -1352,9 +1326,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 13,
+      "popularity": 46,
       "sitelinks": 8,
-      "pageviews": 488
+      "pageviews": 526
     },
     {
       "wikidata_id": "Q7972928",
@@ -1378,9 +1352,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 67,
       "sitelinks": 4,
-      "pageviews": 5630
+      "pageviews": 5099
     },
     {
       "wikidata_id": "Q8050516",
@@ -1399,14 +1373,14 @@
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Masjid-Al-Bukhary-03.jpg",
       "is_unesco": false,
       "website": "https://m.facebook.com/pages/Masjid-Al-bukharyMasjid-Al-bukhary-Jalan-Hang-Tuah/202469383103520",
-      "wikipedia_en": "Al-Bukhari Foundation Mosque",
+      "wikipedia_en": "Albukhary Mosque (Kuala Lumpur)",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
-      "sitelinks": 9,
-      "pageviews": 1679
+      "popularity": 5,
+      "sitelinks": 10,
+      "pageviews": 7
     },
     {
       "wikidata_id": "Q12061078",
@@ -1430,9 +1404,9 @@
       "opening_hours": "07:00-20:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 60,
+      "popularity": 74,
       "sitelinks": 12,
-      "pageviews": 11891
+      "pageviews": 10967
     },
     {
       "wikidata_id": "Q12697599",
@@ -1456,9 +1430,9 @@
       "opening_hours": "Tu-Fr 09:00-17:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 25,
+      "popularity": 52,
       "sitelinks": 7,
-      "pageviews": 1106
+      "pageviews": 1039
     },
     {
       "wikidata_id": "Q13161247",
@@ -1482,9 +1456,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 63,
       "sitelinks": 5,
-      "pageviews": 3535
+      "pageviews": 3246
     },
     {
       "wikidata_id": "Q13528917",
@@ -1508,9 +1482,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 25,
+      "popularity": 52,
       "sitelinks": 2,
-      "pageviews": 1115
+      "pageviews": 1018
     },
     {
       "wikidata_id": "Q16876881",
@@ -1534,9 +1508,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 7,
+      "popularity": 39,
       "sitelinks": 7,
-      "pageviews": 312
+      "pageviews": 268
     },
     {
       "wikidata_id": "Q17005328",
@@ -1560,9 +1534,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 9,
+      "popularity": 41,
       "sitelinks": 9,
-      "pageviews": 351
+      "pageviews": 314
     },
     {
       "wikidata_id": "Q17006400",
@@ -1586,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 62,
       "sitelinks": 6,
-      "pageviews": 3283
+      "pageviews": 2995
     },
     {
       "wikidata_id": "Q18394769",
@@ -1612,9 +1586,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 19,
+      "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 714
+      "pageviews": 678
     },
     {
       "wikidata_id": "Q19117247",
@@ -1638,9 +1612,9 @@
       "opening_hours": "09:00-17:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 62,
       "sitelinks": 7,
-      "pageviews": 2994
+      "pageviews": 2847
     },
     {
       "wikidata_id": "Q20457989",
@@ -1664,9 +1638,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 36,
+      "popularity": 58,
       "sitelinks": 5,
-      "pageviews": 2230
+      "pageviews": 1860
     },
     {
       "wikidata_id": "Q20460422",
@@ -1690,9 +1664,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 15,
+      "popularity": 45,
       "sitelinks": 6,
-      "pageviews": 532
+      "pageviews": 490
     },
     {
       "wikidata_id": "Q27473082",
@@ -1716,9 +1690,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 19,
+      "popularity": 48,
       "sitelinks": 5,
-      "pageviews": 724
+      "pageviews": 652
     },
     {
       "wikidata_id": "Q27962665",
@@ -1742,9 +1716,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 14,
+      "popularity": 45,
       "sitelinks": 10,
-      "pageviews": 505
+      "pageviews": 502
     },
     {
       "wikidata_id": "Q66041057",
@@ -1768,9 +1742,9 @@
       "opening_hours": "09:00-18:30; Tu off",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 29,
+      "popularity": 54,
       "sitelinks": 3,
-      "pageviews": 1395
+      "pageviews": 1244
     },
     {
       "wikidata_id": "Q85513950",
@@ -1794,9 +1768,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 73,
       "sitelinks": 6,
-      "pageviews": 10252
+      "pageviews": 9510
     },
     {
       "wikidata_id": "Q106179173",
@@ -1820,9 +1794,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 65,
       "sitelinks": 5,
-      "pageviews": 4144
+      "pageviews": 4173
     },
     {
       "wikidata_id": "Q109345562",
@@ -1841,14 +1815,40 @@
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Medan_Pasar_(2022-05).jpg",
       "is_unesco": false,
       "website": null,
-      "wikipedia_en": "Medan Pasar",
+      "wikipedia_en": "Market Square, Kuala Lumpur",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 10,
+      "popularity": 26,
       "sitelinks": 2,
-      "pageviews": 385
+      "pageviews": 67
+    },
+    {
+      "wikidata_id": "Q113641403",
+      "osm_id": null,
+      "name_en": "Permaisuri Lake Gardens",
+      "name_pt": null,
+      "description_en": "Garden in Bandar Sri Permaisuri, Kuala Lumpur, Malaysia",
+      "description_pt": null,
+      "category": "park",
+      "lat": 3.096,
+      "lng": 101.7197,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Permaisuri Lake Gardens",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 45,
+      "popularity": 52,
+      "sitelinks": 2,
+      "pageviews": 1061
     },
     {
       "wikidata_id": "Q123197508",
@@ -1872,9 +1872,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 7,
+      "popularity": 41,
       "sitelinks": 2,
-      "pageviews": 305
+      "pageviews": 317
     },
     {
       "wikidata_id": "Q123451916",
@@ -1898,9 +1898,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 23,
+      "popularity": 51,
       "sitelinks": 2,
-      "pageviews": 910
+      "pageviews": 900
     },
     {
       "wikidata_id": "Q123604498",
@@ -1924,9 +1924,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 25,
+      "popularity": 52,
       "sitelinks": 3,
-      "pageviews": 1106
+      "pageviews": 1006
     },
     {
       "wikidata_id": "Q123609393",
@@ -1938,11 +1938,11 @@
       "category": "church",
       "lat": 3.13665,
       "lng": 101.69299,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Church_of_the_Holy_Rosary%2C_Kuala_Lumpur.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_author": "C411978",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Tampak_Depan_Church_of_the_Holy_Rosary_KL_%282026%29_07.jpg/960px-Tampak_Depan_Church_of_the_Holy_Rosary_KL_%282026%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Medelam",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Rosary,_Kuala_Lumpur.png",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Tampak_Depan_Church_of_the_Holy_Rosary_KL_(2026)_07.jpg",
       "is_unesco": false,
       "website": "http://www.hrckl.com/",
       "wikipedia_en": "Church of the Holy Rosary, Kuala Lumpur",
@@ -1950,9 +1950,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 58,
       "sitelinks": 3,
-      "pageviews": 2066
+      "pageviews": 1985
     },
     {
       "wikidata_id": "Q125457863",
@@ -1976,9 +1976,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 29,
+      "popularity": 54,
       "sitelinks": 2,
-      "pageviews": 1381
+      "pageviews": 1261
     },
     {
       "wikidata_id": "Q125480798",
@@ -2002,9 +2002,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 8,
+      "popularity": 41,
       "sitelinks": 1,
-      "pageviews": 344
+      "pageviews": 316
     }
   ]
 }

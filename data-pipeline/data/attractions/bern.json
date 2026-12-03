@@ -1,7 +1,7 @@
 {
   "city": "bern",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,7 @@
       "avg_visit_minutes": 20,
       "popularity": 94,
       "sitelinks": 28,
-      "pageviews": 23437
+      "pageviews": 24104
     },
     {
       "wikidata_id": "Q30933",
@@ -52,9 +52,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 51,
       "sitelinks": 9,
-      "pageviews": 2087
+      "pageviews": 1909
     },
     {
       "wikidata_id": "Q191189",
@@ -76,11 +76,11 @@
       "wikipedia_en": "Zentrum Paul Klee",
       "wikipedia_pt": null,
       "opening_hours": "Tu-Su 10:00-17:00; Mo closed",
-      "fee": null,
+      "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 80,
+      "popularity": 74,
       "sitelinks": 15,
-      "pageviews": 7845
+      "pageviews": 7398
     },
     {
       "wikidata_id": "Q194622",
@@ -104,9 +104,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 69,
+      "popularity": 60,
       "sitelinks": 21,
-      "pageviews": 3504
+      "pageviews": 3221
     },
     {
       "wikidata_id": "Q246105",
@@ -130,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 95,
+      "popularity": 93,
       "sitelinks": 25,
-      "pageviews": 24978
+      "pageviews": 23420
     },
     {
       "wikidata_id": "Q247322",
@@ -156,9 +156,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 47,
       "sitelinks": 7,
-      "pageviews": 1616
+      "pageviews": 1437
+    },
+    {
+      "wikidata_id": "Q360492",
+      "osm_id": "node/31517556",
+      "name_en": "Gurten",
+      "name_pt": "Gurten",
+      "description_en": "mountain in the Canton of Bern, Switzerland",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 46.9172,
+      "lng": 7.44361,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Gurten_Berg.JPG/960px-Gurten_Berg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Adrian Michael",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Gurten_Berg.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Gurten (mountain)",
+      "wikipedia_pt": "Gurten",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 55,
+      "sitelinks": 13,
+      "pageviews": 2362
     },
     {
       "wikidata_id": "Q390003",
@@ -182,9 +208,9 @@
       "opening_hours": "Feb-Dec Mo-Sa 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 77,
+      "popularity": 70,
       "sitelinks": 11,
-      "pageviews": 6394
+      "pageviews": 5952
     },
     {
       "wikidata_id": "Q436771",
@@ -234,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 35,
+      "popularity": 20,
       "sitelinks": 4,
-      "pageviews": 279
+      "pageviews": 298
     },
     {
       "wikidata_id": "Q452375",
@@ -260,9 +286,9 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 39,
       "sitelinks": 10,
-      "pageviews": 970
+      "pageviews": 906
     },
     {
       "wikidata_id": "Q458115",
@@ -286,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 45,
       "sitelinks": 8,
-      "pageviews": 1487
+      "pageviews": 1280
     },
     {
       "wikidata_id": "Q559126",
@@ -312,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 35,
       "sitelinks": 9,
-      "pageviews": 843
+      "pageviews": 709
     },
     {
       "wikidata_id": "Q606476",
@@ -364,9 +390,9 @@
       "opening_hours": "Mo off; Tu-Fr 11:00-18:00; Sa-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 41,
       "sitelinks": 12,
-      "pageviews": 1133
+      "pageviews": 1006
     },
     {
       "wikidata_id": "Q665373",
@@ -390,9 +416,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 43,
       "sitelinks": 8,
-      "pageviews": 1240
+      "pageviews": 1141
     },
     {
       "wikidata_id": "Q665800",
@@ -417,8 +443,8 @@
       "fee": "no",
       "avg_visit_minutes": 20,
       "popularity": 100,
-      "sitelinks": 11,
-      "pageviews": 36083
+      "sitelinks": 12,
+      "pageviews": 34784
     },
     {
       "wikidata_id": "Q670058",
@@ -442,9 +468,9 @@
       "opening_hours": "Tu-Su 10:00-17:00; Mo off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 68,
+      "popularity": 58,
       "sitelinks": 14,
-      "pageviews": 3122
+      "pageviews": 2883
     },
     {
       "wikidata_id": "Q675617",
@@ -468,9 +494,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 34,
       "sitelinks": 10,
-      "pageviews": 1005
+      "pageviews": 672
     },
     {
       "wikidata_id": "Q678445",
@@ -494,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 35,
       "sitelinks": 8,
-      "pageviews": 810
+      "pageviews": 724
     },
     {
       "wikidata_id": "Q681911",
@@ -520,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 17,
       "sitelinks": 4,
-      "pageviews": 310
+      "pageviews": 252
     },
     {
       "wikidata_id": "Q683361",
@@ -546,9 +572,9 @@
       "opening_hours": "Mar-Oct: 08:30-19:00; Nov-Feb: 09:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 41,
       "sitelinks": 5,
-      "pageviews": 1151
+      "pageviews": 1050
     },
     {
       "wikidata_id": "Q684054",
@@ -572,9 +598,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 60,
+      "popularity": 49,
       "sitelinks": 10,
-      "pageviews": 1794
+      "pageviews": 1678
     },
     {
       "wikidata_id": "Q685445",
@@ -598,9 +624,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 27,
       "sitelinks": 7,
-      "pageviews": 662
+      "pageviews": 459
     },
     {
       "wikidata_id": "Q686056",
@@ -624,9 +650,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 70,
+      "popularity": 62,
       "sitelinks": 10,
-      "pageviews": 3693
+      "pageviews": 3578
     },
     {
       "wikidata_id": "Q686102",
@@ -650,9 +676,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 45,
       "sitelinks": 8,
-      "pageviews": 1539
+      "pageviews": 1321
+    },
+    {
+      "wikidata_id": "Q687973",
+      "osm_id": "node/2194901120",
+      "name_en": "Old City of Bern",
+      "name_pt": "Cidade Antiga de Berna",
+      "description_en": "old town of Bern, Switzerland and UNESCO World Heritage Site",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 46.9480556,
+      "lng": 7.4502778,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Bern_luftaufnahme-2num.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "de:Benutzer:Amstuzmarco",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Bern_luftaufnahme-2num.jpg",
+      "is_unesco": true,
+      "website": "https://weltkulturerbebern.ch",
+      "wikipedia_en": "Old City (Bern)",
+      "wikipedia_pt": "Cidade Antiga de Berna",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 82,
+      "sitelinks": 26,
+      "pageviews": 11960
     },
     {
       "wikidata_id": "Q688315",
@@ -676,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 87,
+      "popularity": 84,
       "sitelinks": 21,
-      "pageviews": 14005
+      "pageviews": 13027
     },
     {
       "wikidata_id": "Q692277",
@@ -702,9 +754,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 29,
       "sitelinks": 4,
-      "pageviews": 542
+      "pageviews": 521
     },
     {
       "wikidata_id": "Q869926",
@@ -728,9 +780,9 @@
       "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-14:00; Su off; PH off",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 61,
+      "popularity": 50,
       "sitelinks": 11,
-      "pageviews": 1857
+      "pageviews": 1752
     },
     {
       "wikidata_id": "Q894639",
@@ -754,9 +806,9 @@
       "opening_hours": "Oct-Feb Mo-Su,PH 08:00-17:00; Mar-Sep Mo-Su,PH 08:00-17:30",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 35,
+      "popularity": 17,
       "sitelinks": 6,
-      "pageviews": 272
+      "pageviews": 246
     },
     {
       "wikidata_id": "Q908034",
@@ -806,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 23,
       "sitelinks": 3,
-      "pageviews": 414
+      "pageviews": 358
     },
     {
       "wikidata_id": "Q1013356",
@@ -858,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 35,
       "sitelinks": 4,
-      "pageviews": 770
+      "pageviews": 707
     },
     {
       "wikidata_id": "Q1019354",
@@ -884,9 +936,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 54,
+      "popularity": 42,
       "sitelinks": 3,
-      "pageviews": 1166
+      "pageviews": 1102
     },
     {
       "wikidata_id": "Q1158062",
@@ -962,9 +1014,9 @@
       "opening_hours": "Mo 14:00-17:00; Tu, Th-Fr 09:00-17:00; We 09:00-18:00; Sa-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 57,
-      "sitelinks": 8,
-      "pageviews": 1413
+      "popularity": 45,
+      "sitelinks": 9,
+      "pageviews": 1317
     },
     {
       "wikidata_id": "Q1341754",
@@ -1014,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 52,
+      "popularity": 41,
       "sitelinks": 6,
-      "pageviews": 979
+      "pageviews": 1045
     },
     {
       "wikidata_id": "Q1404187",
@@ -1068,7 +1120,7 @@
       "avg_visit_minutes": 20,
       "popularity": 5,
       "sitelinks": 5,
-      "pageviews": 28
+      "pageviews": 121
     },
     {
       "wikidata_id": "Q1450580",
@@ -1144,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 23,
       "sitelinks": 4,
-      "pageviews": 410
+      "pageviews": 360
     },
     {
       "wikidata_id": "Q1570866",
@@ -1196,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 62,
+      "popularity": 52,
       "sitelinks": 9,
-      "pageviews": 2112
+      "pageviews": 1956
     },
     {
       "wikidata_id": "Q1595348",
@@ -1222,9 +1274,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 58,
+      "popularity": 46,
       "sitelinks": 9,
-      "pageviews": 1475
+      "pageviews": 1421
     },
     {
       "wikidata_id": "Q1624957",
@@ -1248,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 26,
       "sitelinks": 3,
-      "pageviews": 486
+      "pageviews": 422
     },
     {
       "wikidata_id": "Q1654958",
@@ -1274,14 +1326,14 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 29,
       "sitelinks": 3,
-      "pageviews": 593
+      "pageviews": 496
     },
     {
       "wikidata_id": "Q1656910",
       "osm_id": "way/51954302",
-      "name_en": "Museo del Tranvía",
+      "name_en": "Tram-Museum Bern",
       "name_pt": null,
       "description_en": "museum in Switzerland",
       "description_pt": null,
@@ -1326,9 +1378,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 32,
       "sitelinks": 5,
-      "pageviews": 615
+      "pageviews": 598
     },
     {
       "wikidata_id": "Q1743111",
@@ -1430,9 +1482,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 25,
       "sitelinks": 4,
-      "pageviews": 434
+      "pageviews": 409
+    },
+    {
+      "wikidata_id": "Q1890626",
+      "osm_id": "node/791483378",
+      "name_en": "Mannenberg",
+      "name_pt": null,
+      "description_en": "mountain in Ittigen in the canton of Bern, Switzerland",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 46.984,
+      "lng": 7.48422,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mannenberg_SO_Getreidefeld.jpg/960px-Mannenberg_SO_Getreidefeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Ginkgo2g",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Mannenberg_SO_Getreidefeld.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q1944096",
@@ -1482,9 +1560,9 @@
       "opening_hours": "Mo off; Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 26,
       "sitelinks": 4,
-      "pageviews": 365
+      "pageviews": 426
     },
     {
       "wikidata_id": "Q2006078",
@@ -1508,9 +1586,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 66,
+      "popularity": 57,
       "sitelinks": 4,
-      "pageviews": 2858
+      "pageviews": 2694
     },
     {
       "wikidata_id": "Q2064298",
@@ -1534,9 +1612,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 30,
       "sitelinks": 6,
-      "pageviews": 551
+      "pageviews": 543
     },
     {
       "wikidata_id": "Q2083493",
@@ -1560,9 +1638,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 705
+      "pageviews": 694
     },
     {
       "wikidata_id": "Q2132400",
@@ -1586,9 +1664,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 42,
       "sitelinks": 6,
-      "pageviews": 1144
+      "pageviews": 1099
     },
     {
       "wikidata_id": "Q2167108",
@@ -1638,9 +1716,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 999
+      "pageviews": 957
     },
     {
       "wikidata_id": "Q2323496",
@@ -1664,9 +1742,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 27,
       "sitelinks": 4,
-      "pageviews": 683
+      "pageviews": 436
     },
     {
       "wikidata_id": "Q2374965",
@@ -1684,7 +1762,7 @@
       "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Synagoge_von_bern.JPG",
       "is_unesco": false,
-      "website": "https://www.jgb.ch/synagogenf%C3%BChrungen",
+      "website": "https://www.jgb.ch",
       "wikipedia_en": null,
       "wikipedia_pt": null,
       "opening_hours": null,
@@ -1716,9 +1794,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 25,
       "sitelinks": 5,
-      "pageviews": 483
+      "pageviews": 409
     },
     {
       "wikidata_id": "Q4842697",
@@ -1742,9 +1820,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 32,
       "sitelinks": 3,
-      "pageviews": 769
+      "pageviews": 610
+    },
+    {
+      "wikidata_id": "Q5347747",
+      "osm_id": null,
+      "name_en": "Egelsee",
+      "name_pt": "Lago Egelsee",
+      "description_en": "little lake in the city of Bern, Switzerland",
+      "description_pt": "Berna",
+      "category": "nature",
+      "lat": 46.94447,
+      "lng": 7.46487,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Der_idyllische_Egelsee_ist_bedroht.jpg/960px-Der_idyllische_Egelsee_ist_bedroht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Y. Prieur",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Der_idyllische_Egelsee_ist_bedroht.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Egelsee (Bern)",
+      "wikipedia_pt": "Lago Egelsee (Berna)",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 44,
+      "sitelinks": 5,
+      "pageviews": 1260
     },
     {
       "wikidata_id": "Q6432432",
@@ -1768,9 +1872,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 37,
       "sitelinks": 6,
-      "pageviews": 904
+      "pageviews": 837
     },
     {
       "wikidata_id": "Q6950566",
@@ -1794,9 +1898,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 39,
       "sitelinks": 6,
-      "pageviews": 954
+      "pageviews": 903
     },
     {
       "wikidata_id": "Q7813432",
@@ -1820,9 +1924,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 13,
       "sitelinks": 1,
-      "pageviews": 216
+      "pageviews": 192
     },
     {
       "wikidata_id": "Q27479802",

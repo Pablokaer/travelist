@@ -1,7 +1,7 @@
 {
   "city": "casablanca",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,33 @@
       "avg_visit_minutes": 20,
       "popularity": 100,
       "sitelinks": 54,
-      "pageviews": 109078
+      "pageviews": 100846
+    },
+    {
+      "wikidata_id": "Q400337",
+      "osm_id": null,
+      "name_en": "Ahl al Oughlam",
+      "name_pt": null,
+      "description_en": "Archaeological and palaeontological site in Morocco",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 33.568211,
+      "lng": -7.511869,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Ahl al Oughlam",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 49,
+      "sitelinks": 7,
+      "pageviews": 1155
     },
     {
       "wikidata_id": "Q593909",
@@ -52,9 +78,9 @@
       "opening_hours": "Mo-Th 10:00-17:00; Fr 10:00-15:00; Su 11:00-16:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 56,
       "sitelinks": 15,
-      "pageviews": 2149
+      "pageviews": 2209
     },
     {
       "wikidata_id": "Q2415827",
@@ -78,9 +104,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 78,
+      "popularity": 79,
       "sitelinks": 15,
-      "pageviews": 16971
+      "pageviews": 16106
     },
     {
       "wikidata_id": "Q2942285",
@@ -106,7 +132,7 @@
       "avg_visit_minutes": 30,
       "popularity": 63,
       "sitelinks": 10,
-      "pageviews": 4562
+      "pageviews": 4112
     },
     {
       "wikidata_id": "Q3329029",
@@ -130,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 5,
-      "pageviews": 1458
+      "pageviews": 1417
     },
     {
       "wikidata_id": "Q3593609",
@@ -182,35 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 3,
-      "pageviews": 1419
-    },
-    {
-      "wikidata_id": "Q5940359",
-      "osm_id": null,
-      "name_en": "Qasr al-'Ashiq",
-      "name_pt": null,
-      "description_en": "Wikimedia list article",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 33.5883056,
-      "lng": -7.6113889,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D9%82_%D9%85%D8%AF%D9%8A%D9%86%D9%87_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1.jpg/960px-%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D9%82_%D9%85%D8%AF%D9%8A%D9%86%D9%87_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Tariqz321",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D9%82_%D9%85%D8%AF%D9%8A%D9%86%D9%87_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Qasr al-'Ashiq",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 62,
-      "sitelinks": 7,
-      "pageviews": 4189
+      "pageviews": 1360
     },
     {
       "wikidata_id": "Q6865798",
@@ -236,7 +236,7 @@
       "avg_visit_minutes": 20,
       "popularity": 5,
       "sitelinks": 6,
-      "pageviews": 31
+      "pageviews": 26
     },
     {
       "wikidata_id": "Q7698452",
@@ -260,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
+      "popularity": 64,
       "sitelinks": 8,
-      "pageviews": 4499
+      "pageviews": 4248
     },
     {
       "wikidata_id": "Q28221791",
@@ -288,7 +288,7 @@
       "avg_visit_minutes": 20,
       "popularity": 54,
       "sitelinks": 7,
-      "pageviews": 2018
+      "pageviews": 1806
     },
     {
       "wikidata_id": "Q42342878",
@@ -314,7 +314,7 @@
       "avg_visit_minutes": 30,
       "popularity": 56,
       "sitelinks": 5,
-      "pageviews": 2530
+      "pageviews": 2128
     },
     {
       "wikidata_id": "Q52166753",
@@ -338,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 66,
+      "popularity": 67,
       "sitelinks": 4,
-      "pageviews": 6031
+      "pageviews": 5729
     },
     {
       "wikidata_id": "Q52805289",
@@ -392,7 +392,7 @@
       "avg_visit_minutes": 20,
       "popularity": 69,
       "sitelinks": 7,
-      "pageviews": 7320
+      "pageviews": 6780
     },
     {
       "wikidata_id": "Q59191645",
@@ -418,7 +418,7 @@
       "avg_visit_minutes": 20,
       "popularity": 66,
       "sitelinks": 4,
-      "pageviews": 5806
+      "pageviews": 5148
     },
     {
       "wikidata_id": "Q60572928",
@@ -442,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 11,
-      "pageviews": 1102
+      "pageviews": 1092
     },
     {
       "wikidata_id": "Q60576667",
@@ -470,7 +470,7 @@
       "avg_visit_minutes": 20,
       "popularity": 52,
       "sitelinks": 8,
-      "pageviews": 1751
+      "pageviews": 1601
     },
     {
       "wikidata_id": "Q60853505",
@@ -522,7 +522,7 @@
       "avg_visit_minutes": 90,
       "popularity": 41,
       "sitelinks": 3,
-      "pageviews": 693
+      "pageviews": 577
     },
     {
       "wikidata_id": "Q94462710",
@@ -546,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 10,
-      "pageviews": 790
+      "pageviews": 779
     },
     {
       "wikidata_id": "Q106201378",
@@ -572,9 +572,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 42,
       "sitelinks": 6,
-      "pageviews": 646
+      "pageviews": 654
     },
     {
       "wikidata_id": "Q111915727",
@@ -600,7 +600,33 @@
       "avg_visit_minutes": 20,
       "popularity": 46,
       "sitelinks": 4,
-      "pageviews": 1024
+      "pageviews": 921
+    },
+    {
+      "wikidata_id": "Q116290635",
+      "osm_id": null,
+      "name_en": "Royal Palace of Casablanca",
+      "name_pt": null,
+      "description_en": "residence of the King of Morocco",
+      "description_pt": null,
+      "category": "palace",
+      "lat": 33.5804,
+      "lng": -7.6055,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Casablanca_MohammedVI_Palace.jpg/960px-Casablanca_MohammedVI_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "U.S. Department of State",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Casablanca_MohammedVI_Palace.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Royal Palace of Casablanca",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 75,
+      "popularity": 72,
+      "sitelinks": 5,
+      "pageviews": 8503
     },
     {
       "wikidata_id": "Q117012077",
@@ -624,9 +650,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 47,
       "sitelinks": 9,
-      "pageviews": 937
+      "pageviews": 965
     },
     {
       "wikidata_id": "Q117188267",
@@ -650,9 +676,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 43,
       "sitelinks": 11,
-      "pageviews": 878
+      "pageviews": 731
     }
   ]
 }

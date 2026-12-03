@@ -1,7 +1,7 @@
 {
   "city": "jericoacoara",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,7 @@
       "avg_visit_minutes": 90,
       "popularity": 5,
       "sitelinks": 1,
-      "pageviews": 26
+      "pageviews": 13
     },
     {
       "wikidata_id": "Q10345241",
@@ -38,7 +38,7 @@
       "description_en": "national park of Brazil",
       "description_pt": "unidade de conservação da natureza pertencente ao governo federal brasileiro",
       "category": "nature",
-      "lat": -2.8,
+      "lat": -2.8166667,
       "lng": -40.5,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pedra_furada.jpg/960px-Pedra_furada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "Sombriks",
@@ -52,9 +52,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 79,
+      "popularity": 80,
       "sitelinks": 9,
-      "pageviews": 3955
+      "pageviews": 3604
     },
     {
       "wikidata_id": "Q10352789",
@@ -78,9 +78,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 38,
       "sitelinks": 1,
-      "pageviews": 188
+      "pageviews": 157
     },
     {
       "wikidata_id": "Q10352810",
@@ -106,7 +106,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 5,
-      "pageviews": 17154
+      "pageviews": 15459
     },
     {
       "wikidata_id": "Q10391378",
@@ -130,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 74,
+      "popularity": 76,
       "sitelinks": 1,
-      "pageviews": 2907
+      "pageviews": 2577
     },
     {
       "wikidata_id": "Q22027944",

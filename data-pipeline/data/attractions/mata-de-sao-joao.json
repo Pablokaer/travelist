@@ -1,7 +1,7 @@
 {
   "city": "mata-de-sao-joao",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 3,
-      "pageviews": 13423
+      "pageviews": 12150
     },
     {
       "wikidata_id": "Q22066765",
@@ -54,7 +54,7 @@
       "avg_visit_minutes": 90,
       "popularity": 5,
       "sitelinks": 3,
-      "pageviews": 1236
+      "pageviews": 1128
     }
   ]
 }

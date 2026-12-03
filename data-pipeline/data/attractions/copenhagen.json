@@ -1,7 +1,7 @@
 {
   "city": "copenhagen",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": "Mo-Su 11:00-15:30",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 81,
+      "popularity": 80,
       "sitelinks": 23,
-      "pageviews": 25182
+      "pageviews": 23138
     },
     {
       "wikidata_id": "Q31828",
@@ -54,7 +54,7 @@
       "avg_visit_minutes": 45,
       "popularity": 63,
       "sitelinks": 12,
-      "pageviews": 5691
+      "pageviews": 5243
     },
     {
       "wikidata_id": "Q110289",
@@ -80,7 +80,7 @@
       "avg_visit_minutes": 45,
       "popularity": 100,
       "sitelinks": 40,
-      "pageviews": 131527
+      "pageviews": 122806
     },
     {
       "wikidata_id": "Q206101",
@@ -106,7 +106,33 @@
       "avg_visit_minutes": 75,
       "popularity": 88,
       "sitelinks": 38,
-      "pageviews": 47713
+      "pageviews": 44714
+    },
+    {
+      "wikidata_id": "Q210396",
+      "osm_id": "relation/5175924",
+      "name_en": "Amager",
+      "name_pt": "Amager",
+      "description_en": "island in the Øresund",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.6166667,
+      "lng": 12.6166667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Amager_by_Sentinel-2%2C_2020-06-15.jpg/960px-Amager_by_Sentinel-2%2C_2020-06-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Copernicus Sentinel-2, ESA",
+      "image_license": "CC BY-SA 3.0 igo",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Amager_by_Sentinel-2,_2020-06-15.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Amager",
+      "wikipedia_pt": "Amager",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 85,
+      "sitelinks": 48,
+      "pageviews": 35292
     },
     {
       "wikidata_id": "Q211053",
@@ -131,8 +157,8 @@
       "fee": null,
       "avg_visit_minutes": 75,
       "popularity": 90,
-      "sitelinks": 44,
-      "pageviews": 56453
+      "sitelinks": 45,
+      "pageviews": 54274
     },
     {
       "wikidata_id": "Q214619",
@@ -157,15 +183,15 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 98,
-      "sitelinks": 82,
-      "pageviews": 109769
+      "sitelinks": 84,
+      "pageviews": 102070
     },
     {
       "wikidata_id": "Q220057",
       "osm_id": "relation/6388844",
       "name_en": "Copenhagen Zoo",
       "name_pt": "Zoológico de Copenhague",
-      "description_en": "zoo",
+      "description_en": "zoological garden in Copenhagen, Denmark, founded in 1859",
       "description_pt": null,
       "category": "park",
       "lat": 55.6727778,
@@ -184,7 +210,7 @@
       "avg_visit_minutes": 45,
       "popularity": 76,
       "sitelinks": 22,
-      "pageviews": 16588
+      "pageviews": 16321
     },
     {
       "wikidata_id": "Q220274",
@@ -208,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 49,
+      "popularity": 48,
       "sitelinks": 12,
-      "pageviews": 1697
+      "pageviews": 1558
     },
     {
       "wikidata_id": "Q221812",
@@ -234,9 +260,9 @@
       "opening_hours": "Mo-Su 06:00-22:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 84,
-      "sitelinks": 19,
-      "pageviews": 35231
+      "popularity": 85,
+      "sitelinks": 21,
+      "pageviews": 34320
     },
     {
       "wikidata_id": "Q284914",
@@ -262,7 +288,7 @@
       "avg_visit_minutes": 30,
       "popularity": 62,
       "sitelinks": 16,
-      "pageviews": 5237
+      "pageviews": 5015
     },
     {
       "wikidata_id": "Q452470",
@@ -286,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 59,
+      "popularity": 58,
       "sitelinks": 16,
-      "pageviews": 3927
+      "pageviews": 3424
     },
     {
       "wikidata_id": "Q491808",
@@ -312,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 53,
       "sitelinks": 10,
-      "pageviews": 2759
+      "pageviews": 2321
     },
     {
       "wikidata_id": "Q496893",
@@ -338,9 +364,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 83,
+      "popularity": 84,
       "sitelinks": 19,
-      "pageviews": 31816
+      "pageviews": 31303
     },
     {
       "wikidata_id": "Q513382",
@@ -366,7 +392,7 @@
       "avg_visit_minutes": 45,
       "popularity": 60,
       "sitelinks": 9,
-      "pageviews": 4404
+      "pageviews": 4016
     },
     {
       "wikidata_id": "Q536499",
@@ -390,9 +416,9 @@
       "opening_hours": "Mo off; Tu,Th-Su 10:00-17:00; We 10:00-21:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 63,
+      "popularity": 62,
       "sitelinks": 11,
-      "pageviews": 5439
+      "pageviews": 4809
     },
     {
       "wikidata_id": "Q590286",
@@ -416,9 +442,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 62,
       "sitelinks": 15,
-      "pageviews": 4987
+      "pageviews": 4839
+    },
+    {
+      "wikidata_id": "Q607681",
+      "osm_id": "way/25466133",
+      "name_en": "Royal Danish Theatre",
+      "name_pt": null,
+      "description_en": "theater in Denmark",
+      "description_pt": null,
+      "category": "other",
+      "lat": 55.6796603,
+      "lng": 12.5862861,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Royal_Danish_Theatre%2C_Copenhagen.jpg/960px-Royal_Danish_Theatre%2C_Copenhagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Axel Kuhlmann",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Royal_Danish_Theatre,_Copenhagen.jpg",
+      "is_unesco": false,
+      "website": "http://www.kgl-teater.dk",
+      "wikipedia_en": "Royal Danish Theatre",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 30,
+      "popularity": 69,
+      "sitelinks": 22,
+      "pageviews": 8726
     },
     {
       "wikidata_id": "Q648166",
@@ -444,7 +496,7 @@
       "avg_visit_minutes": 90,
       "popularity": 75,
       "sitelinks": 34,
-      "pageviews": 16350
+      "pageviews": 15051
     },
     {
       "wikidata_id": "Q650849",
@@ -470,7 +522,7 @@
       "avg_visit_minutes": 30,
       "popularity": 84,
       "sitelinks": 30,
-      "pageviews": 34294
+      "pageviews": 32887
     },
     {
       "wikidata_id": "Q653100",
@@ -496,7 +548,7 @@
       "avg_visit_minutes": 90,
       "popularity": 56,
       "sitelinks": 9,
-      "pageviews": 3174
+      "pageviews": 2899
     },
     {
       "wikidata_id": "Q665954",
@@ -522,7 +574,7 @@
       "avg_visit_minutes": 75,
       "popularity": 68,
       "sitelinks": 20,
-      "pageviews": 8553
+      "pageviews": 8154
     },
     {
       "wikidata_id": "Q671384",
@@ -544,11 +596,11 @@
       "wikipedia_en": "National Gallery of Denmark",
       "wikipedia_pt": "Museu Nacional de Arte da Dinamarca",
       "opening_hours": "Tu, Th-Su 10:00-18:00; We 10:00-20:00",
-      "fee": "26+, DKK 120; Under 27, DKK 95; Under 17, Free",
+      "fee": "26+, DKK 120;Under 27, DKK 95;Under 17, Free",
       "avg_visit_minutes": 90,
-      "popularity": 76,
+      "popularity": 75,
       "sitelinks": 33,
-      "pageviews": 16559
+      "pageviews": 14770
     },
     {
       "wikidata_id": "Q735597",
@@ -572,9 +624,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 25,
+      "popularity": 26,
       "sitelinks": 5,
-      "pageviews": 219
+      "pageviews": 235
     },
     {
       "wikidata_id": "Q742670",
@@ -598,9 +650,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 75,
+      "popularity": 74,
       "sitelinks": 21,
-      "pageviews": 15481
+      "pageviews": 14170
     },
     {
       "wikidata_id": "Q747844",
@@ -624,9 +676,9 @@
       "opening_hours": "Tu-Fr 11:00-18:00; Sa-Su 11:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 60,
+      "popularity": 58,
       "sitelinks": 8,
-      "pageviews": 4249
+      "pageviews": 3627
     },
     {
       "wikidata_id": "Q751541",
@@ -650,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 7,
-      "pageviews": 1262
+      "pageviews": 1245
     },
     {
       "wikidata_id": "Q770918",
@@ -678,7 +730,7 @@
       "avg_visit_minutes": 90,
       "popularity": 64,
       "sitelinks": 15,
-      "pageviews": 6073
+      "pageviews": 5766
     },
     {
       "wikidata_id": "Q800141",
@@ -704,7 +756,7 @@
       "avg_visit_minutes": 30,
       "popularity": 72,
       "sitelinks": 12,
-      "pageviews": 11710
+      "pageviews": 11144
     },
     {
       "wikidata_id": "Q815963",
@@ -728,9 +780,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 47,
       "sitelinks": 9,
-      "pageviews": 1565
+      "pageviews": 1419
     },
     {
       "wikidata_id": "Q834603",
@@ -754,9 +806,9 @@
       "opening_hours": "Tu-We, Fr-Su 10:00-18:00; Th 10:00-20:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 58,
-      "sitelinks": 12,
-      "pageviews": 3748
+      "popularity": 57,
+      "sitelinks": 13,
+      "pageviews": 3255
     },
     {
       "wikidata_id": "Q838297",
@@ -782,7 +834,7 @@
       "avg_visit_minutes": 30,
       "popularity": 79,
       "sitelinks": 30,
-      "pageviews": 22259
+      "pageviews": 20689
     },
     {
       "wikidata_id": "Q841018",
@@ -808,7 +860,7 @@
       "avg_visit_minutes": 90,
       "popularity": 54,
       "sitelinks": 7,
-      "pageviews": 2615
+      "pageviews": 2518
     },
     {
       "wikidata_id": "Q872947",
@@ -832,9 +884,9 @@
       "opening_hours": "We-Su 11:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 51,
       "sitelinks": 8,
-      "pageviews": 2146
+      "pageviews": 1982
     },
     {
       "wikidata_id": "Q892711",
@@ -860,14 +912,40 @@
       "avg_visit_minutes": 45,
       "popularity": 58,
       "sitelinks": 19,
-      "pageviews": 3863
+      "pageviews": 3477
+    },
+    {
+      "wikidata_id": "Q923130",
+      "osm_id": "relation/4232118",
+      "name_en": "Slotsholmen",
+      "name_pt": "Slotsholmen",
+      "description_en": "island in Copenhagen",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.675,
+      "lng": 12.581,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Christiansborg_fra_Nikolaj_Kirken.jpg/960px-Christiansborg_fra_Nikolaj_Kirken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Mik Hartwell from Copenhagen, Denmark",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Christiansborg_fra_Nikolaj_Kirken.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Slotsholmen",
+      "wikipedia_pt": "Slotsholmen",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 66,
+      "sitelinks": 23,
+      "pageviews": 6804
     },
     {
       "wikidata_id": "Q940733",
       "osm_id": "way/25992657",
       "name_en": "Christiansborg Palace",
       "name_pt": "Palácio de Christiansborg",
-      "description_en": "palace in Copenhagen, seat of the Danish Parliament",
+      "description_en": "Palace in Copenhagen, seat of the Danish Parliament",
       "description_pt": null,
       "category": "palace",
       "lat": 55.6758333,
@@ -886,7 +964,7 @@
       "avg_visit_minutes": 75,
       "popularity": 94,
       "sitelinks": 40,
-      "pageviews": 78754
+      "pageviews": 74127
     },
     {
       "wikidata_id": "Q944453",
@@ -910,9 +988,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 12,
-      "pageviews": 1688
+      "pageviews": 1809
     },
     {
       "wikidata_id": "Q952817",
@@ -938,7 +1016,7 @@
       "avg_visit_minutes": 20,
       "popularity": 71,
       "sitelinks": 18,
-      "pageviews": 11032
+      "pageviews": 10321
     },
     {
       "wikidata_id": "Q955226",
@@ -962,9 +1040,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 49,
       "sitelinks": 8,
-      "pageviews": 1922
+      "pageviews": 1617
     },
     {
       "wikidata_id": "Q978464",
@@ -988,9 +1066,9 @@
       "opening_hours": "Mo-Tu 10:00-17:00, We 10:00-21:00, Th-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 59,
+      "popularity": 58,
       "sitelinks": 10,
-      "pageviews": 4006
+      "pageviews": 3611
     },
     {
       "wikidata_id": "Q1033809",
@@ -1014,9 +1092,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 60,
+      "popularity": 59,
       "sitelinks": 13,
-      "pageviews": 4402
+      "pageviews": 3747
     },
     {
       "wikidata_id": "Q1066641",
@@ -1034,15 +1112,15 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Charlottenlund_Slot.JPG",
       "is_unesco": false,
-      "website": null,
+      "website": "https://slks.dk/omraader/slotte-og-ejendomme/slotte-og-anlaeg/charlottenlund-slot-og-slotshave/",
       "wikipedia_en": "Charlottenlund Palace",
       "wikipedia_pt": "Charlottenlund",
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 73,
+      "popularity": 74,
       "sitelinks": 26,
-      "pageviews": 13058
+      "pageviews": 13800
     },
     {
       "wikidata_id": "Q1082978",
@@ -1066,9 +1144,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 59,
+      "popularity": 57,
       "sitelinks": 12,
-      "pageviews": 4094
+      "pageviews": 3382
     },
     {
       "wikidata_id": "Q1126084",
@@ -1094,7 +1172,7 @@
       "avg_visit_minutes": 90,
       "popularity": 68,
       "sitelinks": 9,
-      "pageviews": 8622
+      "pageviews": 8529
     },
     {
       "wikidata_id": "Q1140507",
@@ -1120,7 +1198,7 @@
       "avg_visit_minutes": 90,
       "popularity": 87,
       "sitelinks": 31,
-      "pageviews": 43699
+      "pageviews": 42122
     },
     {
       "wikidata_id": "Q1140534",
@@ -1144,9 +1222,9 @@
       "opening_hours": "May 01-Sep 30; Mo-Su 10:00-20:00; Oct 01-Apr 30; Mo,Th-Su 10:00-18:00; Tu,We 10:00-21:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 80,
+      "popularity": 81,
       "sitelinks": 29,
-      "pageviews": 25034
+      "pageviews": 24450
     },
     {
       "wikidata_id": "Q1150616",
@@ -1170,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 55,
+      "popularity": 54,
       "sitelinks": 9,
-      "pageviews": 2865
+      "pageviews": 2457
     },
     {
       "wikidata_id": "Q1201043",
@@ -1198,7 +1276,7 @@
       "avg_visit_minutes": 90,
       "popularity": 60,
       "sitelinks": 13,
-      "pageviews": 4477
+      "pageviews": 4253
     },
     {
       "wikidata_id": "Q1238512",
@@ -1224,7 +1302,7 @@
       "avg_visit_minutes": 30,
       "popularity": 62,
       "sitelinks": 17,
-      "pageviews": 5198
+      "pageviews": 4781
     },
     {
       "wikidata_id": "Q1270418",
@@ -1248,9 +1326,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 66,
+      "popularity": 68,
       "sitelinks": 7,
-      "pageviews": 7455
+      "pageviews": 8006
     },
     {
       "wikidata_id": "Q1280223",
@@ -1274,9 +1352,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 65,
+      "popularity": 64,
       "sitelinks": 15,
-      "pageviews": 6468
+      "pageviews": 6077
     },
     {
       "wikidata_id": "Q1284205",
@@ -1302,7 +1380,7 @@
       "avg_visit_minutes": 30,
       "popularity": 28,
       "sitelinks": 4,
-      "pageviews": 302
+      "pageviews": 286
     },
     {
       "wikidata_id": "Q1321231",
@@ -1328,7 +1406,7 @@
       "avg_visit_minutes": 30,
       "popularity": 87,
       "sitelinks": 26,
-      "pageviews": 42039
+      "pageviews": 40672
     },
     {
       "wikidata_id": "Q1433264",
@@ -1354,7 +1432,7 @@
       "avg_visit_minutes": 30,
       "popularity": 58,
       "sitelinks": 12,
-      "pageviews": 3736
+      "pageviews": 3505
     },
     {
       "wikidata_id": "Q1451811",
@@ -1380,7 +1458,7 @@
       "avg_visit_minutes": 30,
       "popularity": 75,
       "sitelinks": 23,
-      "pageviews": 15277
+      "pageviews": 14722
     },
     {
       "wikidata_id": "Q1589941",
@@ -1406,7 +1484,7 @@
       "avg_visit_minutes": 20,
       "popularity": 72,
       "sitelinks": 18,
-      "pageviews": 12460
+      "pageviews": 11504
     },
     {
       "wikidata_id": "Q1602873",
@@ -1432,7 +1510,7 @@
       "avg_visit_minutes": 30,
       "popularity": 50,
       "sitelinks": 14,
-      "pageviews": 1838
+      "pageviews": 1819
     },
     {
       "wikidata_id": "Q1605736",
@@ -1456,9 +1534,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 39,
       "sitelinks": 8,
-      "pageviews": 815
+      "pageviews": 731
     },
     {
       "wikidata_id": "Q1715747",
@@ -1482,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 37,
       "sitelinks": 6,
-      "pageviews": 674
+      "pageviews": 590
     },
     {
       "wikidata_id": "Q1783903",
@@ -1508,9 +1586,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 54,
+      "popularity": 53,
       "sitelinks": 10,
-      "pageviews": 2608
+      "pageviews": 2341
     },
     {
       "wikidata_id": "Q1860409",
@@ -1536,7 +1614,7 @@
       "avg_visit_minutes": 90,
       "popularity": 61,
       "sitelinks": 10,
-      "pageviews": 4753
+      "pageviews": 4466
     },
     {
       "wikidata_id": "Q1898947",
@@ -1560,9 +1638,9 @@
       "opening_hours": "07:00-17:00; Mar 07:00-19:00; Apr 07:00-21:00; May-Aug 07:00-22:00; Sep 07:00-21:00; Oct 07:00-19:00",
       "fee": "no",
       "avg_visit_minutes": 45,
-      "popularity": 64,
+      "popularity": 63,
       "sitelinks": 14,
-      "pageviews": 6123
+      "pageviews": 5242
     },
     {
       "wikidata_id": "Q1968159",
@@ -1586,9 +1664,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 69,
+      "popularity": 70,
       "sitelinks": 14,
-      "pageviews": 9433
+      "pageviews": 9469
     },
     {
       "wikidata_id": "Q1992413",
@@ -1614,7 +1692,7 @@
       "avg_visit_minutes": 90,
       "popularity": 64,
       "sitelinks": 24,
-      "pageviews": 6410
+      "pageviews": 5898
     },
     {
       "wikidata_id": "Q2010247",
@@ -1639,8 +1717,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 74,
-      "sitelinks": 21,
-      "pageviews": 14630
+      "sitelinks": 22,
+      "pageviews": 13277
     },
     {
       "wikidata_id": "Q2043643",
@@ -1664,9 +1742,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 44,
+      "popularity": 42,
       "sitelinks": 9,
-      "pageviews": 1140
+      "pageviews": 949
     },
     {
       "wikidata_id": "Q2178686",
@@ -1690,35 +1768,61 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 66,
       "sitelinks": 16,
-      "pageviews": 7650
+      "pageviews": 7177
     },
     {
-      "wikidata_id": "Q2386053",
-      "osm_id": "way/625771792",
-      "name_en": "Dragon Fountain",
+      "wikidata_id": "Q2181714",
+      "osm_id": "relation/12277493",
+      "name_en": "Furesø",
       "name_pt": null,
-      "description_en": "fountain in Copenhagen",
+      "description_en": "lake in Denmark",
       "description_pt": null,
-      "category": "monument",
-      "lat": 55.6757,
-      "lng": 12.56857,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Dragespringvandet_2023_01.jpg/960px-Dragespringvandet_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Leif Jørgensen",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Dragespringvandet_2023_01.jpg",
+      "category": "nature",
+      "lat": 55.79639,
+      "lng": 12.41417,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Fures%C3%B8_N%C3%A6sseslottet_2005-1.jpg/960px-Fures%C3%B8_N%C3%A6sseslottet_2005-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Hans Andersen",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Fures%C3%B8_N%C3%A6sseslottet_2005-1.jpg",
       "is_unesco": false,
       "website": null,
-      "wikipedia_en": "Dragon Fountain, Copenhagen",
+      "wikipedia_en": "Furesø (lake)",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 57,
-      "sitelinks": 7,
-      "pageviews": 3299
+      "avg_visit_minutes": 90,
+      "popularity": 44,
+      "sitelinks": 18,
+      "pageviews": 1097
+    },
+    {
+      "wikidata_id": "Q2277684",
+      "osm_id": "relation/6244787",
+      "name_en": "The Lakes, Copenhagen",
+      "name_pt": null,
+      "description_en": "lake in Denmark",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.6888889,
+      "lng": 12.5669444,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Copenhagen_Lakes_%28aerial_view%29.jpg/960px-Copenhagen_Lakes_%28aerial_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Bob Collowân",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Copenhagen_Lakes_(aerial_view).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "The Lakes, Copenhagen",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 76,
+      "sitelinks": 13,
+      "pageviews": 16343
     },
     {
       "wikidata_id": "Q2398527",
@@ -1742,9 +1846,9 @@
       "opening_hours": "Mo-We,Fr 10:00-17:00; Th 10:00-20:00; Sa-Su 11:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 51,
       "sitelinks": 12,
-      "pageviews": 2160
+      "pageviews": 1896
     },
     {
       "wikidata_id": "Q2459009",
@@ -1768,9 +1872,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 15,
-      "popularity": 51,
+      "popularity": 50,
       "sitelinks": 5,
-      "pageviews": 1967
+      "pageviews": 1863
     },
     {
       "wikidata_id": "Q2562401",
@@ -1794,9 +1898,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 59,
+      "popularity": 58,
       "sitelinks": 11,
-      "pageviews": 4116
+      "pageviews": 3564
     },
     {
       "wikidata_id": "Q2562959",
@@ -1820,9 +1924,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 46,
       "sitelinks": 12,
-      "pageviews": 1459
+      "pageviews": 1227
     },
     {
       "wikidata_id": "Q2661965",
@@ -1848,7 +1952,7 @@
       "avg_visit_minutes": 30,
       "popularity": 61,
       "sitelinks": 11,
-      "pageviews": 4907
+      "pageviews": 4651
     },
     {
       "wikidata_id": "Q2686981",
@@ -1874,7 +1978,7 @@
       "avg_visit_minutes": 45,
       "popularity": 57,
       "sitelinks": 10,
-      "pageviews": 3450
+      "pageviews": 3192
     },
     {
       "wikidata_id": "Q2927205",
@@ -1900,7 +2004,7 @@
       "avg_visit_minutes": 20,
       "popularity": 46,
       "sitelinks": 9,
-      "pageviews": 1309
+      "pageviews": 1233
     },
     {
       "wikidata_id": "Q2948529",
@@ -1924,9 +2028,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 6,
-      "pageviews": 2306
+      "pageviews": 2232
     },
     {
       "wikidata_id": "Q2982867",
@@ -1952,7 +2056,7 @@
       "avg_visit_minutes": 90,
       "popularity": 57,
       "sitelinks": 15,
-      "pageviews": 3446
+      "pageviews": 3201
     },
     {
       "wikidata_id": "Q2983172",
@@ -1978,7 +2082,7 @@
       "avg_visit_minutes": 45,
       "popularity": 61,
       "sitelinks": 11,
-      "pageviews": 4989
+      "pageviews": 4378
     },
     {
       "wikidata_id": "Q3071851",
@@ -2004,7 +2108,7 @@
       "avg_visit_minutes": 20,
       "popularity": 68,
       "sitelinks": 10,
-      "pageviews": 8719
+      "pageviews": 8086
     },
     {
       "wikidata_id": "Q3072878",
@@ -2030,7 +2134,7 @@
       "avg_visit_minutes": 90,
       "popularity": 38,
       "sitelinks": 8,
-      "pageviews": 693
+      "pageviews": 633
     },
     {
       "wikidata_id": "Q3073253",
@@ -2056,7 +2160,7 @@
       "avg_visit_minutes": 90,
       "popularity": 67,
       "sitelinks": 9,
-      "pageviews": 7887
+      "pageviews": 7381
     },
     {
       "wikidata_id": "Q3075039",
@@ -2082,7 +2186,7 @@
       "avg_visit_minutes": 30,
       "popularity": 39,
       "sitelinks": 10,
-      "pageviews": 715
+      "pageviews": 685
     },
     {
       "wikidata_id": "Q3076002",
@@ -2106,9 +2210,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 27,
+      "popularity": 30,
       "sitelinks": 8,
-      "pageviews": 267
+      "pageviews": 321
     },
     {
       "wikidata_id": "Q3089054",
@@ -2132,9 +2236,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 10,
-      "pageviews": 973
+      "pageviews": 853
     },
     {
       "wikidata_id": "Q3275232",
@@ -2160,7 +2264,7 @@
       "avg_visit_minutes": 90,
       "popularity": 48,
       "sitelinks": 7,
-      "pageviews": 1650
+      "pageviews": 1501
     },
     {
       "wikidata_id": "Q3289837",
@@ -2184,9 +2288,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 57,
+      "popularity": 56,
       "sitelinks": 8,
-      "pageviews": 3291
+      "pageviews": 3066
     },
     {
       "wikidata_id": "Q3289863",
@@ -2210,9 +2314,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 54,
       "sitelinks": 9,
-      "pageviews": 2896
+      "pageviews": 2580
     },
     {
       "wikidata_id": "Q3305530",
@@ -2236,9 +2340,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 52,
       "sitelinks": 13,
-      "pageviews": 2458
+      "pageviews": 2126
     },
     {
       "wikidata_id": "Q3359393",
@@ -2262,9 +2366,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 52,
       "sitelinks": 8,
-      "pageviews": 2511
+      "pageviews": 2191
     },
     {
       "wikidata_id": "Q3359396",
@@ -2288,9 +2392,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 32,
       "sitelinks": 7,
-      "pageviews": 466
+      "pageviews": 401
+    },
+    {
+      "wikidata_id": "Q3360834",
+      "osm_id": "relation/537089",
+      "name_en": "Lake Bagsværd",
+      "name_pt": null,
+      "description_en": "lake in northeastern Zealand, Denmark",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.7722222,
+      "lng": 12.4583333,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Bagsv%C3%A6rd_S%C3%B8_1.JPG/960px-Bagsv%C3%A6rd_S%C3%B8_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Chin tin tin",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Bagsv%C3%A6rd_S%C3%B8_1.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Lake Bagsværd",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 39,
+      "sitelinks": 12,
+      "pageviews": 693
     },
     {
       "wikidata_id": "Q3365200",
@@ -2314,9 +2444,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 40,
       "sitelinks": 6,
-      "pageviews": 862
+      "pageviews": 764
     },
     {
       "wikidata_id": "Q3365660",
@@ -2340,9 +2470,9 @@
       "opening_hours": "Mo-We 10:00-17:00; Th 10:00-20:00; Fr-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 46,
       "sitelinks": 8,
-      "pageviews": 1438
+      "pageviews": 1320
     },
     {
       "wikidata_id": "Q3365803",
@@ -2366,9 +2496,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 48,
       "sitelinks": 5,
-      "pageviews": 1712
+      "pageviews": 1562
     },
     {
       "wikidata_id": "Q3366249",
@@ -2392,9 +2522,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 39,
       "sitelinks": 6,
-      "pageviews": 779
+      "pageviews": 683
     },
     {
       "wikidata_id": "Q3375611",
@@ -2418,9 +2548,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 51,
+      "popularity": 49,
       "sitelinks": 5,
-      "pageviews": 1991
+      "pageviews": 1670
     },
     {
       "wikidata_id": "Q3375626",
@@ -2446,7 +2576,7 @@
       "avg_visit_minutes": 45,
       "popularity": 45,
       "sitelinks": 6,
-      "pageviews": 1239
+      "pageviews": 1160
     },
     {
       "wikidata_id": "Q3375895",
@@ -2470,9 +2600,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 30,
+      "popularity": 29,
       "sitelinks": 6,
-      "pageviews": 340
+      "pageviews": 313
     },
     {
       "wikidata_id": "Q3375908",
@@ -2496,9 +2626,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 43,
       "sitelinks": 5,
-      "pageviews": 1332
+      "pageviews": 1026
     },
     {
       "wikidata_id": "Q3375933",
@@ -2524,7 +2654,59 @@
       "avg_visit_minutes": 45,
       "popularity": 56,
       "sitelinks": 5,
-      "pageviews": 3157
+      "pageviews": 2985
+    },
+    {
+      "wikidata_id": "Q3375957",
+      "osm_id": null,
+      "name_en": "Bellevue Beach",
+      "name_pt": null,
+      "description_en": "beach in Copenhagen, Denmark",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.778,
+      "lng": 12.5923,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Bellevue_Beach_%28Copenhagen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Hunter Desportes",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Bellevue_Beach_(Copenhagen).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Bellevue Beach",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 57,
+      "sitelinks": 9,
+      "pageviews": 3324
+    },
+    {
+      "wikidata_id": "Q3375964",
+      "osm_id": "node/3320620824",
+      "name_en": "Teglholmen",
+      "name_pt": null,
+      "description_en": "peninsula in Denmark",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.65,
+      "lng": 12.5556,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Teglv%C3%A6rkshavnen_housing_2008.jpg/960px-Teglv%C3%A6rkshavnen_housing_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "seier",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Teglv%C3%A6rkshavnen_housing_2008.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Teglholmen",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 47,
+      "sitelinks": 8,
+      "pageviews": 1363
     },
     {
       "wikidata_id": "Q3375972",
@@ -2548,9 +2730,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 53,
       "sitelinks": 8,
-      "pageviews": 2620
+      "pageviews": 2396
     },
     {
       "wikidata_id": "Q3378448",
@@ -2574,9 +2756,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 29,
+      "popularity": 28,
       "sitelinks": 6,
-      "pageviews": 314
+      "pageviews": 270
     },
     {
       "wikidata_id": "Q3378551",
@@ -2602,7 +2784,7 @@
       "avg_visit_minutes": 90,
       "popularity": 69,
       "sitelinks": 9,
-      "pageviews": 9779
+      "pageviews": 8987
     },
     {
       "wikidata_id": "Q3380307",
@@ -2628,7 +2810,7 @@
       "avg_visit_minutes": 30,
       "popularity": 45,
       "sitelinks": 6,
-      "pageviews": 1193
+      "pageviews": 1163
     },
     {
       "wikidata_id": "Q3380319",
@@ -2654,7 +2836,7 @@
       "avg_visit_minutes": 20,
       "popularity": 41,
       "sitelinks": 6,
-      "pageviews": 867
+      "pageviews": 832
     },
     {
       "wikidata_id": "Q3424549",
@@ -2678,9 +2860,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 57,
+      "popularity": 56,
       "sitelinks": 8,
-      "pageviews": 3421
+      "pageviews": 2916
     },
     {
       "wikidata_id": "Q3428195",
@@ -2706,7 +2888,7 @@
       "avg_visit_minutes": 30,
       "popularity": 49,
       "sitelinks": 8,
-      "pageviews": 1681
+      "pageviews": 1584
     },
     {
       "wikidata_id": "Q3428442",
@@ -2732,7 +2914,7 @@
       "avg_visit_minutes": 30,
       "popularity": 52,
       "sitelinks": 10,
-      "pageviews": 2271
+      "pageviews": 2046
     },
     {
       "wikidata_id": "Q3428484",
@@ -2756,9 +2938,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 41,
       "sitelinks": 6,
-      "pageviews": 1018
+      "pageviews": 857
     },
     {
       "wikidata_id": "Q3428616",
@@ -2782,9 +2964,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 9,
-      "pageviews": 2310
+      "pageviews": 2253
     },
     {
       "wikidata_id": "Q3428996",
@@ -2808,9 +2990,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 4,
-      "pageviews": 1793
+      "pageviews": 1848
     },
     {
       "wikidata_id": "Q3429066",
@@ -2834,9 +3016,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 42,
       "sitelinks": 4,
-      "pageviews": 1040
+      "pageviews": 882
     },
     {
       "wikidata_id": "Q3430210",
@@ -2860,9 +3042,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 896
+      "pageviews": 784
     },
     {
       "wikidata_id": "Q3430665",
@@ -2886,9 +3068,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 48,
+      "popularity": 45,
       "sitelinks": 6,
-      "pageviews": 1523
+      "pageviews": 1162
     },
     {
       "wikidata_id": "Q3431282",
@@ -2912,9 +3094,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 45,
       "sitelinks": 10,
-      "pageviews": 1290
+      "pageviews": 1195
     },
     {
       "wikidata_id": "Q3432545",
@@ -2938,9 +3120,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 57,
+      "popularity": 58,
       "sitelinks": 8,
-      "pageviews": 3396
+      "pageviews": 3394
     },
     {
       "wikidata_id": "Q3432620",
@@ -2964,9 +3146,9 @@
       "opening_hours": "Mo 11:00-18:00; Tu 11:00-18:00; We-Th 11:00-20:00; Fr-Su 11:00-18:00; Oct-Nov Mo off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 57,
       "sitelinks": 7,
-      "pageviews": 3636
+      "pageviews": 3257
     },
     {
       "wikidata_id": "Q3432967",
@@ -2990,9 +3172,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 8,
-      "pageviews": 957
+      "pageviews": 843
     },
     {
       "wikidata_id": "Q3434130",
@@ -3018,7 +3200,7 @@
       "avg_visit_minutes": 20,
       "popularity": 56,
       "sitelinks": 7,
-      "pageviews": 3084
+      "pageviews": 2859
     },
     {
       "wikidata_id": "Q3434140",
@@ -3042,9 +3224,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 66,
       "sitelinks": 5,
-      "pageviews": 8009
+      "pageviews": 7144
     },
     {
       "wikidata_id": "Q3434214",
@@ -3069,8 +3251,8 @@
       "fee": "yes",
       "avg_visit_minutes": 90,
       "popularity": 53,
-      "sitelinks": 5,
-      "pageviews": 2506
+      "sitelinks": 6,
+      "pageviews": 2235
     },
     {
       "wikidata_id": "Q3434243",
@@ -3096,7 +3278,7 @@
       "avg_visit_minutes": 45,
       "popularity": 52,
       "sitelinks": 5,
-      "pageviews": 2298
+      "pageviews": 2137
     },
     {
       "wikidata_id": "Q3434260",
@@ -3120,9 +3302,9 @@
       "opening_hours": "11:00-18:00; Sa-Su 11:00-17:00; Mo off",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 39,
       "sitelinks": 6,
-      "pageviews": 1021
+      "pageviews": 722
     },
     {
       "wikidata_id": "Q3441954",
@@ -3146,9 +3328,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
-      "sitelinks": 8,
-      "pageviews": 887
+      "popularity": 44,
+      "sitelinks": 9,
+      "pageviews": 1095
     },
     {
       "wikidata_id": "Q3466525",
@@ -3172,9 +3354,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 72,
+      "popularity": 71,
       "sitelinks": 16,
-      "pageviews": 12607
+      "pageviews": 10968
     },
     {
       "wikidata_id": "Q3580820",
@@ -3200,7 +3382,7 @@
       "avg_visit_minutes": 30,
       "popularity": 62,
       "sitelinks": 13,
-      "pageviews": 5295
+      "pageviews": 4982
     },
     {
       "wikidata_id": "Q3642673",
@@ -3224,9 +3406,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 41,
+      "popularity": 40,
       "sitelinks": 7,
-      "pageviews": 863
+      "pageviews": 791
+    },
+    {
+      "wikidata_id": "Q3966675",
+      "osm_id": null,
+      "name_en": "Svanemølle Beach",
+      "name_pt": null,
+      "description_en": "beach in Copenhagen, Denmark",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.7206,
+      "lng": 12.5831,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Svanem%C3%B8lle_Beach_%28Copenahgen%29.jpg/960px-Svanem%C3%B8lle_Beach_%28Copenahgen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Bine Rodenberger",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Svanem%C3%B8lle_Beach_(Copenahgen).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Svanemølle Beach",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 47,
+      "sitelinks": 6,
+      "pageviews": 1350
     },
     {
       "wikidata_id": "Q4346882",
@@ -3250,9 +3458,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 61,
       "sitelinks": 15,
-      "pageviews": 5079
+      "pageviews": 4673
     },
     {
       "wikidata_id": "Q4456996",
@@ -3278,7 +3486,7 @@
       "avg_visit_minutes": 30,
       "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 430
+      "pageviews": 439
     },
     {
       "wikidata_id": "Q4563532",
@@ -3302,35 +3510,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 60,
       "sitelinks": 10,
-      "pageviews": 4047
-    },
-    {
-      "wikidata_id": "Q4567329",
-      "osm_id": null,
-      "name_en": "Sort/Hvid",
-      "name_pt": "Sort/Hvid",
-      "description_en": "theater in Copenhagen, Denmark",
-      "description_pt": null,
-      "category": "other",
-      "lat": 55.6805556,
-      "lng": 12.5761111,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Caf%C3%A9_Teatret.JPG/960px-Caf%C3%A9_Teatret.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Orf3us",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Teatret.JPG",
-      "is_unesco": false,
-      "website": "https://www.sort-hvid.dk",
-      "wikipedia_en": "Sort/Hvid",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 17,
-      "sitelinks": 3,
-      "pageviews": 112
+      "pageviews": 4018
     },
     {
       "wikidata_id": "Q4568402",
@@ -3354,9 +3536,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 59,
-      "sitelinks": 11,
-      "pageviews": 3904
+      "popularity": 58,
+      "sitelinks": 12,
+      "pageviews": 3572
     },
     {
       "wikidata_id": "Q4572322",
@@ -3380,9 +3562,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 42,
       "sitelinks": 4,
-      "pageviews": 1201
+      "pageviews": 935
     },
     {
       "wikidata_id": "Q4572693",
@@ -3406,9 +3588,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 50,
       "sitelinks": 7,
-      "pageviews": 2022
+      "pageviews": 1833
     },
     {
       "wikidata_id": "Q4572749",
@@ -3432,9 +3614,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 57,
+      "popularity": 58,
       "sitelinks": 9,
-      "pageviews": 3527
+      "pageviews": 3498
     },
     {
       "wikidata_id": "Q4578662",
@@ -3460,33 +3642,7 @@
       "avg_visit_minutes": 30,
       "popularity": 29,
       "sitelinks": 5,
-      "pageviews": 317
-    },
-    {
-      "wikidata_id": "Q4585653",
-      "osm_id": null,
-      "name_en": "Absalon's Castle",
-      "name_pt": null,
-      "description_en": "fortification on the island of Slotsholmen in Copenhagen",
-      "description_pt": null,
-      "category": "castle",
-      "lat": 55.6763889,
-      "lng": 12.5805556,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Absalon_Burg_01.jpg/960px-Absalon_Burg_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Christian Bickel",
-      "image_license": "CC BY-SA 2.0 de",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Absalon_Burg_01.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Absalon's Castle",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 90,
-      "popularity": 54,
-      "sitelinks": 10,
-      "pageviews": 2750
+      "pageviews": 302
     },
     {
       "wikidata_id": "Q4766922",
@@ -3510,9 +3666,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 39,
       "sitelinks": 6,
-      "pageviews": 783
+      "pageviews": 708
     },
     {
       "wikidata_id": "Q4781321",
@@ -3536,9 +3692,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 3,
-      "pageviews": 495
+      "pageviews": 497
     },
     {
       "wikidata_id": "Q4804238",
@@ -3562,9 +3718,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 29,
+      "popularity": 30,
       "sitelinks": 4,
-      "pageviews": 323
+      "pageviews": 328
     },
     {
       "wikidata_id": "Q4806855",
@@ -3588,9 +3744,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 943
+      "pageviews": 836
     },
     {
       "wikidata_id": "Q4930917",
@@ -3614,9 +3770,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 46,
       "sitelinks": 3,
-      "pageviews": 1409
+      "pageviews": 1242
     },
     {
       "wikidata_id": "Q4960122",
@@ -3642,7 +3798,7 @@
       "avg_visit_minutes": 90,
       "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 453
+      "pageviews": 441
     },
     {
       "wikidata_id": "Q4960125",
@@ -3666,9 +3822,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 38,
       "sitelinks": 5,
-      "pageviews": 774
+      "pageviews": 660
     },
     {
       "wikidata_id": "Q4964733",
@@ -3694,7 +3850,7 @@
       "avg_visit_minutes": 20,
       "popularity": 59,
       "sitelinks": 7,
-      "pageviews": 3919
+      "pageviews": 3725
     },
     {
       "wikidata_id": "Q4975388",
@@ -3718,9 +3874,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 35,
       "sitelinks": 5,
-      "pageviews": 597
+      "pageviews": 485
     },
     {
       "wikidata_id": "Q4992047",
@@ -3746,7 +3902,7 @@
       "avg_visit_minutes": 20,
       "popularity": 44,
       "sitelinks": 7,
-      "pageviews": 1111
+      "pageviews": 1083
     },
     {
       "wikidata_id": "Q4993212",
@@ -3772,7 +3928,7 @@
       "avg_visit_minutes": 30,
       "popularity": 99,
       "sitelinks": 7,
-      "pageviews": 116817
+      "pageviews": 116711
     },
     {
       "wikidata_id": "Q4993439",
@@ -3798,7 +3954,7 @@
       "avg_visit_minutes": 45,
       "popularity": 32,
       "sitelinks": 3,
-      "pageviews": 407
+      "pageviews": 404
     },
     {
       "wikidata_id": "Q4994203",
@@ -3822,9 +3978,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 43,
       "sitelinks": 11,
-      "pageviews": 1235
+      "pageviews": 1024
     },
     {
       "wikidata_id": "Q5002061",
@@ -3850,7 +4006,7 @@
       "avg_visit_minutes": 20,
       "popularity": 38,
       "sitelinks": 4,
-      "pageviews": 674
+      "pageviews": 628
     },
     {
       "wikidata_id": "Q5042887",
@@ -3876,7 +4032,7 @@
       "avg_visit_minutes": 90,
       "popularity": 52,
       "sitelinks": 4,
-      "pageviews": 2153
+      "pageviews": 2109
     },
     {
       "wikidata_id": "Q5110637",
@@ -3902,7 +4058,7 @@
       "avg_visit_minutes": 20,
       "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 586
+      "pageviews": 552
     },
     {
       "wikidata_id": "Q5110643",
@@ -3928,7 +4084,7 @@
       "avg_visit_minutes": 45,
       "popularity": 51,
       "sitelinks": 4,
-      "pageviews": 2081
+      "pageviews": 1934
     },
     {
       "wikidata_id": "Q5113613",
@@ -3954,7 +4110,7 @@
       "avg_visit_minutes": 20,
       "popularity": 86,
       "sitelinks": 9,
-      "pageviews": 40742
+      "pageviews": 37615
     },
     {
       "wikidata_id": "Q5116831",
@@ -3980,7 +4136,7 @@
       "avg_visit_minutes": 30,
       "popularity": 35,
       "sitelinks": 5,
-      "pageviews": 537
+      "pageviews": 517
     },
     {
       "wikidata_id": "Q5168457",
@@ -4004,61 +4160,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 32,
       "sitelinks": 3,
-      "pageviews": 462
-    },
-    {
-      "wikidata_id": "Q5168497",
-      "osm_id": "way/25524570",
-      "name_en": "Copenhagen University Botanical Museum",
-      "name_pt": null,
-      "description_en": null,
-      "description_pt": null,
-      "category": "museum",
-      "lat": 55.68514,
-      "lng": 12.57279,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Botanisk_Museum.JPG/960px-Botanisk_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Helge Høifødt",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Botanisk_Museum.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Copenhagen University Botanical Museum",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 90,
-      "popularity": 17,
-      "sitelinks": 3,
-      "pageviews": 115
-    },
-    {
-      "wikidata_id": "Q5212207",
-      "osm_id": "way/593758646",
-      "name_en": "Damhustorvet",
-      "name_pt": null,
-      "description_en": null,
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 55.6722,
-      "lng": 12.4731,
-      "image_url": null,
-      "image_author": null,
-      "image_license": null,
-      "image_license_url": null,
-      "image_page_url": null,
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Damhustorvet",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 14,
-      "sitelinks": 4,
-      "pageviews": 87
+      "pageviews": 380
     },
     {
       "wikidata_id": "Q5275006",
@@ -4082,9 +4186,9 @@
       "opening_hours": "Tu-Fr 10:00-16:00; Su 10:00-13:30; PH,Su off",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 53,
       "sitelinks": 5,
-      "pageviews": 2714
+      "pageviews": 2241
     },
     {
       "wikidata_id": "Q5319562",
@@ -4108,9 +4212,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 43,
       "sitelinks": 3,
-      "pageviews": 1090
+      "pageviews": 1006
     },
     {
       "wikidata_id": "Q5360869",
@@ -4136,7 +4240,7 @@
       "avg_visit_minutes": 30,
       "popularity": 42,
       "sitelinks": 5,
-      "pageviews": 990
+      "pageviews": 912
     },
     {
       "wikidata_id": "Q5377611",
@@ -4162,7 +4266,7 @@
       "avg_visit_minutes": 45,
       "popularity": 48,
       "sitelinks": 5,
-      "pageviews": 1525
+      "pageviews": 1520
     },
     {
       "wikidata_id": "Q5464544",
@@ -4186,9 +4290,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 31,
+      "popularity": 30,
       "sitelinks": 5,
-      "pageviews": 377
+      "pageviews": 330
     },
     {
       "wikidata_id": "Q5470618",
@@ -4212,9 +4316,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 26,
+      "popularity": 25,
       "sitelinks": 4,
-      "pageviews": 239
+      "pageviews": 224
     },
     {
       "wikidata_id": "Q5482988",
@@ -4238,9 +4342,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 30,
       "sitelinks": 3,
-      "pageviews": 381
+      "pageviews": 334
     },
     {
       "wikidata_id": "Q5499325",
@@ -4264,9 +4368,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 35,
       "sitelinks": 4,
-      "pageviews": 443
+      "pageviews": 494
     },
     {
       "wikidata_id": "Q5499328",
@@ -4290,9 +4394,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 43,
       "sitelinks": 4,
-      "pageviews": 1173
+      "pageviews": 1009
     },
     {
       "wikidata_id": "Q5503601",
@@ -4316,9 +4420,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 36,
+      "popularity": 32,
       "sitelinks": 3,
-      "pageviews": 553
+      "pageviews": 389
     },
     {
       "wikidata_id": "Q5520347",
@@ -4344,7 +4448,7 @@
       "avg_visit_minutes": 90,
       "popularity": 43,
       "sitelinks": 3,
-      "pageviews": 1073
+      "pageviews": 1010
     },
     {
       "wikidata_id": "Q5523701",
@@ -4368,9 +4472,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 42,
       "sitelinks": 5,
-      "pageviews": 1003
+      "pageviews": 920
     },
     {
       "wikidata_id": "Q5576945",
@@ -4396,7 +4500,7 @@
       "avg_visit_minutes": 30,
       "popularity": 31,
       "sitelinks": 4,
-      "pageviews": 371
+      "pageviews": 356
     },
     {
       "wikidata_id": "Q5629226",
@@ -4420,9 +4524,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 44,
       "sitelinks": 4,
-      "pageviews": 1196
+      "pageviews": 1102
     },
     {
       "wikidata_id": "Q5643290",
@@ -4446,9 +4550,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 52,
       "sitelinks": 6,
-      "pageviews": 2385
+      "pageviews": 2162
     },
     {
       "wikidata_id": "Q6004620",
@@ -4472,9 +4576,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 31,
       "sitelinks": 4,
-      "pageviews": 478
+      "pageviews": 353
     },
     {
       "wikidata_id": "Q6078489",
@@ -4498,9 +4602,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 30,
       "sitelinks": 6,
-      "pageviews": 364
+      "pageviews": 327
     },
     {
       "wikidata_id": "Q6098392",
@@ -4526,7 +4630,7 @@
       "avg_visit_minutes": 20,
       "popularity": 50,
       "sitelinks": 3,
-      "pageviews": 1870
+      "pageviews": 1787
     },
     {
       "wikidata_id": "Q6160356",
@@ -4550,9 +4654,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 35,
       "sitelinks": 5,
-      "pageviews": 557
+      "pageviews": 513
     },
     {
       "wikidata_id": "Q6421632",
@@ -4578,7 +4682,7 @@
       "avg_visit_minutes": 45,
       "popularity": 43,
       "sitelinks": 3,
-      "pageviews": 1026
+      "pageviews": 987
     },
     {
       "wikidata_id": "Q6763184",
@@ -4604,7 +4708,7 @@
       "avg_visit_minutes": 30,
       "popularity": 32,
       "sitelinks": 5,
-      "pageviews": 393
+      "pageviews": 383
     },
     {
       "wikidata_id": "Q6806387",
@@ -4628,9 +4732,9 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 46,
       "sitelinks": 5,
-      "pageviews": 1515
+      "pageviews": 1236
     },
     {
       "wikidata_id": "Q6974497",
@@ -4654,9 +4758,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 10,
-      "pageviews": 992
+      "pageviews": 857
     },
     {
       "wikidata_id": "Q7061127",
@@ -4680,9 +4784,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 45,
+      "popularity": 44,
       "sitelinks": 5,
-      "pageviews": 1256
+      "pageviews": 1112
     },
     {
       "wikidata_id": "Q7107042",
@@ -4708,7 +4812,7 @@
       "avg_visit_minutes": 20,
       "popularity": 32,
       "sitelinks": 5,
-      "pageviews": 424
+      "pageviews": 400
     },
     {
       "wikidata_id": "Q7374096",
@@ -4732,9 +4836,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 40,
+      "popularity": 39,
       "sitelinks": 3,
-      "pageviews": 784
+      "pageviews": 700
     },
     {
       "wikidata_id": "Q7386717",
@@ -4760,7 +4864,7 @@
       "avg_visit_minutes": 20,
       "popularity": 40,
       "sitelinks": 4,
-      "pageviews": 832
+      "pageviews": 786
     },
     {
       "wikidata_id": "Q7418759",
@@ -4784,9 +4888,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 5,
-      "pageviews": 930
+      "pageviews": 967
     },
     {
       "wikidata_id": "Q7418767",
@@ -4810,9 +4914,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 30,
+      "popularity": 28,
       "sitelinks": 4,
-      "pageviews": 346
+      "pageviews": 285
     },
     {
       "wikidata_id": "Q7557145",
@@ -4836,9 +4940,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 3,
-      "pageviews": 382
+      "pageviews": 402
+    },
+    {
+      "wikidata_id": "Q7563773",
+      "osm_id": "relation/4637688",
+      "name_en": "Sortedam Lake",
+      "name_pt": null,
+      "description_en": "lake in Copenhagen, Denmark",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.69239,
+      "lng": 12.57162,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Sortedamss%C3%B8en.jpg/960px-Sortedamss%C3%B8en.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Soeren.b.c",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Sortedamss%C3%B8en.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Sortedam Lake",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 46,
+      "sitelinks": 6,
+      "pageviews": 1306
     },
     {
       "wikidata_id": "Q7586827",
@@ -4856,15 +4986,15 @@
       "image_license_url": null,
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Sankt_Andreas_Kirke_K%C3%B8benhavn_SO.jpg",
       "is_unesco": false,
-      "website": null,
+      "website": "https://www.domkirken.dk/information/sct-andreas-kirk",
       "wikipedia_en": "St. Andrew's Church, Copenhagen",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 605
+      "pageviews": 565
     },
     {
       "wikidata_id": "Q7588414",
@@ -4888,9 +5018,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 36,
       "sitelinks": 8,
-      "pageviews": 630
+      "pageviews": 532
     },
     {
       "wikidata_id": "Q7588612",
@@ -4914,9 +5044,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 41,
       "sitelinks": 6,
-      "pageviews": 1426
+      "pageviews": 865
     },
     {
       "wikidata_id": "Q7589754",
@@ -4940,9 +5070,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 32,
       "sitelinks": 5,
-      "pageviews": 430
+      "pageviews": 381
     },
     {
       "wikidata_id": "Q7589910",
@@ -4966,9 +5096,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 33,
       "sitelinks": 6,
-      "pageviews": 489
+      "pageviews": 442
     },
     {
       "wikidata_id": "Q7591041",
@@ -4994,7 +5124,7 @@
       "avg_visit_minutes": 30,
       "popularity": 43,
       "sitelinks": 8,
-      "pageviews": 1042
+      "pageviews": 952
     },
     {
       "wikidata_id": "Q7620223",
@@ -5018,9 +5148,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 40,
       "sitelinks": 3,
-      "pageviews": 876
+      "pageviews": 756
     },
     {
       "wikidata_id": "Q7629948",
@@ -5044,9 +5174,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 49,
       "sitelinks": 4,
-      "pageviews": 1649
+      "pageviews": 1594
     },
     {
       "wikidata_id": "Q7666483",
@@ -5072,7 +5202,7 @@
       "avg_visit_minutes": 20,
       "popularity": 46,
       "sitelinks": 5,
-      "pageviews": 1354
+      "pageviews": 1289
     },
     {
       "wikidata_id": "Q7666490",
@@ -5096,9 +5226,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 33,
       "sitelinks": 3,
-      "pageviews": 474
+      "pageviews": 416
     },
     {
       "wikidata_id": "Q7666566",
@@ -5124,7 +5254,7 @@
       "avg_visit_minutes": 20,
       "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 590
+      "pageviews": 567
     },
     {
       "wikidata_id": "Q7845157",
@@ -5150,7 +5280,7 @@
       "avg_visit_minutes": 20,
       "popularity": 47,
       "sitelinks": 5,
-      "pageviews": 1472
+      "pageviews": 1401
     },
     {
       "wikidata_id": "Q7923418",
@@ -5174,9 +5304,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 461
+      "pageviews": 393
     },
     {
       "wikidata_id": "Q7925740",
@@ -5202,33 +5332,33 @@
       "avg_visit_minutes": 20,
       "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 444
+      "pageviews": 421
     },
     {
-      "wikidata_id": "Q8079249",
-      "osm_id": "way/28612896",
-      "name_en": "Østerfælled Torv",
+      "wikidata_id": "Q8001190",
+      "osm_id": null,
+      "name_en": "Wilders Plads",
       "name_pt": null,
-      "description_en": "square in Copenhagen, Denmark",
+      "description_en": "waterfront in Copenhagen, Denmark",
       "description_pt": null,
-      "category": "landmark",
-      "lat": 55.7058,
-      "lng": 12.576,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%C3%98sterf%C3%A6lled_Torv_04.JPG/960px-%C3%98sterf%C3%A6lled_Torv_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Leif Jørgensen",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:%C3%98sterf%C3%A6lled_Torv_04.JPG",
+      "category": "nature",
+      "lat": 55.6768,
+      "lng": 12.5955,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
       "is_unesco": false,
       "website": null,
-      "wikipedia_en": "Østerfælled Torv",
+      "wikipedia_en": "Wilders Plads",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 35,
+      "avg_visit_minutes": 90,
+      "popularity": 33,
       "sitelinks": 3,
-      "pageviews": 527
+      "pageviews": 411
     },
     {
       "wikidata_id": "Q9027098",
@@ -5252,9 +5382,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 41,
+      "popularity": 40,
       "sitelinks": 9,
-      "pageviews": 841
+      "pageviews": 746
     },
     {
       "wikidata_id": "Q9108317",
@@ -5279,8 +5409,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 56,
-      "sitelinks": 8,
-      "pageviews": 3157
+      "sitelinks": 7,
+      "pageviews": 2858
     },
     {
       "wikidata_id": "Q10540002",
@@ -5304,35 +5434,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 7,
-      "pageviews": 912
-    },
-    {
-      "wikidata_id": "Q11169419",
-      "osm_id": "way/43642923",
-      "name_en": "Rudersdal Town Hall",
-      "name_pt": null,
-      "description_en": "building in Søllerød, Denmark",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 55.8109,
-      "lng": 12.4738,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Sollerod-radhus-2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_author": null,
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Sollerod-radhus-2004.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Søllerød Town Hall",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 36,
-      "sitelinks": 3,
-      "pageviews": 565
+      "pageviews": 840
     },
     {
       "wikidata_id": "Q11217949",
@@ -5356,9 +5460,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 928
+      "pageviews": 756
+    },
+    {
+      "wikidata_id": "Q11957648",
+      "osm_id": null,
+      "name_en": "Amager Fælled",
+      "name_pt": null,
+      "description_en": "nature reserve on Amager, Copenhagen, Denmark",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.65,
+      "lng": 12.575,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Amager-faelled.jpg/960px-Amager-faelled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Rriemann",
+      "image_license": "CC0",
+      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Amager-faelled.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Amager Common",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 48,
+      "sitelinks": 6,
+      "pageviews": 1457
     },
     {
       "wikidata_id": "Q11959872",
@@ -5382,9 +5512,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 46,
       "sitelinks": 5,
-      "pageviews": 1525
+      "pageviews": 1243
     },
     {
       "wikidata_id": "Q11962498",
@@ -5408,9 +5538,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 29,
       "sitelinks": 4,
-      "pageviews": 365
+      "pageviews": 297
     },
     {
       "wikidata_id": "Q11963844",
@@ -5436,7 +5566,7 @@
       "avg_visit_minutes": 20,
       "popularity": 59,
       "sitelinks": 14,
-      "pageviews": 3944
+      "pageviews": 3717
     },
     {
       "wikidata_id": "Q11966000",
@@ -5460,9 +5590,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 29,
+      "popularity": 28,
       "sitelinks": 6,
-      "pageviews": 318
+      "pageviews": 278
     },
     {
       "wikidata_id": "Q11967560",
@@ -5488,7 +5618,33 @@
       "avg_visit_minutes": 20,
       "popularity": 48,
       "sitelinks": 5,
-      "pageviews": 1587
+      "pageviews": 1457
+    },
+    {
+      "wikidata_id": "Q11971796",
+      "osm_id": "relation/536077",
+      "name_en": "Gentofte Lake",
+      "name_pt": null,
+      "description_en": "lake in Gentofte Municipality, Denmark",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.7476,
+      "lng": 12.5346,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Gentofte_S%C3%B8_%28Gentofte%29.jpeg/960px-Gentofte_S%C3%B8_%28Gentofte%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Orf3us",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Gentofte_S%C3%B8_(Gentofte).jpeg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Gentofte Lake",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 35,
+      "sitelinks": 5,
+      "pageviews": 495
     },
     {
       "wikidata_id": "Q11974133",
@@ -5512,9 +5668,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 564
+      "pageviews": 461
     },
     {
       "wikidata_id": "Q11974521",
@@ -5538,9 +5694,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 33,
       "sitelinks": 6,
-      "pageviews": 546
+      "pageviews": 440
     },
     {
       "wikidata_id": "Q11977027",
@@ -5566,7 +5722,7 @@
       "avg_visit_minutes": 20,
       "popularity": 54,
       "sitelinks": 6,
-      "pageviews": 2699
+      "pageviews": 2549
     },
     {
       "wikidata_id": "Q11991639",
@@ -5590,9 +5746,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 35,
+      "popularity": 34,
       "sitelinks": 4,
-      "pageviews": 507
+      "pageviews": 464
     },
     {
       "wikidata_id": "Q11995980",
@@ -5616,9 +5772,9 @@
       "opening_hours": "Mo,We,Fr,Sa off; Tu,Th,Su 11:00-16:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 4,
-      "pageviews": 502
+      "pageviews": 485
     },
     {
       "wikidata_id": "Q11996860",
@@ -5642,9 +5798,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 51,
+      "popularity": 50,
       "sitelinks": 5,
-      "pageviews": 2015
+      "pageviews": 1813
     },
     {
       "wikidata_id": "Q11998776",
@@ -5670,33 +5826,7 @@
       "avg_visit_minutes": 20,
       "popularity": 51,
       "sitelinks": 6,
-      "pageviews": 2003
-    },
-    {
-      "wikidata_id": "Q12001896",
-      "osm_id": "relation/1614059",
-      "name_en": "Solvang Church",
-      "name_pt": null,
-      "description_en": "church building in Copenhagen Municipality, Denmark",
-      "description_pt": null,
-      "category": "church",
-      "lat": 55.64877,
-      "lng": 12.59477,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Solvang_Kirke.jpg/960px-Solvang_Kirke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": null,
-      "image_license": "CC BY 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Solvang_Kirke.jpg",
-      "is_unesco": false,
-      "website": "http://www.solvangkirke.dk/",
-      "wikipedia_en": "Solvang Church",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 23,
-      "sitelinks": 6,
-      "pageviews": 193
+      "pageviews": 1962
     },
     {
       "wikidata_id": "Q12003400",
@@ -5720,9 +5850,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 28,
+      "popularity": 30,
       "sitelinks": 5,
-      "pageviews": 291
+      "pageviews": 345
     },
     {
       "wikidata_id": "Q12008828",
@@ -5748,33 +5878,7 @@
       "avg_visit_minutes": 45,
       "popularity": 45,
       "sitelinks": 4,
-      "pageviews": 1178
-    },
-    {
-      "wikidata_id": "Q12010102",
-      "osm_id": "way/3107462",
-      "name_en": "Vor Frelsers Kirkegard",
-      "name_pt": null,
-      "description_en": "cemetery in Copenhagen",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 55.66543,
-      "lng": 12.60173,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Vor_Frelsers_Kirkeg%C3%A5rd_01.jpg/960px-Vor_Frelsers_Kirkeg%C3%A5rd_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Ramblersen",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Vor_Frelsers_Kirkeg%C3%A5rd_01.jpg",
-      "is_unesco": false,
-      "website": "http://www.vorfrelserskirke.dk/page/445/vor-frelsers-kirkegård",
-      "wikipedia_en": "Our Saviour's Cemetery, Copenhagen",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 32,
-      "sitelinks": 4,
-      "pageviews": 406
+      "pageviews": 1193
     },
     {
       "wikidata_id": "Q12011313",
@@ -5798,9 +5902,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 32,
+      "popularity": 31,
       "sitelinks": 6,
-      "pageviews": 395
+      "pageviews": 354
     },
     {
       "wikidata_id": "Q12011328",
@@ -5824,9 +5928,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 39,
       "sitelinks": 6,
-      "pageviews": 784
+      "pageviews": 706
     },
     {
       "wikidata_id": "Q12061168",
@@ -5850,35 +5954,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 5,
-      "pageviews": 938
-    },
-    {
-      "wikidata_id": "Q12068230",
-      "osm_id": "way/24711683",
-      "name_en": "Sankt Jakobs Plads",
-      "name_pt": null,
-      "description_en": "public square in the Østerbro district of Copenhagen, Denmark",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 55.7032,
-      "lng": 12.5778,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sankt_Jakobs_Plads%2C_%C3%98sterbro.JPG/960px-Sankt_Jakobs_Plads%2C_%C3%98sterbro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Ramblersen",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Sankt_Jakobs_Plads,_%C3%98sterbro.JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Sankt Jakobs Plads",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 26,
-      "sitelinks": 3,
-      "pageviews": 253
+      "pageviews": 838
     },
     {
       "wikidata_id": "Q12300409",
@@ -5902,61 +5980,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 651
-    },
-    {
-      "wikidata_id": "Q12301081",
-      "osm_id": "way/160718132",
-      "name_en": "All Saints' Church",
-      "name_pt": null,
-      "description_en": "church building in Copenhagen Municipality, Denmark",
-      "description_pt": null,
-      "category": "church",
-      "lat": 55.66236,
-      "lng": 12.61539,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Allehelgens_Kirke_Copenhagen.jpg/960px-Allehelgens_Kirke_Copenhagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Ib Rasmussen",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Allehelgens_Kirke_Copenhagen.jpg",
-      "is_unesco": false,
-      "website": "http://www.allehelgenskirke.dk/",
-      "wikipedia_en": "All Saints' Church, Copenhagen",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 25,
-      "sitelinks": 5,
-      "pageviews": 222
-    },
-    {
-      "wikidata_id": "Q12302003",
-      "osm_id": "way/138581356",
-      "name_en": "Apostle Church",
-      "name_pt": null,
-      "description_en": "church building in Copenhagen Municipality, Denmark",
-      "description_pt": null,
-      "category": "church",
-      "lat": 55.67167,
-      "lng": 12.55112,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Apostelkirken_Copenhagen.jpg/960px-Apostelkirken_Copenhagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Ib Rasmussen",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Apostelkirken_Copenhagen.jpg",
-      "is_unesco": false,
-      "website": "https://www.apostelkirken.dk/",
-      "wikipedia_en": "Apostle Church",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 27,
-      "sitelinks": 3,
-      "pageviews": 274
+      "pageviews": 538
     },
     {
       "wikidata_id": "Q12303289",
@@ -5980,9 +6006,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 30,
       "sitelinks": 6,
-      "pageviews": 387
+      "pageviews": 339
     },
     {
       "wikidata_id": "Q12303545",
@@ -6006,9 +6032,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 30,
+      "popularity": 29,
       "sitelinks": 4,
-      "pageviews": 336
+      "pageviews": 311
     },
     {
       "wikidata_id": "Q12303604",
@@ -6034,7 +6060,7 @@
       "avg_visit_minutes": 20,
       "popularity": 47,
       "sitelinks": 6,
-      "pageviews": 1503
+      "pageviews": 1449
     },
     {
       "wikidata_id": "Q12304339",
@@ -6058,9 +6084,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 931
+      "pageviews": 846
     },
     {
       "wikidata_id": "Q12304579",
@@ -6084,61 +6110,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 460
+      "pageviews": 378
     },
     {
-      "wikidata_id": "Q12306304",
-      "osm_id": null,
-      "name_en": "Christmas Møllers Plads",
+      "wikidata_id": "Q12307086",
+      "osm_id": "relation/1437872",
+      "name_en": "Damhus Lake",
       "name_pt": null,
-      "description_en": "road junction in Copenhagen, Denmark",
+      "description_en": "body of water",
       "description_pt": null,
-      "category": "landmark",
-      "lat": 55.6686,
-      "lng": 12.5963,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Amagerbro2_1604_2013.jpg/960px-Amagerbro2_1604_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Niels Rydahl Jensen",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Amagerbro2_1604_2013.jpg",
+      "category": "nature",
+      "lat": 55.675,
+      "lng": 12.4778,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Damhuss%C3%B8en.jpg/960px-Damhuss%C3%B8en.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Magsedal",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Damhuss%C3%B8en.jpg",
       "is_unesco": false,
       "website": null,
-      "wikipedia_en": "Christmas Møllers Plads",
+      "wikipedia_en": "Damhus Lake",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 33,
-      "sitelinks": 3,
-      "pageviews": 438
-    },
-    {
-      "wikidata_id": "Q12307119",
-      "osm_id": "way/154986154",
-      "name_en": "Dan Turèlls Plads",
-      "name_pt": null,
-      "description_en": "square in Copenhagen, Denmark",
-      "description_pt": null,
-      "category": "landmark",
-      "lat": 55.7518,
-      "lng": 12.5191,
-      "image_url": null,
-      "image_author": null,
-      "image_license": null,
-      "image_license_url": null,
-      "image_page_url": null,
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Dan Turèlls Plads",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 23,
-      "sitelinks": 3,
-      "pageviews": 197
+      "avg_visit_minutes": 90,
+      "popularity": 42,
+      "sitelinks": 7,
+      "pageviews": 876
     },
     {
       "wikidata_id": "Q12307746",
@@ -6162,9 +6162,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 50,
       "sitelinks": 5,
-      "pageviews": 2392
+      "pageviews": 1725
     },
     {
       "wikidata_id": "Q12307860",
@@ -6188,9 +6188,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 29,
-      "sitelinks": 4,
-      "pageviews": 310
+      "popularity": 28,
+      "sitelinks": 5,
+      "pageviews": 282
     },
     {
       "wikidata_id": "Q12311297",
@@ -6214,9 +6214,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 31,
       "sitelinks": 7,
-      "pageviews": 420
+      "pageviews": 350
     },
     {
       "wikidata_id": "Q12312786",
@@ -6242,7 +6242,7 @@
       "avg_visit_minutes": 20,
       "popularity": 39,
       "sitelinks": 5,
-      "pageviews": 749
+      "pageviews": 692
     },
     {
       "wikidata_id": "Q12313518",
@@ -6266,9 +6266,9 @@
       "opening_hours": "Sa-Su 10:30-16:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 30,
+      "popularity": 31,
       "sitelinks": 4,
-      "pageviews": 331
+      "pageviews": 354
     },
     {
       "wikidata_id": "Q12314004",
@@ -6294,7 +6294,33 @@
       "avg_visit_minutes": 30,
       "popularity": 44,
       "sitelinks": 5,
-      "pageviews": 1133
+      "pageviews": 1101
+    },
+    {
+      "wikidata_id": "Q12315853",
+      "osm_id": null,
+      "name_en": "Havneholmen",
+      "name_pt": null,
+      "description_en": "area in the harbor of Copenhagen",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.6608,
+      "lng": 12.5631,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Havneholmen_Allerhuset_1.jpg/960px-Havneholmen_Allerhuset_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "kallerna",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Havneholmen_Allerhuset_1.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Havneholmen, Copenhagen",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 44,
+      "sitelinks": 4,
+      "pageviews": 1065
     },
     {
       "wikidata_id": "Q12316099",
@@ -6318,35 +6344,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 32,
+      "popularity": 31,
       "sitelinks": 4,
-      "pageviews": 414
-    },
-    {
-      "wikidata_id": "Q12316105",
-      "osm_id": "way/264255736",
-      "name_en": "Helleruplund Church",
-      "name_pt": null,
-      "description_en": "church building in Gentofte Municipality, Denmark",
-      "description_pt": null,
-      "category": "church",
-      "lat": 55.7363,
-      "lng": 12.5553,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Helleruplund_Kirke_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_author": "Claus B. Storgaard",
-      "image_license": "CC BY-SA 2.5",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.5",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Helleruplund_Kirke_2007.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Helleruplund Church",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 26,
-      "sitelinks": 4,
-      "pageviews": 252
+      "pageviews": 363
     },
     {
       "wikidata_id": "Q12316113",
@@ -6370,35 +6370,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 31,
       "sitelinks": 5,
-      "pageviews": 437
-    },
-    {
-      "wikidata_id": "Q12317563",
-      "osm_id": "way/155731858",
-      "name_en": "Hvidovre Church",
-      "name_pt": null,
-      "description_en": "church building in Hvidovre Municipality, Denmark",
-      "description_pt": null,
-      "category": "church",
-      "lat": 55.65702,
-      "lng": 12.47257,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hvidovre_Kirke_Denmark.jpg/960px-Hvidovre_Kirke_Denmark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Ib Rasmussen",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hvidovre_Kirke_Denmark.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Hvidovre Church",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 26,
-      "sitelinks": 5,
-      "pageviews": 238
+      "pageviews": 367
     },
     {
       "wikidata_id": "Q12318161",
@@ -6422,9 +6396,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 51,
       "sitelinks": 15,
-      "pageviews": 2176
+      "pageviews": 1884
     },
     {
       "wikidata_id": "Q12318607",
@@ -6448,9 +6422,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 37,
       "sitelinks": 4,
-      "pageviews": 564
+      "pageviews": 580
     },
     {
       "wikidata_id": "Q12320685",
@@ -6476,7 +6450,7 @@
       "avg_visit_minutes": 20,
       "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 894
+      "pageviews": 844
     },
     {
       "wikidata_id": "Q12321267",
@@ -6502,7 +6476,7 @@
       "avg_visit_minutes": 30,
       "popularity": 30,
       "sitelinks": 5,
-      "pageviews": 355
+      "pageviews": 339
     },
     {
       "wikidata_id": "Q12321803",
@@ -6526,9 +6500,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 30,
+      "popularity": 29,
       "sitelinks": 6,
-      "pageviews": 358
+      "pageviews": 317
     },
     {
       "wikidata_id": "Q12323100",
@@ -6552,9 +6526,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 54,
       "sitelinks": 4,
-      "pageviews": 2825
+      "pageviews": 2479
     },
     {
       "wikidata_id": "Q12325148",
@@ -6578,9 +6552,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 29,
+      "popularity": 26,
       "sitelinks": 5,
-      "pageviews": 310
+      "pageviews": 231
     },
     {
       "wikidata_id": "Q12325164",
@@ -6606,33 +6580,33 @@
       "avg_visit_minutes": 20,
       "popularity": 48,
       "sitelinks": 5,
-      "pageviews": 1594
+      "pageviews": 1477
     },
     {
-      "wikidata_id": "Q12326330",
-      "osm_id": "way/133757720",
-      "name_en": "Martin's Church",
+      "wikidata_id": "Q12325248",
+      "osm_id": "relation/120139",
+      "name_en": "Lyngby Lake",
       "name_pt": null,
-      "description_en": "church building in Frederiksberg Municipality, Denmark",
+      "description_en": "lake in Lyngby-Taarbæk Municipality, Denmark",
       "description_pt": null,
-      "category": "church",
-      "lat": 55.6799,
-      "lng": 12.55565,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Martin%27s_Church%2C_Copenhagen.jpg/960px-Martin%27s_Church%2C_Copenhagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Ramblersen2",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Martin%27s_Church,_Copenhagen.jpg",
+      "category": "nature",
+      "lat": 55.7742,
+      "lng": 12.4828,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lyngby_S%C3%B8_fra_Lyngby_%C3%85mose%2C_2012-08-26.jpg/960px-Lyngby_S%C3%B8_fra_Lyngby_%C3%85mose%2C_2012-08-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Finn Årup Nielsen",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lyngby_S%C3%B8_fra_Lyngby_%C3%85mose,_2012-08-26.jpg",
       "is_unesco": false,
-      "website": "https://martinskirken.dk/",
-      "wikipedia_en": "Martin's Church, Copenhagen",
+      "website": null,
+      "wikipedia_en": "Lyngby Lake",
       "wikipedia_pt": null,
       "opening_hours": null,
       "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 27,
-      "sitelinks": 4,
-      "pageviews": 262
+      "avg_visit_minutes": 90,
+      "popularity": 35,
+      "sitelinks": 6,
+      "pageviews": 502
     },
     {
       "wikidata_id": "Q12327962",
@@ -6656,9 +6630,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 33,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 445
+      "pageviews": 380
     },
     {
       "wikidata_id": "Q12328309",
@@ -6684,33 +6658,7 @@
       "avg_visit_minutes": 30,
       "popularity": 30,
       "sitelinks": 5,
-      "pageviews": 353
-    },
-    {
-      "wikidata_id": "Q12328467",
-      "osm_id": "way/136103785",
-      "name_en": "Nazareth Church",
-      "name_pt": null,
-      "description_en": "church building in Copenhagen Municipality, Denmark",
-      "description_pt": null,
-      "category": "church",
-      "lat": 55.6973,
-      "lng": 12.5752,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Nazaret_Kirke.jpg/960px-Nazaret_Kirke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Leif Jørgensen",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Nazaret_Kirke.jpg",
-      "is_unesco": false,
-      "website": "https://www.fredensognazaret.dk/",
-      "wikipedia_en": "Nazareth Church, Copenhagen",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 30,
-      "popularity": 26,
-      "sitelinks": 4,
-      "pageviews": 238
+      "pageviews": 318
     },
     {
       "wikidata_id": "Q12329915",
@@ -6734,9 +6682,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 45,
       "sitelinks": 5,
-      "pageviews": 1444
+      "pageviews": 1162
     },
     {
       "wikidata_id": "Q12334064",
@@ -6760,9 +6708,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 52,
       "sitelinks": 6,
-      "pageviews": 2111
+      "pageviews": 2085
     },
     {
       "wikidata_id": "Q12334538",
@@ -6786,9 +6734,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 35,
       "sitelinks": 4,
-      "pageviews": 553
+      "pageviews": 502
     },
     {
       "wikidata_id": "Q12334539",
@@ -6814,7 +6762,7 @@
       "avg_visit_minutes": 30,
       "popularity": 45,
       "sitelinks": 6,
-      "pageviews": 1226
+      "pageviews": 1147
     },
     {
       "wikidata_id": "Q12334548",
@@ -6838,9 +6786,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 42,
       "sitelinks": 5,
-      "pageviews": 997
+      "pageviews": 890
     },
     {
       "wikidata_id": "Q12334625",
@@ -6864,9 +6812,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 667
+      "pageviews": 567
     },
     {
       "wikidata_id": "Q12334628",
@@ -6890,9 +6838,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 616
+      "pageviews": 542
     },
     {
       "wikidata_id": "Q12334631",
@@ -6918,7 +6866,7 @@
       "avg_visit_minutes": 30,
       "popularity": 30,
       "sitelinks": 4,
-      "pageviews": 340
+      "pageviews": 343
     },
     {
       "wikidata_id": "Q12335362",
@@ -6944,7 +6892,7 @@
       "avg_visit_minutes": 30,
       "popularity": 30,
       "sitelinks": 6,
-      "pageviews": 329
+      "pageviews": 337
     },
     {
       "wikidata_id": "Q12335416",
@@ -6968,9 +6916,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 33,
       "sitelinks": 5,
-      "pageviews": 663
+      "pageviews": 432
     },
     {
       "wikidata_id": "Q12336333",
@@ -6996,7 +6944,7 @@
       "avg_visit_minutes": 20,
       "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 435
+      "pageviews": 409
     },
     {
       "wikidata_id": "Q12337691",
@@ -7020,9 +6968,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 32,
+      "popularity": 30,
       "sitelinks": 4,
-      "pageviews": 399
+      "pageviews": 337
     },
     {
       "wikidata_id": "Q12339755",
@@ -7048,7 +6996,7 @@
       "avg_visit_minutes": 20,
       "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 1565
+      "pageviews": 1503
     },
     {
       "wikidata_id": "Q12340524",
@@ -7072,9 +7020,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 32,
+      "popularity": 30,
       "sitelinks": 6,
-      "pageviews": 396
+      "pageviews": 344
     },
     {
       "wikidata_id": "Q12340879",
@@ -7098,9 +7046,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 34,
       "sitelinks": 4,
-      "pageviews": 529
+      "pageviews": 467
     },
     {
       "wikidata_id": "Q12343221",
@@ -7124,7 +7072,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 34,
       "sitelinks": 4,
       "pageviews": 457
     },
@@ -7150,9 +7098,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 59,
       "sitelinks": 5,
-      "pageviews": 4211
+      "pageviews": 3896
     },
     {
       "wikidata_id": "Q15071552",
@@ -7178,7 +7126,7 @@
       "avg_visit_minutes": 20,
       "popularity": 38,
       "sitelinks": 6,
-      "pageviews": 691
+      "pageviews": 654
     },
     {
       "wikidata_id": "Q15221151",
@@ -7202,9 +7150,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 44,
       "sitelinks": 6,
-      "pageviews": 1218
+      "pageviews": 1101
     },
     {
       "wikidata_id": "Q16324332",
@@ -7216,11 +7164,11 @@
       "category": "monument",
       "lat": 55.6792,
       "lng": 12.5718,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Reformationsmonumentet_-_Copenhagen_-_DSC08361.JPG/960px-Reformationsmonumentet_-_Copenhagen_-_DSC08361.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Daderot",
-      "image_license": "CC0",
-      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Reformationsmonumentet_-_Copenhagen_-_DSC08361.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/K%C3%B8benhavn_Dom_Biskupi.jpg/960px-K%C3%B8benhavn_Dom_Biskupi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Andrzej Otrębski",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:K%C3%B8benhavn_Dom_Biskupi.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Reformation Memorial, Copenhagen",
@@ -7228,9 +7176,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 37,
       "sitelinks": 4,
-      "pageviews": 592
+      "pageviews": 578
     },
     {
       "wikidata_id": "Q16957737",
@@ -7254,9 +7202,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 54,
       "sitelinks": 14,
-      "pageviews": 2862
+      "pageviews": 2616
     },
     {
       "wikidata_id": "Q17166231",
@@ -7280,9 +7228,9 @@
       "opening_hours": "May 17-Aug 31 Tu-Su 12:00-16:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 35,
+      "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 503
+      "pageviews": 410
     },
     {
       "wikidata_id": "Q19373582",
@@ -7306,9 +7254,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 34,
+      "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 466
+      "pageviews": 543
     },
     {
       "wikidata_id": "Q19384094",
@@ -7332,9 +7280,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 25,
+      "popularity": 31,
       "sitelinks": 11,
-      "pageviews": 222
+      "pageviews": 357
     },
     {
       "wikidata_id": "Q19387144",
@@ -7358,9 +7306,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 44,
       "sitelinks": 4,
-      "pageviews": 1305
+      "pageviews": 1076
     },
     {
       "wikidata_id": "Q20015988",
@@ -7386,7 +7334,7 @@
       "avg_visit_minutes": 20,
       "popularity": 47,
       "sitelinks": 4,
-      "pageviews": 1424
+      "pageviews": 1364
     },
     {
       "wikidata_id": "Q21250772",
@@ -7410,9 +7358,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 37,
       "sitelinks": 4,
-      "pageviews": 685
+      "pageviews": 598
     },
     {
       "wikidata_id": "Q22693329",
@@ -7436,9 +7384,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 29,
+      "popularity": 27,
       "sitelinks": 5,
-      "pageviews": 309
+      "pageviews": 259
     },
     {
       "wikidata_id": "Q23754075",
@@ -7462,9 +7410,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 36,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 549
+      "pageviews": 463
     },
     {
       "wikidata_id": "Q23754124",
@@ -7488,9 +7436,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 37,
+      "popularity": 35,
       "sitelinks": 5,
-      "pageviews": 598
+      "pageviews": 487
     },
     {
       "wikidata_id": "Q26037130",
@@ -7514,9 +7462,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 51,
       "sitelinks": 4,
-      "pageviews": 2248
+      "pageviews": 1971
     },
     {
       "wikidata_id": "Q28225231",
@@ -7542,7 +7490,7 @@
       "avg_visit_minutes": 30,
       "popularity": 43,
       "sitelinks": 4,
-      "pageviews": 1047
+      "pageviews": 967
     },
     {
       "wikidata_id": "Q30241922",
@@ -7568,7 +7516,7 @@
       "avg_visit_minutes": 20,
       "popularity": 28,
       "sitelinks": 4,
-      "pageviews": 298
+      "pageviews": 271
     },
     {
       "wikidata_id": "Q30591194",
@@ -7592,9 +7540,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 47,
       "sitelinks": 4,
-      "pageviews": 1596
+      "pageviews": 1443
     },
     {
       "wikidata_id": "Q55635301",
@@ -7618,9 +7566,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 35,
       "sitelinks": 4,
-      "pageviews": 369
+      "pageviews": 507
     },
     {
       "wikidata_id": "Q55748850",
@@ -7644,9 +7592,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 48,
       "sitelinks": 6,
-      "pageviews": 1801
+      "pageviews": 1470
     },
     {
       "wikidata_id": "Q60054298",
@@ -7670,9 +7618,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 45,
       "sitelinks": 4,
-      "pageviews": 1359
+      "pageviews": 1178
     },
     {
       "wikidata_id": "Q60227324",
@@ -7696,9 +7644,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 380
+      "pageviews": 382
     },
     {
       "wikidata_id": "Q60537471",
@@ -7724,7 +7672,33 @@
       "avg_visit_minutes": 20,
       "popularity": 54,
       "sitelinks": 5,
-      "pageviews": 2615
+      "pageviews": 2458
+    },
+    {
+      "wikidata_id": "Q61638237",
+      "osm_id": "node/6646676087",
+      "name_en": "I Am Queen Mary",
+      "name_pt": null,
+      "description_en": "artwork by Jeannettee Ehlers and La Vaughn Belle",
+      "description_pt": null,
+      "category": "monument",
+      "lat": 55.6862083,
+      "lng": 12.5976528,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Vestindisk_Pakhus_april_2018.jpg/960px-Vestindisk_Pakhus_april_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Orf3us",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Vestindisk_Pakhus_april_2018.jpg",
+      "is_unesco": false,
+      "website": "https://www.iamqueenmary.com",
+      "wikipedia_en": "I Am Queen Mary",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 53,
+      "sitelinks": 4,
+      "pageviews": 2367
     },
     {
       "wikidata_id": "Q65769675",
@@ -7748,9 +7722,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 46,
       "sitelinks": 4,
-      "pageviews": 1402
+      "pageviews": 1328
+    },
+    {
+      "wikidata_id": "Q67669914",
+      "osm_id": "relation/5652791",
+      "name_en": "Prøvestenen",
+      "name_pt": null,
+      "description_en": "artificial island off Copenhagen",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 55.6758,
+      "lng": 12.6364,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Pr%C3%B8vestenen_aerial_2017.jpg/960px-Pr%C3%B8vestenen_aerial_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Andrzej Otrębski",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%B8vestenen_aerial_2017.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Prøvestenen, Copenhagen",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 45,
+      "sitelinks": 5,
+      "pageviews": 1196
     },
     {
       "wikidata_id": "Q77438579",
@@ -7774,9 +7774,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 28,
+      "popularity": 26,
       "sitelinks": 4,
-      "pageviews": 293
+      "pageviews": 246
     },
     {
       "wikidata_id": "Q137613610",
@@ -7800,9 +7800,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 39,
       "sitelinks": 4,
-      "pageviews": 580
+      "pageviews": 708
     }
   ]
 }

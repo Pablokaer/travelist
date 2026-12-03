@@ -1,7 +1,7 @@
 {
   "city": "sao-paulo",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": "Tu-Su 10:00-18:00; Th 10:00-20:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 99,
+      "popularity": 100,
       "sitelinks": 65,
-      "pageviews": 46742
+      "pageviews": 46276
     },
     {
       "wikidata_id": "Q212248",
@@ -50,11 +50,11 @@
       "wikipedia_en": "Ibirapuera Park",
       "wikipedia_pt": "Parque Ibirapuera",
       "opening_hours": "05:00-24:00",
-      "fee": null,
+      "fee": "no",
       "avg_visit_minutes": 45,
       "popularity": 98,
       "sitelinks": 36,
-      "pageviews": 44588
+      "pageviews": 40949
     },
     {
       "wikidata_id": "Q371803",
@@ -78,9 +78,9 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 96,
+      "popularity": 97,
       "sitelinks": 13,
-      "pageviews": 39820
+      "pageviews": 37154
     },
     {
       "wikidata_id": "Q590552",
@@ -104,9 +104,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 60,
+      "popularity": 61,
       "sitelinks": 4,
-      "pageviews": 2513
+      "pageviews": 2145
     },
     {
       "wikidata_id": "Q758948",
@@ -130,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 67,
+      "popularity": 68,
       "sitelinks": 7,
-      "pageviews": 4240
+      "pageviews": 3633
     },
     {
       "wikidata_id": "Q971299",
@@ -156,17 +156,17 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 87,
+      "popularity": 88,
       "sitelinks": 21,
-      "pageviews": 19762
+      "pageviews": 17771
     },
     {
       "wikidata_id": "Q1050668",
       "osm_id": "way/8093737",
       "name_en": "São Paulo Cathedral",
       "name_pt": "Catedral Metropolitana de São Paulo",
-      "description_en": "cathedral in Brazil",
-      "description_pt": "Igreja na cidade de São Paulo",
+      "description_en": "cathedral in São Paulo city, Brazil",
+      "description_pt": "catedral na cidade de São Paulo, Brasil",
       "category": "church",
       "lat": -23.551247,
       "lng": -46.634374,
@@ -184,7 +184,7 @@
       "avg_visit_minutes": 30,
       "popularity": 100,
       "sitelinks": 25,
-      "pageviews": 51900
+      "pageviews": 48002
     },
     {
       "wikidata_id": "Q1075303",
@@ -208,9 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 88,
+      "popularity": 89,
       "sitelinks": 24,
-      "pageviews": 20779
+      "pageviews": 19740
     },
     {
       "wikidata_id": "Q1336317",
@@ -234,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 66,
+      "popularity": 68,
       "sitelinks": 6,
-      "pageviews": 4087
+      "pageviews": 3633
     },
     {
       "wikidata_id": "Q1569524",
@@ -260,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 65,
       "sitelinks": 4,
-      "pageviews": 2881
+      "pageviews": 2871
     },
     {
       "wikidata_id": "Q1581634",
@@ -286,9 +286,9 @@
       "opening_hours": "Tu-Su 10:00-18:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 68,
+      "popularity": 70,
       "sitelinks": 13,
-      "pageviews": 4623
+      "pageviews": 4269
     },
     {
       "wikidata_id": "Q1617472",
@@ -312,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 87,
+      "popularity": 89,
       "sitelinks": 6,
-      "pageviews": 19501
+      "pageviews": 19898
     },
     {
       "wikidata_id": "Q1719097",
@@ -338,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 67,
+      "popularity": 68,
       "sitelinks": 7,
-      "pageviews": 4173
+      "pageviews": 3670
     },
     {
       "wikidata_id": "Q1920091",
@@ -364,9 +364,9 @@
       "opening_hours": "Tu-Su 09:00-18:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 79,
+      "popularity": 80,
       "sitelinks": 9,
-      "pageviews": 10491
+      "pageviews": 9608
     },
     {
       "wikidata_id": "Q1954360",
@@ -390,9 +390,9 @@
       "opening_hours": "We-Mo 11:00-19:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 61,
+      "popularity": 64,
       "sitelinks": 6,
-      "pageviews": 2839
+      "pageviews": 2595
     },
     {
       "wikidata_id": "Q1954391",
@@ -405,7 +405,7 @@
       "lat": -23.5302778,
       "lng": -46.6312222,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Museu_de_Arte_Sacra_de_S%C3%A3o_Paulo.jpg/960px-Museu_de_Arte_Sacra_de_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Museu_de_Arte_Sacra_de_S%C3%A3o_Paulo.jpg",
@@ -416,13 +416,13 @@
       "opening_hours": "Tu-Su 09:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 63,
+      "popularity": 66,
       "sitelinks": 7,
-      "pageviews": 3303
+      "pageviews": 3048
     },
     {
       "wikidata_id": "Q2010303",
-      "osm_id": "way/122735123",
+      "osm_id": "relation/22232180",
       "name_en": "Vibra São Paulo",
       "name_pt": "Vibra São Paulo",
       "description_en": "theatre in São Paulo, Brazil",
@@ -444,12 +444,12 @@
       "avg_visit_minutes": 30,
       "popularity": 83,
       "sitelinks": 6,
-      "pageviews": 14211
+      "pageviews": 12613
     },
     {
       "wikidata_id": "Q2046360",
       "osm_id": "node/407242760",
-      "name_en": "Museum of Archeology and Ethnology of the University of São Paulo",
+      "name_en": "Museum of Archaeology and Ethnology of the University of São Paulo",
       "name_pt": "Museu de Arqueologia e Etnologia da Universidade de São Paulo",
       "description_en": "museum in São Paulo",
       "description_pt": "museu em São Paulo",
@@ -468,9 +468,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 61,
+      "popularity": 62,
       "sitelinks": 6,
-      "pageviews": 2832
+      "pageviews": 2279
     },
     {
       "wikidata_id": "Q2054028",
@@ -494,9 +494,9 @@
       "opening_hours": "06:00-18:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 76,
+      "popularity": 78,
       "sitelinks": 6,
-      "pageviews": 8579
+      "pageviews": 7975
     },
     {
       "wikidata_id": "Q2095209",
@@ -509,7 +509,7 @@
       "lat": -23.5344444,
       "lng": -46.6338889,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Pinacoteca_de_S%C3%A3o_Paulo%2C_Brazil.jpg/960px-Pinacoteca_de_S%C3%A3o_Paulo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Pinacoteca_de_S%C3%A3o_Paulo,_Brazil.jpg",
@@ -522,7 +522,7 @@
       "avg_visit_minutes": 90,
       "popularity": 89,
       "sitelinks": 17,
-      "pageviews": 22430
+      "pageviews": 20504
     },
     {
       "wikidata_id": "Q2297627",
@@ -535,7 +535,7 @@
       "lat": -23.5452778,
       "lng": -46.6386111,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg/960px-Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC0",
       "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg",
@@ -546,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 89,
+      "popularity": 90,
       "sitelinks": 20,
-      "pageviews": 22828
+      "pageviews": 21060
     },
     {
       "wikidata_id": "Q2356412",
@@ -567,14 +567,14 @@
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Pacaembu_entrance-2007-10-02.jpg",
       "is_unesco": false,
       "website": "http://www.museudofutebol.org.br/",
-      "wikipedia_en": "Football Museum",
+      "wikipedia_en": "Football Museum (São Paulo)",
       "wikipedia_pt": "Museu do Futebol (São Paulo)",
       "opening_hours": "Tu-Su 09:00-17:00; PH 10:00-17:00; Mo off; PH Mo off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 70,
+      "popularity": 67,
       "sitelinks": 6,
-      "pageviews": 5481
+      "pageviews": 3268
     },
     {
       "wikidata_id": "Q2422478",
@@ -600,7 +600,7 @@
       "avg_visit_minutes": 90,
       "popularity": 75,
       "sitelinks": 15,
-      "pageviews": 7605
+      "pageviews": 6539
     },
     {
       "wikidata_id": "Q2500246",
@@ -624,14 +624,14 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 87,
+      "popularity": 88,
       "sitelinks": 12,
-      "pageviews": 18831
+      "pageviews": 18395
     },
     {
       "wikidata_id": "Q2557770",
       "osm_id": "way/27030314",
-      "name_en": "Museum of Contemporary Art, University of São Paulo",
+      "name_en": "Museum of Contemporary Art of the University of São Paulo",
       "name_pt": "Museu de Arte Contemporânea da Universidade de São Paulo",
       "description_en": "art museum in São Paulo, Brazil",
       "description_pt": "Museu em São Paulo, Brasil",
@@ -650,13 +650,13 @@
       "opening_hours": "Tu-Su 10:00-21:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 69,
+      "popularity": 71,
       "sitelinks": 10,
-      "pageviews": 4898
+      "pageviews": 4493
     },
     {
       "wikidata_id": "Q2820368",
-      "osm_id": "relation/4611189",
+      "osm_id": null,
       "name_en": "Mosteiro de São Bento",
       "name_pt": "Mosteiro de São Bento",
       "description_en": "monastery in São Paulo",
@@ -673,12 +673,12 @@
       "website": "http://www.mosteiro.org.br/index2.asp",
       "wikipedia_en": "Mosteiro de São Bento (São Paulo)",
       "wikipedia_pt": "Mosteiro de São Bento (São Paulo)",
-      "opening_hours": "Mo-Fr 06:00-18:00; Th off; Sa-Su 06:00-12:00,16:00-18:00",
+      "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 89,
+      "popularity": 90,
       "sitelinks": 10,
-      "pageviews": 23196
+      "pageviews": 21835
     },
     {
       "wikidata_id": "Q2880208",
@@ -691,7 +691,7 @@
       "lat": -23.550535,
       "lng": -46.633479,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Catedral_da_S%C3%A9%2C_S%C3%A3o_Paulo.jpg/960px-Catedral_da_S%C3%A9%2C_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC0",
       "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Catedral_da_S%C3%A9,_S%C3%A3o_Paulo.jpg",
@@ -702,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 83,
+      "popularity": 84,
       "sitelinks": 11,
-      "pageviews": 14261
+      "pageviews": 13740
     },
     {
       "wikidata_id": "Q2914788",
@@ -730,7 +730,7 @@
       "avg_visit_minutes": 20,
       "popularity": 86,
       "sitelinks": 10,
-      "pageviews": 17914
+      "pageviews": 16148
     },
     {
       "wikidata_id": "Q2914792",
@@ -756,7 +756,7 @@
       "avg_visit_minutes": 20,
       "popularity": 89,
       "sitelinks": 13,
-      "pageviews": 22044
+      "pageviews": 20094
     },
     {
       "wikidata_id": "Q2916105",
@@ -780,9 +780,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 90,
+      "popularity": 91,
       "sitelinks": 13,
-      "pageviews": 24887
+      "pageviews": 23220
     },
     {
       "wikidata_id": "Q2923400",
@@ -806,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 53,
+      "popularity": 56,
       "sitelinks": 4,
-      "pageviews": 1547
+      "pageviews": 1375
     },
     {
       "wikidata_id": "Q2993016",
@@ -832,9 +832,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 62,
       "sitelinks": 5,
-      "pageviews": 2632
+      "pageviews": 2260
     },
     {
       "wikidata_id": "Q3028205",
@@ -858,9 +858,9 @@
       "opening_hours": "09:00-18:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 68,
+      "popularity": 69,
       "sitelinks": 7,
-      "pageviews": 4615
+      "pageviews": 3975
     },
     {
       "wikidata_id": "Q3028259",
@@ -884,9 +884,9 @@
       "opening_hours": "Mo-Su 09:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 68,
+      "popularity": 70,
       "sitelinks": 8,
-      "pageviews": 4635
+      "pageviews": 4166
     },
     {
       "wikidata_id": "Q3112581",
@@ -910,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 89,
+      "popularity": 90,
       "sitelinks": 12,
-      "pageviews": 22561
+      "pageviews": 21278
     },
     {
       "wikidata_id": "Q3243994",
@@ -936,9 +936,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 79,
+      "popularity": 80,
       "sitelinks": 8,
-      "pageviews": 10840
+      "pageviews": 9951
     },
     {
       "wikidata_id": "Q3363931",
@@ -962,9 +962,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 70,
+      "popularity": 72,
       "sitelinks": 5,
-      "pageviews": 5278
+      "pageviews": 4959
     },
     {
       "wikidata_id": "Q3364798",
@@ -977,7 +977,7 @@
       "lat": -23.6508889,
       "lng": -46.6205,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/S%C3%A3o_Paulo_Zoo_welcome_view.jpg/960px-S%C3%A3o_Paulo_Zoo_welcome_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC0",
       "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Zoo_welcome_view.jpg",
@@ -988,9 +988,9 @@
       "opening_hours": "Mo-Su,PH 09:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 80,
+      "popularity": 81,
       "sitelinks": 8,
-      "pageviews": 11285
+      "pageviews": 10423
     },
     {
       "wikidata_id": "Q3457241",
@@ -1014,9 +1014,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 67,
+      "popularity": 68,
       "sitelinks": 4,
-      "pageviews": 4209
+      "pageviews": 3705
     },
     {
       "wikidata_id": "Q3517616",
@@ -1042,7 +1042,7 @@
       "avg_visit_minutes": 30,
       "popularity": 94,
       "sitelinks": 6,
-      "pageviews": 31968
+      "pageviews": 30213
     },
     {
       "wikidata_id": "Q3676953",
@@ -1066,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 64,
+      "popularity": 67,
       "sitelinks": 4,
-      "pageviews": 3541
+      "pageviews": 3356
     },
     {
       "wikidata_id": "Q3854482",
@@ -1092,9 +1092,9 @@
       "opening_hours": "Tu-Sa 09:00-17:00; Su 10:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 68,
+      "popularity": 70,
       "sitelinks": 7,
-      "pageviews": 4794
+      "pageviews": 4420
     },
     {
       "wikidata_id": "Q4193904",
@@ -1118,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 63,
+      "popularity": 65,
       "sitelinks": 7,
-      "pageviews": 3121
+      "pageviews": 2811
     },
     {
       "wikidata_id": "Q4780836",
@@ -1144,9 +1144,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 53,
       "sitelinks": 5,
-      "pageviews": 1161
+      "pageviews": 1082
     },
     {
       "wikidata_id": "Q4868425",
@@ -1170,9 +1170,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 54,
       "sitelinks": 5,
-      "pageviews": 1235
+      "pageviews": 1145
     },
     {
       "wikidata_id": "Q4868431",
@@ -1196,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
+      "popularity": 60,
       "sitelinks": 10,
-      "pageviews": 2022
+      "pageviews": 1863
     },
     {
       "wikidata_id": "Q5051802",
@@ -1222,9 +1222,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 72,
+      "popularity": 75,
       "sitelinks": 13,
-      "pageviews": 6366
+      "pageviews": 6172
     },
     {
       "wikidata_id": "Q5051803",
@@ -1248,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 64,
+      "popularity": 66,
       "sitelinks": 6,
-      "pageviews": 3389
+      "pageviews": 3241
     },
     {
       "wikidata_id": "Q5058737",
@@ -1274,9 +1274,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 54,
       "sitelinks": 3,
-      "pageviews": 1179
+      "pageviews": 1145
     },
     {
       "wikidata_id": "Q5120822",
@@ -1300,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 77,
-      "sitelinks": 4,
-      "pageviews": 9042
+      "popularity": 78,
+      "sitelinks": 5,
+      "pageviews": 8381
     },
     {
       "wikidata_id": "Q5163155",
@@ -1326,9 +1326,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 61,
       "sitelinks": 4,
-      "pageviews": 2240
+      "pageviews": 2084
     },
     {
       "wikidata_id": "Q5368756",
@@ -1352,9 +1352,9 @@
       "opening_hours": "We-Su 14:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 63,
+      "popularity": 65,
       "sitelinks": 4,
-      "pageviews": 3297
+      "pageviews": 2848
     },
     {
       "wikidata_id": "Q5465184",
@@ -1378,9 +1378,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 68,
+      "popularity": 69,
       "sitelinks": 4,
-      "pageviews": 4714
+      "pageviews": 4100
     },
     {
       "wikidata_id": "Q5648446",
@@ -1393,7 +1393,7 @@
       "lat": -23.5429611,
       "lng": -46.6352639,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Viaduto_Santa_Ifigenia_in_Sao_Paulo.jpg/960px-Viaduto_Santa_Ifigenia_in_Sao_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC0",
       "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Viaduto_Santa_Ifigenia_in_Sao_Paulo.jpg",
@@ -1404,9 +1404,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 73,
+      "popularity": 74,
       "sitelinks": 4,
-      "pageviews": 6757
+      "pageviews": 5995
     },
     {
       "wikidata_id": "Q5817032",
@@ -1430,9 +1430,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 67,
+      "popularity": 70,
       "sitelinks": 5,
-      "pageviews": 4211
+      "pageviews": 4137
     },
     {
       "wikidata_id": "Q5994022",
@@ -1456,9 +1456,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
+      "popularity": 67,
       "sitelinks": 7,
-      "pageviews": 3737
+      "pageviews": 3315
     },
     {
       "wikidata_id": "Q5994088",
@@ -1482,9 +1482,9 @@
       "opening_hours": "Mo-Fr 08:00-14:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 69,
+      "popularity": 70,
       "sitelinks": 4,
-      "pageviews": 4829
+      "pageviews": 4470
     },
     {
       "wikidata_id": "Q5994207",
@@ -1508,9 +1508,9 @@
       "opening_hours": "09:00-17:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 69,
+      "popularity": 70,
       "sitelinks": 5,
-      "pageviews": 4830
+      "pageviews": 4298
     },
     {
       "wikidata_id": "Q5994217",
@@ -1523,7 +1523,7 @@
       "lat": -23.535,
       "lng": -46.6331,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Par%C3%B3quia_S%C3%A3o_Crist%C3%B3v%C3%A3o%2C_Sao_Paulo_city%2C_Brazil_09011_37.jpg/960px-Par%C3%B3quia_S%C3%A3o_Crist%C3%B3v%C3%A3o%2C_Sao_Paulo_city%2C_Brazil_09011_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC0",
       "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Par%C3%B3quia_S%C3%A3o_Crist%C3%B3v%C3%A3o,_Sao_Paulo_city,_Brazil_09011_37.jpg",
@@ -1534,9 +1534,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 54,
+      "popularity": 56,
       "sitelinks": 4,
-      "pageviews": 1630
+      "pageviews": 1437
     },
     {
       "wikidata_id": "Q5994328",
@@ -1560,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 52,
+      "popularity": 54,
       "sitelinks": 3,
-      "pageviews": 1380
+      "pageviews": 1170
     },
     {
       "wikidata_id": "Q7141450",
@@ -1586,9 +1586,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 53,
+      "popularity": 56,
       "sitelinks": 4,
-      "pageviews": 1520
+      "pageviews": 1423
     },
     {
       "wikidata_id": "Q7141452",
@@ -1612,9 +1612,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
+      "popularity": 49,
       "sitelinks": 2,
-      "pageviews": 896
+      "pageviews": 813
     },
     {
       "wikidata_id": "Q7141456",
@@ -1638,9 +1638,9 @@
       "opening_hours": "Mo-Fr 09:00-18:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 43,
       "sitelinks": 2,
-      "pageviews": 553
+      "pageviews": 499
     },
     {
       "wikidata_id": "Q7141457",
@@ -1664,9 +1664,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 631
+      "pageviews": 591
     },
     {
       "wikidata_id": "Q7141459",
@@ -1690,9 +1690,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 41,
       "sitelinks": 2,
-      "pageviews": 438
+      "pageviews": 411
     },
     {
       "wikidata_id": "Q7141460",
@@ -1716,9 +1716,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 3,
-      "pageviews": 639
+      "pageviews": 550
     },
     {
       "wikidata_id": "Q7141461",
@@ -1742,9 +1742,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 41,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 594
+      "pageviews": 578
     },
     {
       "wikidata_id": "Q7141463",
@@ -1768,9 +1768,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 53,
+      "popularity": 56,
       "sitelinks": 3,
-      "pageviews": 1465
+      "pageviews": 1426
     },
     {
       "wikidata_id": "Q7691898",
@@ -1794,9 +1794,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 66,
+      "popularity": 67,
       "sitelinks": 4,
-      "pageviews": 3846
+      "pageviews": 3461
     },
     {
       "wikidata_id": "Q7691925",
@@ -1820,9 +1820,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 56,
+      "popularity": 59,
       "sitelinks": 2,
-      "pageviews": 1888
+      "pageviews": 1763
     },
     {
       "wikidata_id": "Q7691928",
@@ -1846,9 +1846,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 52,
       "sitelinks": 3,
-      "pageviews": 1076
+      "pageviews": 1027
     },
     {
       "wikidata_id": "Q7691938",
@@ -1874,7 +1874,7 @@
       "avg_visit_minutes": 30,
       "popularity": 76,
       "sitelinks": 3,
-      "pageviews": 8327
+      "pageviews": 7191
     },
     {
       "wikidata_id": "Q7691945",
@@ -1898,9 +1898,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 61,
+      "popularity": 63,
       "sitelinks": 3,
-      "pageviews": 2804
+      "pageviews": 2407
     },
     {
       "wikidata_id": "Q7691953",
@@ -1924,9 +1924,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 54,
+      "popularity": 58,
       "sitelinks": 5,
-      "pageviews": 1616
+      "pageviews": 1586
     },
     {
       "wikidata_id": "Q7691959",
@@ -1950,9 +1950,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 56,
+      "popularity": 59,
       "sitelinks": 4,
-      "pageviews": 1916
+      "pageviews": 1741
     },
     {
       "wikidata_id": "Q7691974",
@@ -1976,9 +1976,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 53,
+      "popularity": 55,
       "sitelinks": 3,
-      "pageviews": 1468
+      "pageviews": 1317
     },
     {
       "wikidata_id": "Q7924455",
@@ -2002,9 +2002,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 81,
+      "popularity": 83,
       "sitelinks": 5,
-      "pageviews": 12357
+      "pageviews": 11991
     },
     {
       "wikidata_id": "Q8341735",
@@ -2026,11 +2026,11 @@
       "wikipedia_en": "Casa das Rosas",
       "wikipedia_pt": "Casa das Rosas",
       "opening_hours": "Tu-Su 10:00-22:00; Sa 10:00-18:00",
-      "fee": null,
+      "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 75,
+      "popularity": 77,
       "sitelinks": 5,
-      "pageviews": 8051
+      "pageviews": 7398
     },
     {
       "wikidata_id": "Q8343769",
@@ -2054,9 +2054,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 80,
+      "popularity": 81,
       "sitelinks": 9,
-      "pageviews": 11478
+      "pageviews": 10735
     },
     {
       "wikidata_id": "Q8779095",
@@ -2080,9 +2080,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 48,
+      "popularity": 51,
       "sitelinks": 3,
-      "pageviews": 995
+      "pageviews": 920
     },
     {
       "wikidata_id": "Q9007709",
@@ -2106,9 +2106,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 75,
+      "popularity": 76,
       "sitelinks": 4,
-      "pageviews": 7743
+      "pageviews": 7175
     },
     {
       "wikidata_id": "Q9047127",
@@ -2132,9 +2132,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 46,
       "sitelinks": 3,
-      "pageviews": 728
+      "pageviews": 643
     },
     {
       "wikidata_id": "Q9054624",
@@ -2158,9 +2158,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 75,
-      "popularity": 84,
+      "popularity": 87,
       "sitelinks": 8,
-      "pageviews": 15617
+      "pageviews": 16792
     },
     {
       "wikidata_id": "Q9055871",
@@ -2184,9 +2184,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 73,
+      "popularity": 75,
       "sitelinks": 5,
-      "pageviews": 6599
+      "pageviews": 6230
     },
     {
       "wikidata_id": "Q9092315",
@@ -2210,9 +2210,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 83,
+      "popularity": 85,
       "sitelinks": 6,
-      "pageviews": 14055
+      "pageviews": 13960
     },
     {
       "wikidata_id": "Q9650988",
@@ -2236,9 +2236,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 79,
+      "popularity": 82,
       "sitelinks": 2,
-      "pageviews": 10635
+      "pageviews": 11579
     },
     {
       "wikidata_id": "Q9698043",
@@ -2262,9 +2262,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
+      "popularity": 65,
       "sitelinks": 2,
-      "pageviews": 3077
+      "pageviews": 2969
     },
     {
       "wikidata_id": "Q9698096",
@@ -2288,9 +2288,9 @@
       "opening_hours": "Tu-Su 10:00-18:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 618
+      "pageviews": 572
     },
     {
       "wikidata_id": "Q9698123",
@@ -2314,9 +2314,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 57,
       "sitelinks": 3,
-      "pageviews": 1599
+      "pageviews": 1502
     },
     {
       "wikidata_id": "Q9709757",
@@ -2340,9 +2340,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 58,
+      "popularity": 60,
       "sitelinks": 5,
-      "pageviews": 2113
+      "pageviews": 1928
     },
     {
       "wikidata_id": "Q9754614",
@@ -2366,16 +2366,16 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 47,
+      "popularity": 50,
       "sitelinks": 1,
-      "pageviews": 968
+      "pageviews": 833
     },
     {
       "wikidata_id": "Q10275655",
       "osm_id": "way/520680590",
-      "name_en": "Estação Ciência da Universidade de São Paulo",
+      "name_en": "Science Station of the University of São Paulo",
       "name_pt": "Estação Ciência da Universidade de São Paulo",
-      "description_en": "museum in São Paulo, São Paulo",
+      "description_en": "museum in São Paulo, Brazil",
       "description_pt": "museu em São Paulo, São Paulo",
       "category": "museum",
       "lat": -23.5208333,
@@ -2392,9 +2392,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 50,
+      "popularity": 53,
       "sitelinks": 2,
-      "pageviews": 1184
+      "pageviews": 1066
     },
     {
       "wikidata_id": "Q10286362",
@@ -2418,9 +2418,9 @@
       "opening_hours": "Tu-Su 10:00-17:30",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 61,
+      "popularity": 63,
       "sitelinks": 2,
-      "pageviews": 2806
+      "pageviews": 2493
     },
     {
       "wikidata_id": "Q10295886",
@@ -2444,9 +2444,9 @@
       "opening_hours": "07:00-19:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 67,
+      "popularity": 69,
       "sitelinks": 8,
-      "pageviews": 4341
+      "pageviews": 4068
     },
     {
       "wikidata_id": "Q10298610",
@@ -2470,9 +2470,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 56,
       "sitelinks": 2,
-      "pageviews": 1435
+      "pageviews": 1340
     },
     {
       "wikidata_id": "Q10299988",
@@ -2496,9 +2496,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 40,
       "sitelinks": 2,
-      "pageviews": 454
+      "pageviews": 395
     },
     {
       "wikidata_id": "Q10300161",
@@ -2522,9 +2522,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 74,
+      "popularity": 75,
       "sitelinks": 4,
-      "pageviews": 7521
+      "pageviews": 6673
     },
     {
       "wikidata_id": "Q10300308",
@@ -2548,9 +2548,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
+      "popularity": 59,
       "sitelinks": 3,
-      "pageviews": 1982
+      "pageviews": 1745
     },
     {
       "wikidata_id": "Q10304900",
@@ -2574,9 +2574,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 63,
       "sitelinks": 2,
-      "pageviews": 2612
+      "pageviews": 2377
     },
     {
       "wikidata_id": "Q10316335",
@@ -2600,9 +2600,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 47,
       "sitelinks": 2,
-      "pageviews": 702
+      "pageviews": 660
     },
     {
       "wikidata_id": "Q10316343",
@@ -2626,9 +2626,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 70,
+      "popularity": 72,
       "sitelinks": 3,
-      "pageviews": 5362
+      "pageviews": 5087
     },
     {
       "wikidata_id": "Q10316353",
@@ -2652,9 +2652,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 65,
       "sitelinks": 4,
-      "pageviews": 2916
+      "pageviews": 2798
     },
     {
       "wikidata_id": "Q10316365",
@@ -2678,9 +2678,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 72,
+      "popularity": 75,
       "sitelinks": 4,
-      "pageviews": 6493
+      "pageviews": 6325
     },
     {
       "wikidata_id": "Q10316370",
@@ -2704,9 +2704,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 52,
       "sitelinks": 2,
-      "pageviews": 976
+      "pageviews": 990
     },
     {
       "wikidata_id": "Q10316379",
@@ -2730,9 +2730,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 68,
       "sitelinks": 4,
-      "pageviews": 3746
+      "pageviews": 3590
     },
     {
       "wikidata_id": "Q10325364",
@@ -2756,9 +2756,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 72,
+      "popularity": 74,
       "sitelinks": 5,
-      "pageviews": 6413
+      "pageviews": 6034
     },
     {
       "wikidata_id": "Q10328557",
@@ -2782,9 +2782,9 @@
       "opening_hours": "Mo-Su 10:00-18:00; Tu off",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 61,
       "sitelinks": 3,
-      "pageviews": 2084
+      "pageviews": 2012
     },
     {
       "wikidata_id": "Q10328794",
@@ -2808,9 +2808,9 @@
       "opening_hours": "Mo-Sa 08:00-18:00",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 46,
       "sitelinks": 2,
-      "pageviews": 722
+      "pageviews": 647
     },
     {
       "wikidata_id": "Q10328971",
@@ -2834,17 +2834,17 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 67,
       "sitelinks": 13,
-      "pageviews": 3629
+      "pageviews": 3479
     },
     {
       "wikidata_id": "Q10330622",
       "osm_id": null,
       "name_en": "Mirante de Santana",
       "name_pt": "Mirante de Santana",
-      "description_en": null,
-      "description_pt": null,
+      "description_en": "weather station in the city of São Paulo",
+      "description_pt": "estação meteorológica na cidade de São Paulo",
       "category": "landmark",
       "lat": -23.4961111,
       "lng": -46.6197222,
@@ -2860,9 +2860,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
-      "sitelinks": 1,
-      "pageviews": 2244
+      "popularity": 61,
+      "sitelinks": 2,
+      "pageviews": 2056
     },
     {
       "wikidata_id": "Q10332144",
@@ -2886,9 +2886,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
-      "sitelinks": 4,
-      "pageviews": 2726
+      "popularity": 63,
+      "sitelinks": 5,
+      "pageviews": 2519
     },
     {
       "wikidata_id": "Q10332148",
@@ -2912,9 +2912,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
+      "popularity": 66,
       "sitelinks": 5,
-      "pageviews": 3244
+      "pageviews": 3127
     },
     {
       "wikidata_id": "Q10332158",
@@ -2938,9 +2938,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 639
+      "pageviews": 598
     },
     {
       "wikidata_id": "Q10333372",
@@ -2964,9 +2964,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 49,
       "sitelinks": 2,
-      "pageviews": 986
+      "pageviews": 821
     },
     {
       "wikidata_id": "Q10333377",
@@ -2990,9 +2990,9 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 68,
+      "popularity": 69,
       "sitelinks": 9,
-      "pageviews": 4781
+      "pageviews": 4017
     },
     {
       "wikidata_id": "Q10333385",
@@ -3016,9 +3016,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 53,
+      "popularity": 56,
       "sitelinks": 3,
-      "pageviews": 1511
+      "pageviews": 1414
     },
     {
       "wikidata_id": "Q10333410",
@@ -3042,9 +3042,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 49,
+      "popularity": 51,
       "sitelinks": 3,
-      "pageviews": 1108
+      "pageviews": 919
     },
     {
       "wikidata_id": "Q10333445",
@@ -3068,9 +3068,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 55,
+      "popularity": 58,
       "sitelinks": 2,
-      "pageviews": 1756
+      "pageviews": 1675
     },
     {
       "wikidata_id": "Q10333490",
@@ -3094,9 +3094,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 37,
       "sitelinks": 2,
-      "pageviews": 357
+      "pageviews": 309
     },
     {
       "wikidata_id": "Q10333505",
@@ -3120,9 +3120,9 @@
       "opening_hours": "Tu-Su 13:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 61,
+      "popularity": 63,
       "sitelinks": 3,
-      "pageviews": 2690
+      "pageviews": 2370
     },
     {
       "wikidata_id": "Q10333541",
@@ -3146,9 +3146,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 697
+      "pageviews": 564
     },
     {
       "wikidata_id": "Q10333659",
@@ -3172,9 +3172,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 60,
       "sitelinks": 2,
-      "pageviews": 2235
+      "pageviews": 1961
+    },
+    {
+      "wikidata_id": "Q10333704",
+      "osm_id": null,
+      "name_en": "Museu da Lâmpada",
+      "name_pt": "Museu da Lâmpada",
+      "description_en": "museum in Brazil",
+      "description_pt": "Museu brasileiro",
+      "category": "museum",
+      "lat": -23.6376667,
+      "lng": -46.6581944,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Museu_da_L%C3%A2mpada_01.jpg/960px-Museu_da_L%C3%A2mpada_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Bá.Gomes",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Museu_da_L%C3%A2mpada_01.jpg",
+      "is_unesco": false,
+      "website": "http://www.museudalampada.com.br/",
+      "wikipedia_en": null,
+      "wikipedia_pt": "Museu da Lâmpada",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 35,
+      "sitelinks": 2,
+      "pageviews": 259
     },
     {
       "wikidata_id": "Q10333707",
@@ -3200,7 +3226,7 @@
       "avg_visit_minutes": 90,
       "popularity": 84,
       "sitelinks": 2,
-      "pageviews": 15520
+      "pageviews": 13581
     },
     {
       "wikidata_id": "Q10333709",
@@ -3224,9 +3250,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 67,
+      "popularity": 68,
       "sitelinks": 3,
-      "pageviews": 4245
+      "pageviews": 3747
     },
     {
       "wikidata_id": "Q10333717",
@@ -3250,9 +3276,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 42,
       "sitelinks": 2,
-      "pageviews": 548
+      "pageviews": 463
     },
     {
       "wikidata_id": "Q10333736",
@@ -3276,9 +3302,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 56,
       "sitelinks": 3,
-      "pageviews": 1560
+      "pageviews": 1386
     },
     {
       "wikidata_id": "Q10333751",
@@ -3302,9 +3328,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 42,
       "sitelinks": 2,
-      "pageviews": 528
+      "pageviews": 438
     },
     {
       "wikidata_id": "Q10333831",
@@ -3328,9 +3354,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 2,
-      "pageviews": 455
+      "pageviews": 347
     },
     {
       "wikidata_id": "Q10333861",
@@ -3354,35 +3380,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 54,
       "sitelinks": 4,
-      "pageviews": 1366
-    },
-    {
-      "wikidata_id": "Q10333944",
-      "osm_id": "relation/6855635",
-      "name_en": "Gaetano Ferolla Museum of Public Transport",
-      "name_pt": "Museu dos Transportes Públicos Gaetano Ferolla",
-      "description_en": "museum in São Paulo, Brazil",
-      "description_pt": "Museu em São Paulo, Brasil",
-      "category": "museum",
-      "lat": -23.5249,
-      "lng": -46.6251611,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Museu_do_Transporte_P%C3%BAblico_Gaetano_Ferolla_2017_029.jpg/960px-Museu_do_Transporte_P%C3%BAblico_Gaetano_Ferolla_2017_029.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Photograph by Mike Peel ( www.mikepeel.net ).",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Museu_do_Transporte_P%C3%BAblico_Gaetano_Ferolla_2017_029.jpg",
-      "is_unesco": false,
-      "website": "http://www.sptrans.com.br/museu/",
-      "wikipedia_en": null,
-      "wikipedia_pt": "Museu SPTrans dos Transportes Públicos - Gaetano Ferolla",
-      "opening_hours": "Tu-Su 09:00-17:00",
-      "fee": "no",
-      "avg_visit_minutes": 90,
-      "popularity": 39,
-      "sitelinks": 3,
-      "pageviews": 505
+      "pageviews": 1175
     },
     {
       "wikidata_id": "Q10333962",
@@ -3406,9 +3406,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 642
+      "pageviews": 520
     },
     {
       "wikidata_id": "Q10340005",
@@ -3432,9 +3432,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 49,
       "sitelinks": 3,
-      "pageviews": 814
+      "pageviews": 764
     },
     {
       "wikidata_id": "Q10343916",
@@ -3458,9 +3458,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 56,
+      "popularity": 60,
       "sitelinks": 3,
-      "pageviews": 1810
+      "pageviews": 1855
     },
     {
       "wikidata_id": "Q10343997",
@@ -3484,9 +3484,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 71,
       "sitelinks": 4,
-      "pageviews": 4702
+      "pageviews": 4499
     },
     {
       "wikidata_id": "Q10344060",
@@ -3510,9 +3510,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 73,
+      "popularity": 75,
       "sitelinks": 4,
-      "pageviews": 6663
+      "pageviews": 6226
     },
     {
       "wikidata_id": "Q10344857",
@@ -3536,9 +3536,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 38,
+      "popularity": 41,
       "sitelinks": 1,
-      "pageviews": 479
+      "pageviews": 416
     },
     {
       "wikidata_id": "Q10344909",
@@ -3562,9 +3562,9 @@
       "opening_hours": "06:00-22:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 56,
+      "popularity": 58,
       "sitelinks": 2,
-      "pageviews": 1812
+      "pageviews": 1671
     },
     {
       "wikidata_id": "Q10344910",
@@ -3588,9 +3588,9 @@
       "opening_hours": "07:00-19:00",
       "fee": "no",
       "avg_visit_minutes": 45,
-      "popularity": 71,
+      "popularity": 73,
       "sitelinks": 3,
-      "pageviews": 5936
+      "pageviews": 5405
     },
     {
       "wikidata_id": "Q10344926",
@@ -3614,9 +3614,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 43,
+      "popularity": 47,
       "sitelinks": 1,
-      "pageviews": 697
+      "pageviews": 689
     },
     {
       "wikidata_id": "Q10344938",
@@ -3640,9 +3640,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 66,
+      "popularity": 68,
       "sitelinks": 4,
-      "pageviews": 4110
+      "pageviews": 3762
     },
     {
       "wikidata_id": "Q10344971",
@@ -3660,15 +3660,15 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Parque_ecol%C3%B3gico_Guarapiganga_com_drone_5.jpg",
       "is_unesco": false,
-      "website": null,
+      "website": "https://parque-ecologico.com/parque-ecologico-guarapiranga/#%F0%9F%8E%A2_O_que_tem_ou_o_que_fazer_no_Parque_Ecologico_Guarapiranga",
       "wikipedia_en": null,
       "wikipedia_pt": "Parque Ecológico do Guarapiranga",
       "opening_hours": "Tu-Su 08:00-17:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 41,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 626
+      "pageviews": 516
     },
     {
       "wikidata_id": "Q10344974",
@@ -3692,9 +3692,9 @@
       "opening_hours": "06:00-17:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 63,
+      "popularity": 65,
       "sitelinks": 4,
-      "pageviews": 3069
+      "pageviews": 2884
     },
     {
       "wikidata_id": "Q10345132",
@@ -3718,9 +3718,9 @@
       "opening_hours": "Tu-Su 06:00-18:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 33,
+      "popularity": 36,
       "sitelinks": 2,
-      "pageviews": 323
+      "pageviews": 281
     },
     {
       "wikidata_id": "Q10345231",
@@ -3744,9 +3744,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 35,
+      "popularity": 39,
       "sitelinks": 2,
-      "pageviews": 377
+      "pageviews": 360
     },
     {
       "wikidata_id": "Q10345234",
@@ -3770,9 +3770,9 @@
       "opening_hours": "06:00-18:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 34,
+      "popularity": 38,
       "sitelinks": 1,
-      "pageviews": 356
+      "pageviews": 318
     },
     {
       "wikidata_id": "Q10345328",
@@ -3796,9 +3796,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 41,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 603
+      "pageviews": 561
     },
     {
       "wikidata_id": "Q10345396",
@@ -3822,9 +3822,9 @@
       "opening_hours": "Mo-Su 05:30-22:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 49,
+      "popularity": 52,
       "sitelinks": 2,
-      "pageviews": 1070
+      "pageviews": 1032
     },
     {
       "wikidata_id": "Q10345413",
@@ -3848,9 +3848,9 @@
       "opening_hours": "06:00-20:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 5,
-      "pageviews": 3621
+      "pageviews": 3222
     },
     {
       "wikidata_id": "Q10345434",
@@ -3874,9 +3874,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 64,
+      "popularity": 67,
       "sitelinks": 2,
-      "pageviews": 3433
+      "pageviews": 3262
     },
     {
       "wikidata_id": "Q10345444",
@@ -3900,20 +3900,20 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 76,
+      "popularity": 78,
       "sitelinks": 2,
-      "pageviews": 8284
+      "pageviews": 8269
     },
     {
       "wikidata_id": "Q10345453",
       "osm_id": "way/231159197",
       "name_en": "Parque da Água Branca",
       "name_pt": "Parque da Água Branca",
-      "description_en": "park in Brazil",
-      "description_pt": "Oficialmente Parque Fernando Costa",
+      "description_en": "park in São Paulo, Brazil",
+      "description_pt": "parque na cidade de São Paulo, Brasil",
       "category": "park",
-      "lat": -23.5305245,
-      "lng": -46.6699966,
+      "lat": -23.5304342,
+      "lng": -46.6696838,
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Parque_da_%C3%81gua_Branca_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "image_author": "Dennis Fidalgo from São Paulo, Brasil",
       "image_license": "CC BY-SA 2.0",
@@ -3926,9 +3926,9 @@
       "opening_hours": "Mo-Su 06:00-20:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 72,
+      "popularity": 74,
       "sitelinks": 2,
-      "pageviews": 6292
+      "pageviews": 5757
     },
     {
       "wikidata_id": "Q10345517",
@@ -3952,9 +3952,9 @@
       "opening_hours": "06:00-18:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 49,
+      "popularity": 51,
       "sitelinks": 2,
-      "pageviews": 1088
+      "pageviews": 952
     },
     {
       "wikidata_id": "Q10345520",
@@ -3978,9 +3978,9 @@
       "opening_hours": "Mo-Su 06:00-22:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 73,
+      "popularity": 75,
       "sitelinks": 3,
-      "pageviews": 6532
+      "pageviews": 6255
     },
     {
       "wikidata_id": "Q10345802",
@@ -4004,9 +4004,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 47,
       "sitelinks": 3,
-      "pageviews": 652
+      "pageviews": 677
     },
     {
       "wikidata_id": "Q10350268",
@@ -4030,9 +4030,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 60,
       "sitelinks": 3,
-      "pageviews": 2134
+      "pageviews": 1850
     },
     {
       "wikidata_id": "Q10351309",
@@ -4056,9 +4056,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 43,
       "sitelinks": 1,
-      "pageviews": 536
+      "pageviews": 479
     },
     {
       "wikidata_id": "Q10351316",
@@ -4082,9 +4082,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 40,
       "sitelinks": 1,
-      "pageviews": 400
+      "pageviews": 394
     },
     {
       "wikidata_id": "Q10351322",
@@ -4108,9 +4108,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 46,
       "sitelinks": 1,
-      "pageviews": 647
+      "pageviews": 648
     },
     {
       "wikidata_id": "Q10351325",
@@ -4134,9 +4134,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 47,
       "sitelinks": 1,
-      "pageviews": 759
+      "pageviews": 659
+    },
+    {
+      "wikidata_id": "Q10351337",
+      "osm_id": "way/62194930",
+      "name_en": "Ponte General Milton Tavares de Souza",
+      "name_pt": "Ponte General Milton Tavares de Souza",
+      "description_en": "bridge in Brazil",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": -23.5156972,
+      "lng": -46.5539137,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": "Ponte Domingos Franciulli Netto",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 36,
+      "sitelinks": 1,
+      "pageviews": 277
     },
     {
       "wikidata_id": "Q10351370",
@@ -4160,9 +4186,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 41,
       "sitelinks": 1,
-      "pageviews": 431
+      "pageviews": 413
     },
     {
       "wikidata_id": "Q10351406",
@@ -4186,9 +4212,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 47,
       "sitelinks": 1,
-      "pageviews": 713
+      "pageviews": 683
     },
     {
       "wikidata_id": "Q10351409",
@@ -4212,9 +4238,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 47,
       "sitelinks": 2,
-      "pageviews": 712
+      "pageviews": 677
     },
     {
       "wikidata_id": "Q10351417",
@@ -4238,9 +4264,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 58,
       "sitelinks": 2,
-      "pageviews": 1802
+      "pageviews": 1660
     },
     {
       "wikidata_id": "Q10351462",
@@ -4264,9 +4290,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 53,
       "sitelinks": 2,
-      "pageviews": 1109
+      "pageviews": 1106
     },
     {
       "wikidata_id": "Q10351465",
@@ -4290,9 +4316,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 51,
       "sitelinks": 2,
-      "pageviews": 1019
+      "pageviews": 960
     },
     {
       "wikidata_id": "Q10351483",
@@ -4316,9 +4342,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 52,
       "sitelinks": 2,
-      "pageviews": 1016
+      "pageviews": 1023
     },
     {
       "wikidata_id": "Q10353236",
@@ -4342,9 +4368,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 57,
       "sitelinks": 4,
-      "pageviews": 1574
+      "pageviews": 1450
     },
     {
       "wikidata_id": "Q10353248",
@@ -4368,9 +4394,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 47,
       "sitelinks": 2,
-      "pageviews": 736
+      "pageviews": 663
     },
     {
       "wikidata_id": "Q10353253",
@@ -4394,9 +4420,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 49,
       "sitelinks": 2,
-      "pageviews": 859
+      "pageviews": 804
     },
     {
       "wikidata_id": "Q10353277",
@@ -4420,9 +4446,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 62,
       "sitelinks": 2,
-      "pageviews": 2262
+      "pageviews": 2214
     },
     {
       "wikidata_id": "Q10353278",
@@ -4446,9 +4472,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 62,
       "sitelinks": 3,
-      "pageviews": 2389
+      "pageviews": 2232
     },
     {
       "wikidata_id": "Q10353325",
@@ -4472,9 +4498,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 39,
       "sitelinks": 2,
-      "pageviews": 410
+      "pageviews": 351
     },
     {
       "wikidata_id": "Q10353327",
@@ -4498,9 +4524,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 55,
       "sitelinks": 5,
-      "pageviews": 1235
+      "pageviews": 1242
     },
     {
       "wikidata_id": "Q10353363",
@@ -4524,9 +4550,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 70,
       "sitelinks": 7,
-      "pageviews": 4327
+      "pageviews": 4340
     },
     {
       "wikidata_id": "Q10353397",
@@ -4550,9 +4576,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 50,
       "sitelinks": 2,
-      "pageviews": 1048
+      "pageviews": 894
     },
     {
       "wikidata_id": "Q10353400",
@@ -4576,9 +4602,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 42,
       "sitelinks": 2,
-      "pageviews": 483
+      "pageviews": 456
     },
     {
       "wikidata_id": "Q10353415",
@@ -4602,9 +4628,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 62,
       "sitelinks": 3,
-      "pageviews": 2511
+      "pageviews": 2244
     },
     {
       "wikidata_id": "Q10353427",
@@ -4628,9 +4654,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 74,
+      "popularity": 78,
       "sitelinks": 3,
-      "pageviews": 7198
+      "pageviews": 7895
     },
     {
       "wikidata_id": "Q10353439",
@@ -4654,9 +4680,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 73,
+      "popularity": 75,
       "sitelinks": 9,
-      "pageviews": 6992
+      "pageviews": 6487
     },
     {
       "wikidata_id": "Q10353474",
@@ -4680,9 +4706,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 49,
       "sitelinks": 2,
-      "pageviews": 721
+      "pageviews": 785
     },
     {
       "wikidata_id": "Q10353499",
@@ -4706,9 +4732,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 70,
+      "popularity": 72,
       "sitelinks": 4,
-      "pageviews": 5238
+      "pageviews": 5018
     },
     {
       "wikidata_id": "Q10366702",
@@ -4732,9 +4758,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 50,
       "sitelinks": 3,
-      "pageviews": 944
+      "pageviews": 828
     },
     {
       "wikidata_id": "Q10371792",
@@ -4758,9 +4784,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 69,
       "sitelinks": 4,
-      "pageviews": 4188
+      "pageviews": 3821
     },
     {
       "wikidata_id": "Q10376507",
@@ -4784,9 +4810,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 54,
       "sitelinks": 3,
-      "pageviews": 1398
+      "pageviews": 1221
     },
     {
       "wikidata_id": "Q10378822",
@@ -4810,9 +4836,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 61,
+      "popularity": 63,
       "sitelinks": 3,
-      "pageviews": 2726
+      "pageviews": 2402
     },
     {
       "wikidata_id": "Q10378895",
@@ -4836,9 +4862,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 40,
       "sitelinks": 2,
-      "pageviews": 412
+      "pageviews": 394
     },
     {
       "wikidata_id": "Q10383700",
@@ -4862,9 +4888,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 62,
       "sitelinks": 2,
-      "pageviews": 2468
+      "pageviews": 2320
     },
     {
       "wikidata_id": "Q10383705",
@@ -4888,9 +4914,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 55,
       "sitelinks": 2,
-      "pageviews": 1239
+      "pageviews": 1238
     },
     {
       "wikidata_id": "Q10390049",
@@ -4914,9 +4940,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 516
+      "pageviews": 563
     },
     {
       "wikidata_id": "Q10390061",
@@ -4940,9 +4966,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 53,
       "sitelinks": 2,
-      "pageviews": 1248
+      "pageviews": 1115
     },
     {
       "wikidata_id": "Q10395314",
@@ -4966,9 +4992,9 @@
       "opening_hours": "Mo-Su,PH 09:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 54,
+      "popularity": 55,
       "sitelinks": 3,
-      "pageviews": 1590
+      "pageviews": 1325
     },
     {
       "wikidata_id": "Q12117134",
@@ -4992,9 +5018,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 71,
+      "popularity": 73,
       "sitelinks": 5,
-      "pageviews": 5691
+      "pageviews": 5585
     },
     {
       "wikidata_id": "Q15936526",
@@ -5007,7 +5033,7 @@
       "lat": -23.5502778,
       "lng": -46.6566667,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Cemit%C3%A9rio_da_Consola%C3%A7%C3%A3o%2C_S%C3%A3o_Paulo.jpg/960px-Cemit%C3%A9rio_da_Consola%C3%A7%C3%A3o%2C_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC0",
       "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Cemit%C3%A9rio_da_Consola%C3%A7%C3%A3o,_S%C3%A3o_Paulo.jpg",
@@ -5018,9 +5044,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 87,
+      "popularity": 88,
       "sitelinks": 6,
-      "pageviews": 19021
+      "pageviews": 17612
     },
     {
       "wikidata_id": "Q16147745",
@@ -5044,9 +5070,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 49,
       "sitelinks": 2,
-      "pageviews": 815
+      "pageviews": 825
     },
     {
       "wikidata_id": "Q16493141",
@@ -5070,9 +5096,9 @@
       "opening_hours": "Mo-Su 09:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 65,
+      "popularity": 67,
       "sitelinks": 3,
-      "pageviews": 3702
+      "pageviews": 3329
     },
     {
       "wikidata_id": "Q16493210",
@@ -5080,7 +5106,7 @@
       "name_en": "Araçá Cemetery",
       "name_pt": "Cemitério do Araçá",
       "description_en": "cemetery located at São Paulo- SP, Brazil",
-      "description_pt": null,
+      "description_pt": "Cemitério em São Paulo",
       "category": "landmark",
       "lat": -23.5522222,
       "lng": -46.6711111,
@@ -5096,9 +5122,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 77,
+      "popularity": 79,
       "sitelinks": 4,
-      "pageviews": 9284
+      "pageviews": 8823
     },
     {
       "wikidata_id": "Q16502223",
@@ -5122,9 +5148,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 57,
+      "popularity": 60,
       "sitelinks": 2,
-      "pageviews": 2035
+      "pageviews": 1850
     },
     {
       "wikidata_id": "Q17014555",
@@ -5148,9 +5174,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 61,
       "sitelinks": 3,
-      "pageviews": 2425
+      "pageviews": 2167
     },
     {
       "wikidata_id": "Q18243220",
@@ -5174,9 +5200,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 44,
+      "popularity": 46,
       "sitelinks": 3,
-      "pageviews": 782
+      "pageviews": 617
     },
     {
       "wikidata_id": "Q18464809",
@@ -5200,9 +5226,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 58,
+      "popularity": 60,
       "sitelinks": 3,
-      "pageviews": 2151
+      "pageviews": 1947
     },
     {
       "wikidata_id": "Q18464945",
@@ -5226,9 +5252,9 @@
       "opening_hours": "Mo-Fr 07:00-18:00; Sa 09:00-18:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 59,
+      "popularity": 61,
       "sitelinks": 2,
-      "pageviews": 2361
+      "pageviews": 2076
     },
     {
       "wikidata_id": "Q18465672",
@@ -5252,9 +5278,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 60,
       "sitelinks": 2,
-      "pageviews": 2260
+      "pageviews": 1941
     },
     {
       "wikidata_id": "Q18465807",
@@ -5278,9 +5304,9 @@
       "opening_hours": "Tu-Su 09:00-17:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 64,
+      "popularity": 67,
       "sitelinks": 4,
-      "pageviews": 3560
+      "pageviews": 3492
     },
     {
       "wikidata_id": "Q18467150",
@@ -5304,9 +5330,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 52,
+      "popularity": 55,
       "sitelinks": 3,
-      "pageviews": 1411
+      "pageviews": 1297
     },
     {
       "wikidata_id": "Q18480579",
@@ -5330,9 +5356,9 @@
       "opening_hours": "Mo-Fr 08:00-16:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 71,
+      "popularity": 73,
       "sitelinks": 3,
-      "pageviews": 5769
+      "pageviews": 5382
     },
     {
       "wikidata_id": "Q18480980",
@@ -5356,9 +5382,9 @@
       "opening_hours": "Mo-Su 05:00-21:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 54,
+      "popularity": 56,
       "sitelinks": 2,
-      "pageviews": 1605
+      "pageviews": 1368
     },
     {
       "wikidata_id": "Q18482277",
@@ -5371,7 +5397,7 @@
       "lat": -23.5441667,
       "lng": -46.6280556,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Pal%C3%A1cio_das_Ind%C3%BAstrias%2C_S%C3%A3o_Paulo.jpg/960px-Pal%C3%A1cio_das_Ind%C3%BAstrias%2C_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Wilfredor",
+      "image_author": "Wilfredo Rodríguez (Wilfredor)",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_das_Ind%C3%BAstrias,_S%C3%A3o_Paulo.jpg",
@@ -5382,9 +5408,9 @@
       "opening_hours": "Tu-Su 09:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 75,
+      "popularity": 76,
       "sitelinks": 3,
-      "pageviews": 7631
+      "pageviews": 6781
     },
     {
       "wikidata_id": "Q18482735",
@@ -5408,9 +5434,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 59,
-      "sitelinks": 4,
-      "pageviews": 2397
+      "popularity": 61,
+      "sitelinks": 5,
+      "pageviews": 2096
     },
     {
       "wikidata_id": "Q18482980",
@@ -5434,9 +5460,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 69,
+      "popularity": 72,
       "sitelinks": 2,
-      "pageviews": 5073
+      "pageviews": 5004
     },
     {
       "wikidata_id": "Q18482983",
@@ -5460,9 +5486,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 47,
       "sitelinks": 2,
-      "pageviews": 746
+      "pageviews": 697
     },
     {
       "wikidata_id": "Q18483037",
@@ -5486,9 +5512,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 70,
+      "popularity": 73,
       "sitelinks": 3,
-      "pageviews": 5588
+      "pageviews": 5339
     },
     {
       "wikidata_id": "Q18483057",
@@ -5512,9 +5538,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 52,
       "sitelinks": 2,
-      "pageviews": 1059
+      "pageviews": 1025
     },
     {
       "wikidata_id": "Q18483061",
@@ -5538,9 +5564,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 67,
       "sitelinks": 2,
-      "pageviews": 3575
+      "pageviews": 3338
     },
     {
       "wikidata_id": "Q18483064",
@@ -5564,9 +5590,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 70,
       "sitelinks": 2,
-      "pageviews": 4677
+      "pageviews": 4395
     },
     {
       "wikidata_id": "Q18483074",
@@ -5590,9 +5616,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 64,
       "sitelinks": 2,
-      "pageviews": 2974
+      "pageviews": 2675
     },
     {
       "wikidata_id": "Q18483089",
@@ -5616,9 +5642,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 54,
       "sitelinks": 2,
-      "pageviews": 1231
+      "pageviews": 1194
     },
     {
       "wikidata_id": "Q18709204",
@@ -5642,9 +5668,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 43,
       "sitelinks": 5,
-      "pageviews": 506
+      "pageviews": 474
     },
     {
       "wikidata_id": "Q19709810",
@@ -5668,9 +5694,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 62,
+      "popularity": 63,
       "sitelinks": 2,
-      "pageviews": 2849
+      "pageviews": 2404
     },
     {
       "wikidata_id": "Q20032013",
@@ -5694,9 +5720,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 40,
       "sitelinks": 3,
-      "pageviews": 421
+      "pageviews": 395
     },
     {
       "wikidata_id": "Q20053461",
@@ -5720,9 +5746,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 61,
       "sitelinks": 2,
-      "pageviews": 2205
+      "pageviews": 2083
     },
     {
       "wikidata_id": "Q20650614",
@@ -5746,9 +5772,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 52,
       "sitelinks": 3,
-      "pageviews": 1170
+      "pageviews": 1046
     },
     {
       "wikidata_id": "Q23893717",
@@ -5772,9 +5798,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 64,
+      "popularity": 65,
       "sitelinks": 3,
-      "pageviews": 3305
+      "pageviews": 2847
     },
     {
       "wikidata_id": "Q25421401",
@@ -5798,9 +5824,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 63,
       "sitelinks": 2,
-      "pageviews": 2846
+      "pageviews": 2528
     },
     {
       "wikidata_id": "Q25421785",
@@ -5824,9 +5850,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 56,
+      "popularity": 59,
       "sitelinks": 2,
-      "pageviews": 1903
+      "pageviews": 1771
     },
     {
       "wikidata_id": "Q25421949",
@@ -5850,9 +5876,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 47,
       "sitelinks": 2,
-      "pageviews": 732
+      "pageviews": 670
     },
     {
       "wikidata_id": "Q25422803",
@@ -5876,9 +5902,9 @@
       "opening_hours": "07:00-22:00",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 54,
       "sitelinks": 2,
-      "pageviews": 1292
+      "pageviews": 1140
     },
     {
       "wikidata_id": "Q25437995",
@@ -5902,9 +5928,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 53,
       "sitelinks": 2,
-      "pageviews": 1272
+      "pageviews": 1103
     },
     {
       "wikidata_id": "Q25485357",
@@ -5928,9 +5954,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 62,
+      "popularity": 65,
       "sitelinks": 4,
-      "pageviews": 2953
+      "pageviews": 2883
     },
     {
       "wikidata_id": "Q26869711",
@@ -5954,9 +5980,9 @@
       "opening_hours": "We-Mo 09:00-21:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 63,
+      "popularity": 65,
       "sitelinks": 3,
-      "pageviews": 3290
+      "pageviews": 2951
     },
     {
       "wikidata_id": "Q27033748",
@@ -5980,9 +6006,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 57,
       "sitelinks": 2,
-      "pageviews": 1547
+      "pageviews": 1502
     },
     {
       "wikidata_id": "Q27916563",
@@ -6006,9 +6032,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 640
+      "pageviews": 571
     },
     {
       "wikidata_id": "Q27976566",
@@ -6032,9 +6058,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 54,
+      "popularity": 56,
       "sitelinks": 2,
-      "pageviews": 1619
+      "pageviews": 1433
     },
     {
       "wikidata_id": "Q28105029",
@@ -6058,9 +6084,9 @@
       "opening_hours": "Th-Sa 10:00-15:30; PH off; \"by appointment\"",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 62,
       "sitelinks": 6,
-      "pageviews": 1639
+      "pageviews": 2201
     },
     {
       "wikidata_id": "Q28519119",
@@ -6084,9 +6110,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 47,
       "sitelinks": 4,
-      "pageviews": 717
+      "pageviews": 668
     },
     {
       "wikidata_id": "Q28519121",
@@ -6110,9 +6136,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 48,
       "sitelinks": 7,
-      "pageviews": 729
+      "pageviews": 730
     },
     {
       "wikidata_id": "Q28677353",
@@ -6136,9 +6162,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 67,
+      "popularity": 68,
       "sitelinks": 3,
-      "pageviews": 4283
+      "pageviews": 3682
     },
     {
       "wikidata_id": "Q28677831",
@@ -6162,9 +6188,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 52,
       "sitelinks": 2,
-      "pageviews": 1098
+      "pageviews": 1045
     },
     {
       "wikidata_id": "Q28677835",
@@ -6188,9 +6214,9 @@
       "opening_hours": "Tu-Su 10:00-19:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 58,
       "sitelinks": 6,
-      "pageviews": 1960
+      "pageviews": 1697
     },
     {
       "wikidata_id": "Q28677838",
@@ -6214,9 +6240,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 58,
+      "popularity": 61,
       "sitelinks": 2,
-      "pageviews": 2219
+      "pageviews": 2088
     },
     {
       "wikidata_id": "Q28677843",
@@ -6240,9 +6266,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 74,
+      "popularity": 76,
       "sitelinks": 3,
-      "pageviews": 7298
+      "pageviews": 6947
     },
     {
       "wikidata_id": "Q28677877",
@@ -6266,9 +6292,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 61,
       "sitelinks": 4,
-      "pageviews": 2346
+      "pageviews": 2089
     },
     {
       "wikidata_id": "Q28677883",
@@ -6292,9 +6318,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 54,
       "sitelinks": 2,
-      "pageviews": 1136
+      "pageviews": 1144
     },
     {
       "wikidata_id": "Q28677884",
@@ -6318,9 +6344,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 54,
+      "popularity": 57,
       "sitelinks": 3,
-      "pageviews": 1643
+      "pageviews": 1500
     },
     {
       "wikidata_id": "Q28677900",
@@ -6344,9 +6370,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 47,
       "sitelinks": 2,
-      "pageviews": 751
+      "pageviews": 696
     },
     {
       "wikidata_id": "Q28677913",
@@ -6370,9 +6396,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
+      "popularity": 50,
       "sitelinks": 2,
-      "pageviews": 909
+      "pageviews": 880
     },
     {
       "wikidata_id": "Q28677919",
@@ -6396,9 +6422,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 56,
       "sitelinks": 3,
-      "pageviews": 1452
+      "pageviews": 1355
     },
     {
       "wikidata_id": "Q28677929",
@@ -6422,9 +6448,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 39,
+      "popularity": 42,
       "sitelinks": 2,
-      "pageviews": 522
+      "pageviews": 464
     },
     {
       "wikidata_id": "Q28679012",
@@ -6448,35 +6474,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 63,
+      "popularity": 66,
       "sitelinks": 3,
-      "pageviews": 3258
-    },
-    {
-      "wikidata_id": "Q28679981",
-      "osm_id": null,
-      "name_en": "Museum of Education and Toys",
-      "name_pt": "Museu da Educação e do Brinquedo",
-      "description_en": "museum in the city of São Paulo",
-      "description_pt": "Museu na cidade de São Paulo",
-      "category": "museum",
-      "lat": -23.5635,
-      "lng": -46.7151667,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Museu_da_Educa%C3%A7%C3%A3o_e_do_Brinquedo_17.jpg/960px-Museu_da_Educa%C3%A7%C3%A3o_e_do_Brinquedo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Rafaella Piragini",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Museu_da_Educa%C3%A7%C3%A3o_e_do_Brinquedo_17.jpg",
-      "is_unesco": false,
-      "website": "http://www.meb.fe.usp.br/",
-      "wikipedia_en": null,
-      "wikipedia_pt": "Museu da Educação e do Brinquedo",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 90,
-      "popularity": 33,
-      "sitelinks": 2,
-      "pageviews": 331
+      "pageviews": 3012
     },
     {
       "wikidata_id": "Q28680358",
@@ -6500,9 +6500,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 39,
+      "popularity": 41,
       "sitelinks": 2,
-      "pageviews": 527
+      "pageviews": 421
     },
     {
       "wikidata_id": "Q29585553",
@@ -6526,9 +6526,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 36,
+      "popularity": 39,
       "sitelinks": 2,
-      "pageviews": 430
+      "pageviews": 362
     },
     {
       "wikidata_id": "Q30884316",
@@ -6554,7 +6554,7 @@
       "avg_visit_minutes": 90,
       "popularity": 42,
       "sitelinks": 2,
-      "pageviews": 644
+      "pageviews": 449
     },
     {
       "wikidata_id": "Q30937675",
@@ -6578,9 +6578,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 37,
       "sitelinks": 2,
-      "pageviews": 352
+      "pageviews": 300
     },
     {
       "wikidata_id": "Q30937692",
@@ -6604,9 +6604,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 36,
       "sitelinks": 2,
-      "pageviews": 363
+      "pageviews": 283
     },
     {
       "wikidata_id": "Q30937701",
@@ -6630,9 +6630,9 @@
       "opening_hours": "Mo-Fr 08:30-16:30; Sa 09:00-14:30",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 576
+      "pageviews": 548
     },
     {
       "wikidata_id": "Q30937702",
@@ -6656,9 +6656,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 2,
-      "pageviews": 441
+      "pageviews": 364
     },
     {
       "wikidata_id": "Q30937714",
@@ -6682,9 +6682,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 36,
       "sitelinks": 2,
-      "pageviews": 346
+      "pageviews": 286
     },
     {
       "wikidata_id": "Q30937723",
@@ -6708,9 +6708,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 33,
+      "popularity": 35,
       "sitelinks": 2,
-      "pageviews": 324
+      "pageviews": 252
     },
     {
       "wikidata_id": "Q30937729",
@@ -6734,9 +6734,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 38,
       "sitelinks": 3,
-      "pageviews": 345
+      "pageviews": 335
     },
     {
       "wikidata_id": "Q30937732",
@@ -6760,9 +6760,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 35,
       "sitelinks": 2,
-      "pageviews": 365
+      "pageviews": 253
     },
     {
       "wikidata_id": "Q30937859",
@@ -6786,9 +6786,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 46,
       "sitelinks": 2,
-      "pageviews": 661
+      "pageviews": 618
     },
     {
       "wikidata_id": "Q30938345",
@@ -6812,9 +6812,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 42,
       "sitelinks": 3,
-      "pageviews": 585
+      "pageviews": 451
     },
     {
       "wikidata_id": "Q30938375",
@@ -6838,9 +6838,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 41,
       "sitelinks": 2,
-      "pageviews": 528
+      "pageviews": 431
     },
     {
       "wikidata_id": "Q30938376",
@@ -6864,9 +6864,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 51,
-      "sitelinks": 5,
-      "pageviews": 1267
+      "popularity": 55,
+      "sitelinks": 6,
+      "pageviews": 1237
     },
     {
       "wikidata_id": "Q30938489",
@@ -6890,9 +6890,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 48,
       "sitelinks": 2,
-      "pageviews": 781
+      "pageviews": 704
     },
     {
       "wikidata_id": "Q30939729",
@@ -6916,9 +6916,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 2,
-      "pageviews": 481
+      "pageviews": 398
     },
     {
       "wikidata_id": "Q41898223",
@@ -6942,9 +6942,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 53,
       "sitelinks": 3,
-      "pageviews": 1061
+      "pageviews": 1074
     },
     {
       "wikidata_id": "Q44991792",
@@ -6968,9 +6968,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 37,
       "sitelinks": 3,
-      "pageviews": 357
+      "pageviews": 313
     },
     {
       "wikidata_id": "Q44993741",
@@ -6994,9 +6994,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 70,
       "sitelinks": 2,
-      "pageviews": 4802
+      "pageviews": 4341
     },
     {
       "wikidata_id": "Q44993892",
@@ -7020,9 +7020,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 49,
       "sitelinks": 2,
-      "pageviews": 886
+      "pageviews": 772
     },
     {
       "wikidata_id": "Q44994007",
@@ -7046,35 +7046,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
-      "sitelinks": 2,
-      "pageviews": 407
-    },
-    {
-      "wikidata_id": "Q44995137",
-      "osm_id": null,
-      "name_en": "A pega do porco",
-      "name_pt": "A pega do porco",
-      "description_en": "monument by Ricardo Cipicchia in Ibirapuera, São Paulo",
-      "description_pt": "escultura localizada no Parque do Ibirapuera, em São Paulo",
-      "category": "monument",
-      "lat": -23.5925,
-      "lng": -46.66,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/A_pega_do_porco_%2811968340293%29.jpg/960px-A_pega_do_porco_%2811968340293%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Douglas Iuri Medeiros Cabral",
-      "image_license": "CC BY-SA 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:A_pega_do_porco_(11968340293).jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": "A pega do porco",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
       "popularity": 39,
       "sitelinks": 2,
-      "pageviews": 525
+      "pageviews": 366
     },
     {
       "wikidata_id": "Q45052099",
@@ -7098,35 +7072,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 50,
       "sitelinks": 2,
-      "pageviews": 979
-    },
-    {
-      "wikidata_id": "Q45052140",
-      "osm_id": "node/2087120718",
-      "name_en": "Mãe Preta",
-      "name_pt": "Mãe Preta",
-      "description_en": "monument; bronze sculpture by Júlio Guerra, located in São Paulo, Brazil",
-      "description_pt": "escultura de bronze representando uma mulher negra amamentando criança branca",
-      "category": "monument",
-      "lat": -23.54286,
-      "lng": -46.63832,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/M%C3%A3e_Preta_%28Largo_do_Pai%C3%A7andu%2C_S%C3%A3o_Paulo%28SP%29%2C_Brasil%29.JPG/960px-M%C3%A3e_Preta_%28Largo_do_Pai%C3%A7andu%2C_S%C3%A3o_Paulo%28SP%29%2C_Brasil%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Eugenio Hansen, OFS",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:M%C3%A3e_Preta_(Largo_do_Pai%C3%A7andu,_S%C3%A3o_Paulo(SP),_Brasil).JPG",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": "Mãe preta",
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 20,
-      "popularity": 51,
-      "sitelinks": 2,
-      "pageviews": 1269
+      "pageviews": 876
     },
     {
       "wikidata_id": "Q45052250",
@@ -7150,9 +7098,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 598
+      "pageviews": 516
     },
     {
       "wikidata_id": "Q45225844",
@@ -7176,9 +7124,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 70,
+      "popularity": 72,
       "sitelinks": 3,
-      "pageviews": 5367
+      "pageviews": 4911
+    },
+    {
+      "wikidata_id": "Q45320132",
+      "osm_id": "node/5057371022",
+      "name_en": "Luiz Gama",
+      "name_pt": "Luiz Gama",
+      "description_en": null,
+      "description_pt": "monumento localizado no Brasil",
+      "category": "monument",
+      "lat": -23.54134,
+      "lng": -46.64516,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Yolando_Mallozzi_-_Busto_de_Lu%C3%ADs_Gama_02.jpg/960px-Yolando_Mallozzi_-_Busto_de_Lu%C3%ADs_Gama_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Dornicke",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Yolando_Mallozzi_-_Busto_de_Lu%C3%ADs_Gama_02.jpg",
+      "is_unesco": false,
+      "website": "http://www.monumentos.art.br/monumento/luis_gama",
+      "wikipedia_en": null,
+      "wikipedia_pt": "Luiz Gama (Yolando Mallozzi)",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 36,
+      "sitelinks": 2,
+      "pageviews": 274
     },
     {
       "wikidata_id": "Q47087330",
@@ -7202,9 +7176,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 55,
       "sitelinks": 2,
-      "pageviews": 1334
+      "pageviews": 1266
     },
     {
       "wikidata_id": "Q48855883",
@@ -7228,9 +7202,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 69,
       "sitelinks": 2,
-      "pageviews": 4294
+      "pageviews": 4013
     },
     {
       "wikidata_id": "Q51661140",
@@ -7254,14 +7228,14 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 49,
       "sitelinks": 5,
-      "pageviews": 806
+      "pageviews": 802
     },
     {
       "wikidata_id": "Q53588580",
       "osm_id": "way/75354059",
-      "name_en": "Parque CienTec",
+      "name_en": "Science and Technology Park of the University of São Paulo",
       "name_pt": "Parque de Ciência e Tecnologia da Universidade de São Paulo",
       "description_en": "Brazilian science park",
       "description_pt": "Museu em São Paulo, Brasil",
@@ -7280,9 +7254,9 @@
       "opening_hours": "Mo-Sa 09:00-16:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 43,
       "sitelinks": 2,
-      "pageviews": 536
+      "pageviews": 494
     },
     {
       "wikidata_id": "Q54863256",
@@ -7306,9 +7280,9 @@
       "opening_hours": "Mo 08:00-17:00; Tu-Fr 08:00-12:00, 13:00-17:00; Sa 09:00-12:00, 13:00-17:00; Su 09:00-13:00, 14:00-17:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 55,
+      "popularity": 58,
       "sitelinks": 2,
-      "pageviews": 1689
+      "pageviews": 1572
     },
     {
       "wikidata_id": "Q55235778",
@@ -7332,9 +7306,9 @@
       "opening_hours": "05:00-22:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 46,
+      "popularity": 50,
       "sitelinks": 2,
-      "pageviews": 901
+      "pageviews": 840
     },
     {
       "wikidata_id": "Q56347290",
@@ -7358,9 +7332,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 47,
-      "sitelinks": 2,
-      "pageviews": 959
+      "popularity": 50,
+      "sitelinks": 3,
+      "pageviews": 858
     },
     {
       "wikidata_id": "Q56349984",
@@ -7384,9 +7358,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 51,
       "sitelinks": 2,
-      "pageviews": 970
+      "pageviews": 946
+    },
+    {
+      "wikidata_id": "Q56641277",
+      "osm_id": null,
+      "name_en": "Discoteca Oneyda Alvarenga",
+      "name_pt": "Discoteca Oneyda Alvarenga",
+      "description_en": "museum in Brazil",
+      "description_pt": "Museu em São Paulo, Brasil",
+      "category": "museum",
+      "lat": -23.5721617,
+      "lng": -46.6398239,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Discoteca_Oneyda_Alvarenga_01.jpg/960px-Discoteca_Oneyda_Alvarenga_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Dornicke",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Discoteca_Oneyda_Alvarenga_01.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": "Discoteca Oneyda Alvarenga",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 37,
+      "sitelinks": 2,
+      "pageviews": 299
     },
     {
       "wikidata_id": "Q56824859",
@@ -7410,9 +7410,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 40,
       "sitelinks": 2,
-      "pageviews": 450
+      "pageviews": 383
     },
     {
       "wikidata_id": "Q59690055",
@@ -7436,9 +7436,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 44,
       "sitelinks": 2,
-      "pageviews": 488
+      "pageviews": 530
     },
     {
       "wikidata_id": "Q60999602",
@@ -7462,9 +7462,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 54,
+      "popularity": 55,
       "sitelinks": 2,
-      "pageviews": 1630
+      "pageviews": 1337
     },
     {
       "wikidata_id": "Q60999897",
@@ -7488,9 +7488,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 43,
       "sitelinks": 2,
-      "pageviews": 515
+      "pageviews": 483
     },
     {
       "wikidata_id": "Q61000381",
@@ -7514,9 +7514,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 52,
       "sitelinks": 2,
-      "pageviews": 1182
+      "pageviews": 1041
     },
     {
       "wikidata_id": "Q61002360",
@@ -7540,9 +7540,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 44,
+      "popularity": 46,
       "sitelinks": 2,
-      "pageviews": 766
+      "pageviews": 630
     },
     {
       "wikidata_id": "Q62135573",
@@ -7566,9 +7566,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 52,
       "sitelinks": 3,
-      "pageviews": 973
+      "pageviews": 977
     },
     {
       "wikidata_id": "Q67935670",
@@ -7592,9 +7592,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 45,
       "sitelinks": 2,
-      "pageviews": 614
+      "pageviews": 571
     },
     {
       "wikidata_id": "Q67937090",
@@ -7614,13 +7614,13 @@
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
-      "wikipedia_pt": "Edifício Victor Civita",
+      "wikipedia_pt": "Edifício TV",
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 69,
+      "popularity": 39,
       "sitelinks": 2,
-      "pageviews": 4849
+      "pageviews": 348
     },
     {
       "wikidata_id": "Q67937097",
@@ -7644,9 +7644,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 46,
       "sitelinks": 2,
-      "pageviews": 636
+      "pageviews": 643
     },
     {
       "wikidata_id": "Q67937111",
@@ -7670,9 +7670,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 40,
       "sitelinks": 2,
-      "pageviews": 438
+      "pageviews": 387
     },
     {
       "wikidata_id": "Q95415469",
@@ -7696,9 +7696,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 54,
       "sitelinks": 2,
-      "pageviews": 1282
+      "pageviews": 1218
     },
     {
       "wikidata_id": "Q97173128",
@@ -7722,9 +7722,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 56,
+      "popularity": 59,
       "sitelinks": 3,
-      "pageviews": 1865
+      "pageviews": 1704
     },
     {
       "wikidata_id": "Q112614125",
@@ -7748,9 +7748,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 3,
-      "pageviews": 444
+      "pageviews": 353
     },
     {
       "wikidata_id": "Q113001226",
@@ -7774,9 +7774,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 46,
       "sitelinks": 2,
-      "pageviews": 594
+      "pageviews": 621
     },
     {
       "wikidata_id": "Q115181244",
@@ -7800,9 +7800,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 42,
       "sitelinks": 2,
-      "pageviews": 529
+      "pageviews": 436
     }
   ]
 }

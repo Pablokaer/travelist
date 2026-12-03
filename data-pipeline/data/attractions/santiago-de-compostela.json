@@ -1,7 +1,7 @@
 {
   "city": "santiago-de-compostela",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,7 @@
       "avg_visit_minutes": 20,
       "popularity": 100,
       "sitelinks": 78,
-      "pageviews": 987642
+      "pageviews": 945682
     },
     {
       "wikidata_id": "Q49676",
@@ -78,9 +78,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 19,
-      "pageviews": 8495
+      "pageviews": 8173
     },
     {
       "wikidata_id": "Q205136",
@@ -105,8 +105,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 79,
-      "sitelinks": 65,
-      "pageviews": 128077
+      "sitelinks": 66,
+      "pageviews": 120052
     },
     {
       "wikidata_id": "Q387097",
@@ -130,9 +130,61 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 24,
+      "popularity": 26,
       "sitelinks": 5,
-      "pageviews": 569
+      "pageviews": 561
+    },
+    {
+      "wikidata_id": "Q1568704",
+      "osm_id": "relation/2409347",
+      "name_en": "Monte do Gozo",
+      "name_pt": "Monte do Gozo",
+      "description_en": "mountain near Santiago de Compostela (Spain)",
+      "description_pt": "monte perto Santiago de Compostela (Espanha)",
+      "category": "nature",
+      "lat": 42.889328,
+      "lng": -8.493661,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Monte_do_Gozo.JPG/960px-Monte_do_Gozo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Carlos Delgado",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Monte_do_Gozo.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Monte do Gozo",
+      "wikipedia_pt": "Monte do Gozo",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 45,
+      "sitelinks": 14,
+      "pageviews": 3708
+    },
+    {
+      "wikidata_id": "Q1804574",
+      "osm_id": null,
+      "name_en": "Monte Pedroso",
+      "name_pt": null,
+      "description_en": "mountain in Spain",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 42.898242,
+      "lng": -8.565014,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Monte_Pedroso_desde_Lara%C3%B1o_-_Santiago_-_Galiza-4.jpg/960px-Monte_Pedroso_desde_Lara%C3%B1o_-_Santiago_-_Galiza-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Monte_Pedroso_desde_Lara%C3%B1o_-_Santiago_-_Galiza-4.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Monte Pedroso",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 23,
+      "sitelinks": 8,
+      "pageviews": 401
     },
     {
       "wikidata_id": "Q2511345",
@@ -156,9 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 18,
+      "popularity": 19,
       "sitelinks": 8,
-      "pageviews": 308
+      "pageviews": 274
     },
     {
       "wikidata_id": "Q2513127",
@@ -182,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 9,
-      "pageviews": 4672
+      "pageviews": 4529
     },
     {
       "wikidata_id": "Q2513161",
@@ -208,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 18,
+      "popularity": 21,
       "sitelinks": 5,
-      "pageviews": 303
+      "pageviews": 332
     },
     {
       "wikidata_id": "Q2889253",
@@ -236,7 +288,7 @@
       "avg_visit_minutes": 30,
       "popularity": 31,
       "sitelinks": 8,
-      "pageviews": 1066
+      "pageviews": 884
     },
     {
       "wikidata_id": "Q3089563",
@@ -260,9 +312,9 @@
       "opening_hours": "Mo off; Tu-Sa 11:00-18:00; Su,PH 11:00-14:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 14,
+      "popularity": 15,
       "sitelinks": 6,
-      "pageviews": 205
+      "pageviews": 180
     },
     {
       "wikidata_id": "Q3327474",
@@ -286,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 30,
+      "popularity": 31,
       "sitelinks": 7,
-      "pageviews": 953
+      "pageviews": 881
     },
     {
       "wikidata_id": "Q3394488",
@@ -312,9 +364,9 @@
       "opening_hours": "Mo-Su 10:00-20:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 9,
+      "popularity": 10,
       "sitelinks": 4,
-      "pageviews": 128
+      "pageviews": 110
     },
     {
       "wikidata_id": "Q3395078",
@@ -340,7 +392,7 @@
       "avg_visit_minutes": 90,
       "popularity": 24,
       "sitelinks": 13,
-      "pageviews": 565
+      "pageviews": 472
     },
     {
       "wikidata_id": "Q3397844",
@@ -364,9 +416,9 @@
       "opening_hours": "Mo off; Tu-Su 11:00-20:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 36,
+      "popularity": 37,
       "sitelinks": 8,
-      "pageviews": 1856
+      "pageviews": 1735
     },
     {
       "wikidata_id": "Q3397886",
@@ -390,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 17,
+      "popularity": 18,
       "sitelinks": 5,
-      "pageviews": 288
+      "pageviews": 253
     },
     {
       "wikidata_id": "Q3397898",
@@ -418,7 +470,7 @@
       "avg_visit_minutes": 20,
       "popularity": 55,
       "sitelinks": 20,
-      "pageviews": 11309
+      "pageviews": 10268
     },
     {
       "wikidata_id": "Q3398340",
@@ -442,9 +494,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 6,
-      "pageviews": 4532
+      "pageviews": 4160
     },
     {
       "wikidata_id": "Q3399144",
@@ -470,7 +522,7 @@
       "avg_visit_minutes": 30,
       "popularity": 19,
       "sitelinks": 4,
-      "pageviews": 324
+      "pageviews": 267
     },
     {
       "wikidata_id": "Q4155629",
@@ -520,9 +572,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 8,
-      "pageviews": 1102
+      "pageviews": 1049
     },
     {
       "wikidata_id": "Q7638209",
@@ -548,7 +600,7 @@
       "avg_visit_minutes": 20,
       "popularity": 48,
       "sitelinks": 11,
-      "pageviews": 5695
+      "pageviews": 5283
     },
     {
       "wikidata_id": "Q12385909",
@@ -577,6 +629,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q12386144",
+      "osm_id": "way/234269681",
+      "name_en": "old town of Santiago de Compostela",
+      "name_pt": "Cidade Velha",
+      "description_en": "World Heritage site in Spain",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 42.88076,
+      "lng": -8.54468,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Bas%C3%ADlica_de_Santiago_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Vasco Roxo",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Santiago_02.JPG",
+      "is_unesco": true,
+      "website": null,
+      "wikipedia_en": "Old Town of Santiago de Compostela",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 28,
+      "sitelinks": 4,
+      "pageviews": 699
+    },
+    {
       "wikidata_id": "Q12389255",
       "osm_id": null,
       "name_en": "Berenguela Tower",
@@ -600,7 +678,7 @@
       "avg_visit_minutes": 20,
       "popularity": 31,
       "sitelinks": 3,
-      "pageviews": 1074
+      "pageviews": 919
     },
     {
       "wikidata_id": "Q12390601",
@@ -626,7 +704,7 @@
       "avg_visit_minutes": 30,
       "popularity": 11,
       "sitelinks": 4,
-      "pageviews": 157
+      "pageviews": 129
     },
     {
       "wikidata_id": "Q12390602",
@@ -650,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 11,
+      "popularity": 12,
       "sitelinks": 4,
-      "pageviews": 149
+      "pageviews": 138
     },
     {
       "wikidata_id": "Q12397290",
@@ -676,9 +754,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 12,
+      "popularity": 16,
       "sitelinks": 7,
-      "pageviews": 174
+      "pageviews": 196
     },
     {
       "wikidata_id": "Q12398104",
@@ -704,7 +782,7 @@
       "avg_visit_minutes": 20,
       "popularity": 31,
       "sitelinks": 4,
-      "pageviews": 1068
+      "pageviews": 935
     },
     {
       "wikidata_id": "Q16449586",
@@ -730,7 +808,7 @@
       "avg_visit_minutes": 75,
       "popularity": 11,
       "sitelinks": 5,
-      "pageviews": 146
+      "pageviews": 124
     },
     {
       "wikidata_id": "Q18464845",
@@ -756,7 +834,7 @@
       "avg_visit_minutes": 30,
       "popularity": 5,
       "sitelinks": 4,
-      "pageviews": 88
+      "pageviews": 68
     },
     {
       "wikidata_id": "Q18464866",
@@ -780,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 13,
+      "popularity": 14,
       "sitelinks": 2,
-      "pageviews": 185
+      "pageviews": 166
     },
     {
       "wikidata_id": "Q18464888",
@@ -808,7 +886,7 @@
       "avg_visit_minutes": 30,
       "popularity": 12,
       "sitelinks": 4,
-      "pageviews": 161
+      "pageviews": 143
     },
     {
       "wikidata_id": "Q18464897",
@@ -832,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 11,
+      "popularity": 13,
       "sitelinks": 2,
-      "pageviews": 158
+      "pageviews": 152
     },
     {
       "wikidata_id": "Q18464907",
@@ -858,9 +936,9 @@
       "opening_hours": "We-Sa 16:00-19:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 13,
+      "popularity": 15,
       "sitelinks": 2,
-      "pageviews": 190
+      "pageviews": 191
     },
     {
       "wikidata_id": "Q18476344",
@@ -886,7 +964,7 @@
       "avg_visit_minutes": 30,
       "popularity": 10,
       "sitelinks": 1,
-      "pageviews": 136
+      "pageviews": 118
     },
     {
       "wikidata_id": "Q18482667",
@@ -910,9 +988,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 9,
+      "popularity": 10,
       "sitelinks": 5,
-      "pageviews": 123
+      "pageviews": 114
     },
     {
       "wikidata_id": "Q18482682",
@@ -936,14 +1014,14 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 14,
+      "popularity": 15,
       "sitelinks": 4,
-      "pageviews": 196
+      "pageviews": 190
     },
     {
       "wikidata_id": "Q18482709",
       "osm_id": "relation/4819916",
-      "name_en": "Convento do Carmo de Cima",
+      "name_en": "Convent of St. Clare",
       "name_pt": "Convento do Carmo de Cima",
       "description_en": "convent in Santiago de Compostela",
       "description_pt": null,
@@ -964,7 +1042,7 @@
       "avg_visit_minutes": 30,
       "popularity": 7,
       "sitelinks": 4,
-      "pageviews": 106
+      "pageviews": 85
     },
     {
       "wikidata_id": "Q19608534",
@@ -990,7 +1068,7 @@
       "avg_visit_minutes": 20,
       "popularity": 5,
       "sitelinks": 3,
-      "pageviews": 84
+      "pageviews": 68
     },
     {
       "wikidata_id": "Q19950496",
@@ -1042,7 +1120,7 @@
       "avg_visit_minutes": 30,
       "popularity": 9,
       "sitelinks": 2,
-      "pageviews": 120
+      "pageviews": 102
     },
     {
       "wikidata_id": "Q20053510",
@@ -1066,9 +1144,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 7,
+      "popularity": 8,
       "sitelinks": 2,
-      "pageviews": 99
+      "pageviews": 95
     },
     {
       "wikidata_id": "Q20053511",
@@ -1094,7 +1172,7 @@
       "avg_visit_minutes": 30,
       "popularity": 11,
       "sitelinks": 2,
-      "pageviews": 151
+      "pageviews": 126
     },
     {
       "wikidata_id": "Q20533213",
@@ -1118,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 8,
+      "popularity": 10,
       "sitelinks": 8,
-      "pageviews": 113
+      "pageviews": 112
     },
     {
       "wikidata_id": "Q23011771",
@@ -1196,9 +1274,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 10,
+      "popularity": 12,
       "sitelinks": 5,
-      "pageviews": 135
+      "pageviews": 131
     },
     {
       "wikidata_id": "Q55728820",

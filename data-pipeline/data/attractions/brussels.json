@@ -1,7 +1,7 @@
 {
   "city": "brussels",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 30,
+      "popularity": 32,
       "sitelinks": 5,
-      "pageviews": 484
+      "pageviews": 432
     },
     {
       "wikidata_id": "Q40710",
@@ -78,9 +78,9 @@
       "opening_hours": "Mo 13:00-18:00, Sa-Su 10:00-18:00, Jul-Aug: Tu-Fr 10:00-18:00; Sep-Jun: Tu-Fr 09:00-18:00; Jan 01,May 01,Nov 01,Dec 24,25,31 off",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 54,
-      "sitelinks": 21,
-      "pageviews": 4457
+      "popularity": 55,
+      "sitelinks": 22,
+      "pageviews": 3980
     },
     {
       "wikidata_id": "Q72851",
@@ -104,9 +104,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 5,
-      "pageviews": 902
+      "pageviews": 834
     },
     {
       "wikidata_id": "Q152072",
@@ -131,8 +131,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 100,
-      "sitelinks": 66,
-      "pageviews": 279186
+      "sitelinks": 68,
+      "pageviews": 261537
     },
     {
       "wikidata_id": "Q152360",
@@ -156,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 79,
+      "popularity": 80,
       "sitelinks": 34,
-      "pageviews": 41774
+      "pageviews": 39665
     },
     {
       "wikidata_id": "Q180901",
@@ -182,9 +182,9 @@
       "opening_hours": "10:00-18:00",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 93,
+      "popularity": 94,
       "sitelinks": 53,
-      "pageviews": 151145
+      "pageviews": 144875
     },
     {
       "wikidata_id": "Q205064",
@@ -208,14 +208,14 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 19,
-      "pageviews": 12313
+      "pageviews": 11148
     },
     {
       "wikidata_id": "Q215429",
       "osm_id": "way/3517898",
-      "name_en": "Grand-Place",
+      "name_en": "Grand-Place - Grote Markt",
       "name_pt": "Grand-Place de Bruxelas",
       "description_en": "main square in Brussels, Belgium",
       "description_pt": null,
@@ -234,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 86,
+      "popularity": 87,
       "sitelinks": 56,
-      "pageviews": 82084
+      "pageviews": 78213
     },
     {
       "wikidata_id": "Q222297",
@@ -260,9 +260,9 @@
       "opening_hours": "Tu-Fr 09:30-17:00; Sa,Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 58,
       "sitelinks": 14,
-      "pageviews": 5753
+      "pageviews": 5143
     },
     {
       "wikidata_id": "Q256200",
@@ -286,9 +286,9 @@
       "opening_hours": "Mo-Th 12:00-17:00; Fr 10:00-13:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 36,
-      "sitelinks": 8,
-      "pageviews": 820
+      "popularity": 38,
+      "sitelinks": 7,
+      "pageviews": 788
     },
     {
       "wikidata_id": "Q263432",
@@ -312,7 +312,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 43,
       "sitelinks": 15,
       "pageviews": 1277
     },
@@ -338,9 +338,9 @@
       "opening_hours": "Mo-Fr 07:30-18:00; Sa 07:30-15:30; Su 14:00-18:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 80,
+      "popularity": 81,
       "sitelinks": 36,
-      "pageviews": 45615
+      "pageviews": 42254
     },
     {
       "wikidata_id": "Q377500",
@@ -364,9 +364,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 74,
+      "popularity": 75,
       "sitelinks": 32,
-      "pageviews": 26748
+      "pageviews": 25629
     },
     {
       "wikidata_id": "Q488688",
@@ -390,9 +390,9 @@
       "opening_hours": "off",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 46,
       "sitelinks": 6,
-      "pageviews": 1304
+      "pageviews": 1645
     },
     {
       "wikidata_id": "Q522700",
@@ -416,9 +416,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 28,
+      "popularity": 32,
       "sitelinks": 10,
-      "pageviews": 424
+      "pageviews": 435
     },
     {
       "wikidata_id": "Q535244",
@@ -442,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 45,
       "sitelinks": 8,
-      "pageviews": 1646
+      "pageviews": 1552
     },
     {
       "wikidata_id": "Q551479",
@@ -468,9 +468,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 64,
+      "popularity": 65,
       "sitelinks": 22,
-      "pageviews": 10830
+      "pageviews": 10033
     },
     {
       "wikidata_id": "Q579666",
@@ -494,9 +494,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 5,
-      "pageviews": 2249
+      "pageviews": 2022
     },
     {
       "wikidata_id": "Q600633",
@@ -520,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 58,
       "sitelinks": 13,
-      "pageviews": 7108
+      "pageviews": 5204
     },
     {
       "wikidata_id": "Q609692",
@@ -546,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 39,
       "sitelinks": 4,
-      "pageviews": 1037
+      "pageviews": 872
     },
     {
       "wikidata_id": "Q635307",
@@ -574,7 +574,7 @@
       "avg_visit_minutes": 75,
       "popularity": 81,
       "sitelinks": 31,
-      "pageviews": 48479
+      "pageviews": 45612
     },
     {
       "wikidata_id": "Q719255",
@@ -624,9 +624,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 51,
       "sitelinks": 13,
-      "pageviews": 2873
+      "pageviews": 2560
     },
     {
       "wikidata_id": "Q728437",
@@ -650,9 +650,9 @@
       "opening_hours": "Mo off; Tu-Fr 09:00-17:00; Sa-Su 10:00-18:00; Jul-Aug Tu-Fr 10:00-18:00; Jan 01 off; Dec 24 09:00-16:00; Dec 25 off; Dec 31 09:00-16:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 8,
-      "pageviews": 2695
+      "pageviews": 2537
     },
     {
       "wikidata_id": "Q739334",
@@ -676,9 +676,9 @@
       "opening_hours": "Apr: Mo-Su,PH 08:00-18:30; May-Aug: Mo-Su,PH 08:00-20:30; Sep: Mo-Su,PH 08:00-19:30; Oct-Mar: Mo-Su,PH 08:00-17:30",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 9,
-      "pageviews": 2913
+      "pageviews": 2609
     },
     {
       "wikidata_id": "Q763565",
@@ -702,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 38,
       "sitelinks": 20,
-      "pageviews": 832
+      "pageviews": 778
     },
     {
       "wikidata_id": "Q779367",
@@ -728,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 47,
       "sitelinks": 9,
-      "pageviews": 2016
+      "pageviews": 1758
     },
     {
       "wikidata_id": "Q815542",
@@ -756,7 +756,7 @@
       "avg_visit_minutes": 90,
       "popularity": 57,
       "sitelinks": 19,
-      "pageviews": 5506
+      "pageviews": 4803
     },
     {
       "wikidata_id": "Q833646",
@@ -780,9 +780,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 56,
+      "popularity": 57,
       "sitelinks": 16,
-      "pageviews": 5296
+      "pageviews": 4704
     },
     {
       "wikidata_id": "Q842660",
@@ -806,9 +806,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 33,
+      "popularity": 39,
       "sitelinks": 7,
-      "pageviews": 664
+      "pageviews": 899
     },
     {
       "wikidata_id": "Q846006",
@@ -832,9 +832,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 72,
+      "popularity": 73,
       "sitelinks": 32,
-      "pageviews": 23154
+      "pageviews": 21479
     },
     {
       "wikidata_id": "Q910603",
@@ -858,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 63,
+      "popularity": 65,
       "sitelinks": 10,
-      "pageviews": 9896
+      "pageviews": 9598
     },
     {
       "wikidata_id": "Q928431",
@@ -884,9 +884,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 8,
-      "pageviews": 549
+      "pageviews": 433
     },
     {
       "wikidata_id": "Q943581",
@@ -910,9 +910,9 @@
       "opening_hours": "Tu-Fr 10:00-17:00; Sa,Su 11:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 62,
+      "popularity": 64,
       "sitelinks": 14,
-      "pageviews": 9375
+      "pageviews": 8861
     },
     {
       "wikidata_id": "Q966388",
@@ -936,9 +936,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 21,
+      "popularity": 28,
       "sitelinks": 6,
-      "pageviews": 225
+      "pageviews": 311
     },
     {
       "wikidata_id": "Q968055",
@@ -963,8 +963,8 @@
       "fee": "yes",
       "avg_visit_minutes": 90,
       "popularity": 62,
-      "sitelinks": 12,
-      "pageviews": 8733
+      "sitelinks": 11,
+      "pageviews": 7521
     },
     {
       "wikidata_id": "Q994229",
@@ -1014,9 +1014,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 52,
       "sitelinks": 7,
-      "pageviews": 3339
+      "pageviews": 2931
     },
     {
       "wikidata_id": "Q1049313",
@@ -1040,9 +1040,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 60,
+      "popularity": 62,
       "sitelinks": 11,
-      "pageviews": 7718
+      "pageviews": 7455
     },
     {
       "wikidata_id": "Q1067006",
@@ -1068,7 +1068,7 @@
       "avg_visit_minutes": 45,
       "popularity": 66,
       "sitelinks": 24,
-      "pageviews": 12490
+      "pageviews": 10968
     },
     {
       "wikidata_id": "Q1070882",
@@ -1092,9 +1092,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 52,
       "sitelinks": 9,
-      "pageviews": 2997
+      "pageviews": 2806
     },
     {
       "wikidata_id": "Q1073360",
@@ -1118,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 9,
-      "pageviews": 1524
+      "pageviews": 1404
     },
     {
       "wikidata_id": "Q1101790",
@@ -1146,7 +1146,7 @@
       "avg_visit_minutes": 45,
       "popularity": 76,
       "sitelinks": 23,
-      "pageviews": 30741
+      "pageviews": 28247
     },
     {
       "wikidata_id": "Q1131318",
@@ -1170,35 +1170,9 @@
       "opening_hours": "Tu-Fr 09:30-17:00; PH,Sa,Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 50,
+      "popularity": 52,
       "sitelinks": 16,
-      "pageviews": 2938
-    },
-    {
-      "wikidata_id": "Q1131821",
-      "osm_id": "node/9026522738",
-      "name_en": "Palace of Coudenberg",
-      "name_pt": null,
-      "description_en": "former palace in Brussels, Belgium",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 50.84261,
-      "lng": 4.360689,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Paleis_op_de_Koudenberg.jpg/960px-Paleis_op_de_Koudenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Jan Brueghel the Younger",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Paleis_op_de_Koudenberg.jpg",
-      "is_unesco": false,
-      "website": "https://coudenberg.brussels/",
-      "wikipedia_en": "Palace of Coudenberg",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": "yes",
-      "avg_visit_minutes": 75,
-      "popularity": 69,
-      "sitelinks": 7,
-      "pageviews": 17083
+      "pageviews": 2910
     },
     {
       "wikidata_id": "Q1165167",
@@ -1222,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 12,
-      "pageviews": 1423
+      "pageviews": 1314
     },
     {
       "wikidata_id": "Q1255327",
@@ -1248,9 +1222,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 74,
+      "popularity": 75,
       "sitelinks": 28,
-      "pageviews": 25700
+      "pageviews": 24233
     },
     {
       "wikidata_id": "Q1395176",
@@ -1274,9 +1248,9 @@
       "opening_hours": "Tu-Su 09:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 59,
+      "popularity": 61,
       "sitelinks": 15,
-      "pageviews": 6817
+      "pageviews": 6521
     },
     {
       "wikidata_id": "Q1547264",
@@ -1300,9 +1274,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 75,
+      "popularity": 76,
       "sitelinks": 18,
-      "pageviews": 28563
+      "pageviews": 28455
     },
     {
       "wikidata_id": "Q1548310",
@@ -1326,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 62,
       "sitelinks": 20,
-      "pageviews": 8104
+      "pageviews": 7594
     },
     {
       "wikidata_id": "Q1704088",
@@ -1352,9 +1326,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 12,
-      "pageviews": 1943
+      "pageviews": 1629
     },
     {
       "wikidata_id": "Q1736784",
@@ -1378,9 +1352,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 47,
       "sitelinks": 12,
-      "pageviews": 1688
+      "pageviews": 1807
     },
     {
       "wikidata_id": "Q1801127",
@@ -1404,9 +1378,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 5,
-      "pageviews": 1437
+      "pageviews": 1317
     },
     {
       "wikidata_id": "Q1821749",
@@ -1430,9 +1404,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 54,
       "sitelinks": 10,
-      "pageviews": 4017
+      "pageviews": 3654
     },
     {
       "wikidata_id": "Q1837926",
@@ -1456,9 +1430,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
-      "sitelinks": 5,
-      "pageviews": 4891
+      "popularity": 57,
+      "sitelinks": 6,
+      "pageviews": 4804
     },
     {
       "wikidata_id": "Q1854756",
@@ -1534,9 +1508,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 63,
+      "popularity": 64,
       "sitelinks": 14,
-      "pageviews": 10139
+      "pageviews": 9281
     },
     {
       "wikidata_id": "Q1892311",
@@ -1560,9 +1534,9 @@
       "opening_hours": "24/7",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 57,
+      "popularity": 58,
       "sitelinks": 10,
-      "pageviews": 5923
+      "pageviews": 5303
     },
     {
       "wikidata_id": "Q1903443",
@@ -1586,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
+      "popularity": 58,
       "sitelinks": 7,
-      "pageviews": 5577
+      "pageviews": 5059
     },
     {
       "wikidata_id": "Q1937507",
@@ -1612,9 +1586,9 @@
       "opening_hours": "Tu-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 30,
-      "popularity": 35,
+      "popularity": 38,
       "sitelinks": 5,
-      "pageviews": 803
+      "pageviews": 808
     },
     {
       "wikidata_id": "Q1973948",
@@ -1638,9 +1612,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 60,
+      "popularity": 61,
       "sitelinks": 7,
-      "pageviews": 7603
+      "pageviews": 6558
     },
     {
       "wikidata_id": "Q1995367",
@@ -1664,9 +1638,9 @@
       "opening_hours": "Tu-Fr 14:00-17:30; Sa-Su 11:00-17:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 63,
-      "sitelinks": 25,
-      "pageviews": 9933
+      "popularity": 65,
+      "sitelinks": 22,
+      "pageviews": 9494
     },
     {
       "wikidata_id": "Q2002492",
@@ -1690,9 +1664,9 @@
       "opening_hours": "Mo-Fr 09:00-18:30; Sa,Su 10:00-19:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 60,
+      "popularity": 62,
       "sitelinks": 16,
-      "pageviews": 7581
+      "pageviews": 7197
     },
     {
       "wikidata_id": "Q2004257",
@@ -1716,9 +1690,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 43,
+      "popularity": 45,
       "sitelinks": 4,
-      "pageviews": 1625
+      "pageviews": 1521
     },
     {
       "wikidata_id": "Q2007959",
@@ -1742,9 +1716,9 @@
       "opening_hours": "\"closed for renovation\"",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 1010
+      "pageviews": 918
     },
     {
       "wikidata_id": "Q2011513",
@@ -1820,9 +1794,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 53,
+      "popularity": 55,
       "sitelinks": 11,
-      "pageviews": 4154
+      "pageviews": 3798
     },
     {
       "wikidata_id": "Q2087980",
@@ -1898,9 +1872,9 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 34,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 736
+      "pageviews": 628
     },
     {
       "wikidata_id": "Q2203571",
@@ -1924,9 +1898,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 56,
       "sitelinks": 4,
-      "pageviews": 6206
+      "pageviews": 4432
     },
     {
       "wikidata_id": "Q2217006",
@@ -1950,9 +1924,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 8,
-      "pageviews": 2999
+      "pageviews": 2645
     },
     {
       "wikidata_id": "Q2239532",
@@ -1976,9 +1950,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 63,
       "sitelinks": 7,
-      "pageviews": 6604
+      "pageviews": 7826
     },
     {
       "wikidata_id": "Q2250817",
@@ -2002,9 +1976,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 39,
       "sitelinks": 6,
-      "pageviews": 1020
+      "pageviews": 886
     },
     {
       "wikidata_id": "Q2277238",
@@ -2030,7 +2004,7 @@
       "avg_visit_minutes": 90,
       "popularity": 53,
       "sitelinks": 10,
-      "pageviews": 3885
+      "pageviews": 3308
     },
     {
       "wikidata_id": "Q2288214",
@@ -2080,9 +2054,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 38,
       "sitelinks": 4,
-      "pageviews": 850
+      "pageviews": 787
     },
     {
       "wikidata_id": "Q2385288",
@@ -2106,9 +2080,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 48,
+      "popularity": 49,
       "sitelinks": 5,
-      "pageviews": 2564
+      "pageviews": 2299
     },
     {
       "wikidata_id": "Q2387259",
@@ -2132,9 +2106,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 5,
-      "pageviews": 945
+      "pageviews": 850
     },
     {
       "wikidata_id": "Q2423861",
@@ -2158,9 +2132,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 55,
-      "sitelinks": 9,
-      "pageviews": 4726
+      "popularity": 56,
+      "sitelinks": 10,
+      "pageviews": 4076
     },
     {
       "wikidata_id": "Q2429651",
@@ -2184,9 +2158,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 60,
+      "popularity": 62,
       "sitelinks": 10,
-      "pageviews": 7379
+      "pageviews": 7193
     },
     {
       "wikidata_id": "Q2447775",
@@ -2210,9 +2184,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 52,
       "sitelinks": 18,
-      "pageviews": 3202
+      "pageviews": 2922
     },
     {
       "wikidata_id": "Q2478731",
@@ -2236,9 +2210,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 57,
-      "sitelinks": 9,
-      "pageviews": 5968
+      "popularity": 59,
+      "sitelinks": 10,
+      "pageviews": 5642
     },
     {
       "wikidata_id": "Q2523530",
@@ -2264,14 +2238,14 @@
       "avg_visit_minutes": 20,
       "popularity": 55,
       "sitelinks": 6,
-      "pageviews": 4829
+      "pageviews": 3990
     },
     {
       "wikidata_id": "Q2560724",
       "osm_id": "way/14383766",
       "name_en": "Forest National",
       "name_pt": "Forest National",
-      "description_en": "multi-purpose arena in Forest, Brussels, Belgium",
+      "description_en": "concert venue in Forest, Brussels, Belgium",
       "description_pt": null,
       "category": "other",
       "lat": 50.8097544,
@@ -2288,9 +2262,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 67,
-      "sitelinks": 10,
-      "pageviews": 14776
+      "popularity": 69,
+      "sitelinks": 11,
+      "pageviews": 13978
     },
     {
       "wikidata_id": "Q2616099",
@@ -2314,9 +2288,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 7,
-      "pageviews": 2091
+      "pageviews": 1860
     },
     {
       "wikidata_id": "Q2617482",
@@ -2342,7 +2316,7 @@
       "avg_visit_minutes": 30,
       "popularity": 5,
       "sitelinks": 5,
-      "pageviews": 52
+      "pageviews": 36
     },
     {
       "wikidata_id": "Q2628206",
@@ -2366,9 +2340,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 54,
+      "popularity": 55,
       "sitelinks": 6,
-      "pageviews": 4190
+      "pageviews": 3970
     },
     {
       "wikidata_id": "Q2675725",
@@ -2392,9 +2366,9 @@
       "opening_hours": "We-Su 12:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 46,
+      "popularity": 49,
       "sitelinks": 5,
-      "pageviews": 2172
+      "pageviews": 2143
     },
     {
       "wikidata_id": "Q2689824",
@@ -2418,8 +2392,8 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 5,
-      "sitelinks": 6,
+      "popularity": 4,
+      "sitelinks": 5,
       "pageviews": 0
     },
     {
@@ -2453,7 +2427,7 @@
       "osm_id": "way/306856888",
       "name_en": "Church of St. Nicholas",
       "name_pt": null,
-      "description_en": "church in centre of Brussels, Belgium",
+      "description_en": "church in Brussels, Belgium",
       "description_pt": null,
       "category": "church",
       "lat": 50.8477778,
@@ -2470,9 +2444,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 51,
-      "sitelinks": 8,
-      "pageviews": 3306
+      "popularity": 53,
+      "sitelinks": 9,
+      "pageviews": 3127
     },
     {
       "wikidata_id": "Q2780063",
@@ -2496,9 +2470,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 46,
+      "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 2180
+      "pageviews": 1950
     },
     {
       "wikidata_id": "Q2783266",
@@ -2522,9 +2496,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 32,
+      "popularity": 35,
       "sitelinks": 5,
-      "pageviews": 592
+      "pageviews": 599
     },
     {
       "wikidata_id": "Q2783500",
@@ -2548,9 +2522,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 45,
       "sitelinks": 5,
-      "pageviews": 1544
+      "pageviews": 1572
     },
     {
       "wikidata_id": "Q2795360",
@@ -2574,9 +2548,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 2294
+      "pageviews": 1951
     },
     {
       "wikidata_id": "Q2800115",
@@ -2626,9 +2600,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 4,
-      "pageviews": 2038
+      "pageviews": 1861
     },
     {
       "wikidata_id": "Q2820595",
@@ -2652,9 +2626,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 38,
       "sitelinks": 6,
-      "pageviews": 881
+      "pageviews": 815
     },
     {
       "wikidata_id": "Q2834825",
@@ -2678,9 +2652,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 37,
       "sitelinks": 5,
-      "pageviews": 864
+      "pageviews": 744
     },
     {
       "wikidata_id": "Q2856999",
@@ -2732,7 +2706,7 @@
       "avg_visit_minutes": 90,
       "popularity": 49,
       "sitelinks": 6,
-      "pageviews": 2740
+      "pageviews": 2317
     },
     {
       "wikidata_id": "Q2869992",
@@ -2756,9 +2730,9 @@
       "opening_hours": "\"On Mondays and by appointment\"",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 7,
-      "pageviews": 2990
+      "pageviews": 2647
     },
     {
       "wikidata_id": "Q2901267",
@@ -2782,9 +2756,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 31,
+      "popularity": 34,
       "sitelinks": 6,
-      "pageviews": 556
+      "pageviews": 535
     },
     {
       "wikidata_id": "Q2957051",
@@ -3016,9 +2990,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 45,
       "sitelinks": 4,
-      "pageviews": 1591
+      "pageviews": 1468
     },
     {
       "wikidata_id": "Q2972538",
@@ -3042,35 +3016,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 9,
-      "pageviews": 2667
-    },
-    {
-      "wikidata_id": "Q2988142",
-      "osm_id": "node/9385524853",
-      "name_en": "Halle Gate Museum",
-      "name_pt": null,
-      "description_en": "military museum in Brussels, Belgium",
-      "description_pt": null,
-      "category": "museum",
-      "lat": 50.8330149,
-      "lng": 4.344894,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Bruxelles_Porte_de_Hal_5.jpg/960px-Bruxelles_Porte_de_Hal_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Zairon",
-      "image_license": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Bruxelles_Porte_de_Hal_5.jpg",
-      "is_unesco": false,
-      "website": "https://www.hallegatemuseum.be/",
-      "wikipedia_en": "Halle Gate",
-      "wikipedia_pt": null,
-      "opening_hours": "Mo-Fr 09:30-17:00; Sa,Su 10:00-17:00; PH off",
-      "fee": "yes",
-      "avg_visit_minutes": 90,
-      "popularity": 58,
-      "sitelinks": 13,
-      "pageviews": 5997
+      "pageviews": 2413
     },
     {
       "wikidata_id": "Q3053798",
@@ -3094,9 +3042,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 39,
       "sitelinks": 4,
-      "pageviews": 847
+      "pageviews": 839
     },
     {
       "wikidata_id": "Q3074870",
@@ -3120,9 +3068,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 4,
-      "pageviews": 955
+      "pageviews": 828
     },
     {
       "wikidata_id": "Q3076025",
@@ -3250,16 +3198,16 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 58,
+      "popularity": 60,
       "sitelinks": 11,
-      "pageviews": 6196
+      "pageviews": 5999
     },
     {
       "wikidata_id": "Q3145563",
       "osm_id": "relation/16035003",
-      "name_en": "Hotel Le Plaza, Brussels",
+      "name_en": "Hotel Le Plaza",
       "name_pt": null,
-      "description_en": "hotel in Brussels, Belgium, including a theatre",
+      "description_en": "hotel in Brussels, Belgium",
       "description_pt": null,
       "category": "other",
       "lat": 50.8544444,
@@ -3276,9 +3224,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 5,
-      "pageviews": 2122
+      "pageviews": 1784
     },
     {
       "wikidata_id": "Q3145700",
@@ -3302,9 +3250,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 989
+      "pageviews": 921
     },
     {
       "wikidata_id": "Q3162373",
@@ -3322,10 +3270,10 @@
       "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Jardin_Massart_01.JPG",
       "is_unesco": false,
-      "website": null,
+      "website": "https://gardens.brussels/fr/espaces-verts/jardin-massart",
       "wikipedia_en": null,
       "wikipedia_pt": null,
-      "opening_hours": "Mo-Fr 09:00-17:00",
+      "opening_hours": "Oct 01-Mar 31 09:30-16:30; Apr 01-Apr 30 08:15-18:30; May 01-Aug 31 08:15-20:30; Sep 01-Sep 30 08:15-19:30",
       "fee": null,
       "avg_visit_minutes": 45,
       "popularity": 4,
@@ -3354,9 +3302,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 28,
-      "sitelinks": 3,
-      "pageviews": 404
+      "popularity": 34,
+      "sitelinks": 4,
+      "pageviews": 557
     },
     {
       "wikidata_id": "Q3162682",
@@ -3510,9 +3458,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 4,
-      "pageviews": 1950
+      "pageviews": 1717
     },
     {
       "wikidata_id": "Q3329505",
@@ -3562,9 +3510,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 5,
-      "pageviews": 955
+      "pageviews": 868
     },
     {
       "wikidata_id": "Q3330782",
@@ -3588,9 +3536,9 @@
       "opening_hours": "Tu-Fr 10:00-17:00; Sa,Su 11:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 64,
+      "popularity": 66,
       "sitelinks": 5,
-      "pageviews": 11173
+      "pageviews": 10587
     },
     {
       "wikidata_id": "Q3330786",
@@ -3614,9 +3562,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 20,
+      "popularity": 23,
       "sitelinks": 5,
-      "pageviews": 207
+      "pageviews": 187
     },
     {
       "wikidata_id": "Q3330801",
@@ -3640,35 +3588,9 @@
       "opening_hours": "We,Sa 14:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 6,
-      "pageviews": 575
-    },
-    {
-      "wikidata_id": "Q3360870",
-      "osm_id": null,
-      "name_en": "Granvelle Palace",
-      "name_pt": null,
-      "description_en": "demolished Renaissance palace in Brussels, Belgium",
-      "description_pt": null,
-      "category": "palace",
-      "lat": 50.8447222,
-      "lng": 4.3583333,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Granvellepaleis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "image_author": "Unknown author",
-      "image_license": "Public domain",
-      "image_license_url": null,
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Granvellepaleis.jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": "Granvelle Palace, Brussels",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 75,
-      "popularity": 41,
-      "sitelinks": 4,
-      "pageviews": 1339
+      "pageviews": 483
     },
     {
       "wikidata_id": "Q3363821",
@@ -3848,9 +3770,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 35,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 769
+      "pageviews": 669
     },
     {
       "wikidata_id": "Q3363962",
@@ -3900,9 +3822,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 35,
+      "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 766
+      "pageviews": 685
     },
     {
       "wikidata_id": "Q3364173",
@@ -4004,9 +3926,9 @@
       "opening_hours": "Apr-Sep: Mo-Sa 07:30-22:00; Oct-Mar: Mo-Su 07:30-20:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 15,
+      "popularity": 20,
       "sitelinks": 4,
-      "pageviews": 129
+      "pageviews": 153
     },
     {
       "wikidata_id": "Q3389738",
@@ -4290,9 +4212,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 6,
-      "pageviews": 1262
+      "pageviews": 1090
     },
     {
       "wikidata_id": "Q3390387",
@@ -4368,9 +4290,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 46,
       "sitelinks": 6,
-      "pageviews": 1834
+      "pageviews": 1652
     },
     {
       "wikidata_id": "Q3396752",
@@ -4446,9 +4368,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 12,
+      "popularity": 23,
       "sitelinks": 4,
-      "pageviews": 99
+      "pageviews": 201
     },
     {
       "wikidata_id": "Q3397310",
@@ -4456,7 +4378,7 @@
       "name_en": "Bridge of Boulevard Lambermont over Chaussée de Helmet",
       "name_pt": null,
       "description_en": "bridge in Belgium",
-      "description_pt": null,
+      "description_pt": "ponte na Bélgica",
       "category": "landmark",
       "lat": 50.870448,
       "lng": 4.382946,
@@ -4706,9 +4628,9 @@
       "opening_hours": "Tu-Sa 11:00-18:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 6,
-      "pageviews": 548
+      "pageviews": 461
     },
     {
       "wikidata_id": "Q3527925",
@@ -4732,9 +4654,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 35,
+      "popularity": 36,
       "sitelinks": 9,
-      "pageviews": 798
+      "pageviews": 682
     },
     {
       "wikidata_id": "Q3533012",
@@ -4784,16 +4706,16 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 5,
-      "pageviews": 3008
+      "pageviews": 2602
     },
     {
       "wikidata_id": "Q3533470",
       "osm_id": null,
       "name_en": "Tour de Villers",
       "name_pt": null,
-      "description_en": "city wall tower in Brussels, Belgium",
+      "description_en": "fortified tower in Brussels, Belgium",
       "description_pt": null,
       "category": "castle",
       "lat": 50.8434,
@@ -5018,9 +4940,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 4,
-      "pageviews": 2072
+      "pageviews": 1783
     },
     {
       "wikidata_id": "Q3580822",
@@ -5070,9 +4992,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 45,
       "sitelinks": 4,
-      "pageviews": 1593
+      "pageviews": 1478
     },
     {
       "wikidata_id": "Q3581317",
@@ -5148,9 +5070,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 39,
+      "popularity": 43,
       "sitelinks": 5,
-      "pageviews": 1122
+      "pageviews": 1219
     },
     {
       "wikidata_id": "Q3582136",
@@ -5694,9 +5616,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 35,
+      "popularity": 37,
       "sitelinks": 4,
-      "pageviews": 804
+      "pageviews": 716
     },
     {
       "wikidata_id": "Q3586107",
@@ -5720,9 +5642,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 50,
       "sitelinks": 11,
-      "pageviews": 2599
+      "pageviews": 2511
     },
     {
       "wikidata_id": "Q3915961",
@@ -5774,7 +5696,7 @@
       "avg_visit_minutes": 90,
       "popularity": 37,
       "sitelinks": 6,
-      "pageviews": 906
+      "pageviews": 743
     },
     {
       "wikidata_id": "Q4496147",
@@ -5850,9 +5772,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 39,
       "sitelinks": 5,
-      "pageviews": 1066
+      "pageviews": 908
     },
     {
       "wikidata_id": "Q4979796",
@@ -5876,9 +5798,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 49,
       "sitelinks": 4,
-      "pageviews": 2284
+      "pageviews": 2131
     },
     {
       "wikidata_id": "Q5018510",
@@ -5928,9 +5850,9 @@
       "opening_hours": "Tu-Fr 09:30-17:00; Sa,Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 58,
       "sitelinks": 9,
-      "pageviews": 5674
+      "pageviews": 5298
     },
     {
       "wikidata_id": "Q5166163",
@@ -5954,9 +5876,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 37,
       "sitelinks": 5,
-      "pageviews": 823
+      "pageviews": 743
     },
     {
       "wikidata_id": "Q5514057",
@@ -6006,9 +5928,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 42,
       "sitelinks": 6,
-      "pageviews": 1239
+      "pageviews": 1166
     },
     {
       "wikidata_id": "Q6171431",
@@ -6032,9 +5954,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
-      "sitelinks": 4,
-      "pageviews": 1500
+      "popularity": 41,
+      "sitelinks": 5,
+      "pageviews": 1054
     },
     {
       "wikidata_id": "Q6974517",
@@ -6058,9 +5980,9 @@
       "opening_hours": "Mo-Fr 09:00-17:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 42,
       "sitelinks": 5,
-      "pageviews": 1389
+      "pageviews": 1145
     },
     {
       "wikidata_id": "Q7246578",
@@ -6084,9 +6006,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 5,
-      "pageviews": 980
+      "pageviews": 900
     },
     {
       "wikidata_id": "Q7400647",
@@ -6136,9 +6058,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 27,
+      "popularity": 26,
       "sitelinks": 3,
-      "pageviews": 389
+      "pageviews": 264
     },
     {
       "wikidata_id": "Q7698728",
@@ -6162,9 +6084,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 52,
       "sitelinks": 6,
-      "pageviews": 3270
+      "pageviews": 2834
     },
     {
       "wikidata_id": "Q11775274",
@@ -6188,9 +6110,9 @@
       "opening_hours": "Mo-Su,PH 10:00-16:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 7,
-      "pageviews": 1569
+      "pageviews": 1370
     },
     {
       "wikidata_id": "Q11810077",
@@ -6216,6 +6138,32 @@
       "avg_visit_minutes": 30,
       "popularity": 4,
       "sitelinks": 4,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q13451667",
+      "osm_id": null,
+      "name_en": "Coudenberg - Koudenberg",
+      "name_pt": "Coudenberg",
+      "description_en": "hill in Brussels, Belgium",
+      "description_pt": "colina de Bruxelas",
+      "category": "nature",
+      "lat": 50.84263,
+      "lng": 4.36009,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Coudenberg_20190220_030413_%2832692370377%29.jpg/960px-Coudenberg_20190220_030413_%2832692370377%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Irid Escent",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Coudenberg_20190220_030413_(32692370377).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 5,
+      "sitelinks": 6,
       "pageviews": 0
     },
     {
@@ -6266,9 +6214,9 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 56,
+      "popularity": 57,
       "sitelinks": 8,
-      "pageviews": 5160
+      "pageviews": 4886
     },
     {
       "wikidata_id": "Q15633190",
@@ -6301,7 +6249,7 @@
       "osm_id": "way/243246963",
       "name_en": "Monument to the War Pigeon",
       "name_pt": null,
-      "description_en": "war memorial commemorating war pigeons in the Quays Quarter, Pentagon, Brussels, Belgium",
+      "description_en": "memorial commemorating war pigeons in Brussels, Belgium",
       "description_pt": null,
       "category": "monument",
       "lat": 50.853898,
@@ -6344,9 +6292,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 51,
+      "popularity": 53,
       "sitelinks": 5,
-      "pageviews": 3376
+      "pageviews": 3300
     },
     {
       "wikidata_id": "Q15958146",
@@ -6448,9 +6396,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 28,
+      "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 411
+      "pageviews": 512
     },
     {
       "wikidata_id": "Q16038727",
@@ -6474,9 +6422,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 56,
+      "popularity": 59,
       "sitelinks": 3,
-      "pageviews": 5421
+      "pageviews": 5419
     },
     {
       "wikidata_id": "Q16070594",
@@ -6552,9 +6500,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 5,
-      "pageviews": 1784
+      "pageviews": 1573
     },
     {
       "wikidata_id": "Q16665229",
@@ -6578,9 +6526,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 54,
+      "popularity": 56,
       "sitelinks": 5,
-      "pageviews": 4332
+      "pageviews": 4201
     },
     {
       "wikidata_id": "Q16665628",
@@ -6630,9 +6578,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 51,
+      "popularity": 53,
       "sitelinks": 4,
-      "pageviews": 3253
+      "pageviews": 3125
     },
     {
       "wikidata_id": "Q16670296",
@@ -6661,32 +6609,6 @@
       "pageviews": 0
     },
     {
-      "wikidata_id": "Q16964734",
-      "osm_id": "way/4731047",
-      "name_en": "Pierre Paulus Park",
-      "name_pt": null,
-      "description_en": "park in Saint-Gilles, Brussels, Belgium",
-      "description_pt": null,
-      "category": "park",
-      "lat": 50.8289,
-      "lng": 4.34918,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Brussel-Pierre_Pauluspark_%283%29.jpg/960px-Brussel-Pierre_Pauluspark_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Romaine",
-      "image_license": "CC0",
-      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Brussel-Pierre_Pauluspark_(3).jpg",
-      "is_unesco": false,
-      "website": null,
-      "wikipedia_en": null,
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 45,
-      "popularity": 3,
-      "sitelinks": 3,
-      "pageviews": 0
-    },
-    {
       "wikidata_id": "Q17150694",
       "osm_id": "way/992279502",
       "name_en": "Brussels Shot Tower",
@@ -6708,9 +6630,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 27,
+      "popularity": 29,
       "sitelinks": 5,
-      "pageviews": 391
+      "pageviews": 356
     },
     {
       "wikidata_id": "Q17354571",
@@ -6734,9 +6656,9 @@
       "opening_hours": "off \"Closed for renovation\"",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 53,
       "sitelinks": 5,
-      "pageviews": 3402
+      "pageviews": 3214
     },
     {
       "wikidata_id": "Q18169535",
@@ -6760,9 +6682,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 37,
       "sitelinks": 4,
-      "pageviews": 765
+      "pageviews": 743
+    },
+    {
+      "wikidata_id": "Q18435290",
+      "osm_id": "relation/13729034",
+      "name_en": "Pentagon",
+      "name_pt": null,
+      "description_en": "inner city of Brussels within the inner ring road, Belgium",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 50.8466,
+      "lng": 4.3524,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Tourist_Map_Bruksel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "gildemax",
+      "image_license": "CC BY-SA 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Tourist_Map_Bruksel.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Pentagon (Brussels)",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 61,
+      "sitelinks": 7,
+      "pageviews": 6624
     },
     {
       "wikidata_id": "Q19974092",
@@ -6786,9 +6734,9 @@
       "opening_hours": "Mo-Fr 09:00-17:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 33,
+      "popularity": 35,
       "sitelinks": 6,
-      "pageviews": 642
+      "pageviews": 591
     },
     {
       "wikidata_id": "Q20127595",
@@ -6812,9 +6760,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 24,
+      "popularity": 29,
       "sitelinks": 4,
-      "pageviews": 278
+      "pageviews": 356
     },
     {
       "wikidata_id": "Q20508580",
@@ -6864,9 +6812,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
+      "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 2062
+      "pageviews": 1929
     },
     {
       "wikidata_id": "Q21619431",
@@ -6916,9 +6864,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 66,
+      "popularity": 68,
       "sitelinks": 4,
-      "pageviews": 12993
+      "pageviews": 12976
     },
     {
       "wikidata_id": "Q23013099",
@@ -7098,9 +7046,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 28,
+      "popularity": 29,
       "sitelinks": 4,
-      "pageviews": 419
+      "pageviews": 356
     },
     {
       "wikidata_id": "Q24020377",
@@ -7124,9 +7072,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 24,
+      "popularity": 26,
       "sitelinks": 4,
-      "pageviews": 283
+      "pageviews": 260
     },
     {
       "wikidata_id": "Q24276476",
@@ -7150,9 +7098,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 47,
       "sitelinks": 3,
-      "pageviews": 1909
+      "pageviews": 1789
     },
     {
       "wikidata_id": "Q27476493",
@@ -7176,9 +7124,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 43,
       "sitelinks": 6,
-      "pageviews": 1250
+      "pageviews": 1215
     },
     {
       "wikidata_id": "Q28149770",
@@ -7202,9 +7150,9 @@
       "opening_hours": "Mo-Su 11:00-19:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 4,
-      "pageviews": 1539
+      "pageviews": 1284
     },
     {
       "wikidata_id": "Q28151371",
@@ -7230,7 +7178,7 @@
       "avg_visit_minutes": 90,
       "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 839
+      "pageviews": 680
     },
     {
       "wikidata_id": "Q29019861",
@@ -7254,9 +7202,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 43,
       "sitelinks": 3,
-      "pageviews": 1344
+      "pageviews": 1248
     },
     {
       "wikidata_id": "Q29020145",
@@ -7280,9 +7228,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 3,
-      "pageviews": 900
+      "pageviews": 853
     },
     {
       "wikidata_id": "Q29570007",
@@ -7332,9 +7280,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 22,
+      "popularity": 24,
       "sitelinks": 3,
-      "pageviews": 235
+      "pageviews": 205
     },
     {
       "wikidata_id": "Q29629725",
@@ -7358,9 +7306,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 1113
+      "pageviews": 1077
     },
     {
       "wikidata_id": "Q29652601",
@@ -7436,9 +7384,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 39,
       "sitelinks": 4,
-      "pageviews": 908
+      "pageviews": 837
     },
     {
       "wikidata_id": "Q42414296",
@@ -7464,7 +7412,7 @@
       "avg_visit_minutes": 20,
       "popularity": 35,
       "sitelinks": 3,
-      "pageviews": 756
+      "pageviews": 622
     },
     {
       "wikidata_id": "Q42414319",
@@ -7488,9 +7436,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 40,
       "sitelinks": 4,
-      "pageviews": 930
+      "pageviews": 945
     },
     {
       "wikidata_id": "Q42431847",
@@ -7514,9 +7462,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 33,
+      "popularity": 35,
       "sitelinks": 3,
-      "pageviews": 658
+      "pageviews": 599
     },
     {
       "wikidata_id": "Q42431995",
@@ -7549,7 +7497,7 @@
       "osm_id": "way/1011036070",
       "name_en": "Kanal",
       "name_pt": null,
-      "description_en": "contemporary art museum in Brussels, Belgium",
+      "description_en": "museum of modern and contemporary art in Brussels, Belgium",
       "description_pt": "Museu em Bruxelas, Bélgica",
       "category": "museum",
       "lat": 50.8585278,
@@ -7563,12 +7511,12 @@
       "website": "https://kanal.brussels/",
       "wikipedia_en": "Kanal (museum)",
       "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
+      "opening_hours": "We-Su 08:00-24:00; Dec 25 off; Jan 1 off",
+      "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 30,
+      "popularity": 54,
       "sitelinks": 5,
-      "pageviews": 485
+      "pageviews": 3582
     },
     {
       "wikidata_id": "Q55123016",
@@ -7592,9 +7540,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 32,
+      "popularity": 35,
       "sitelinks": 5,
-      "pageviews": 624
+      "pageviews": 600
     },
     {
       "wikidata_id": "Q55616349",
@@ -7618,9 +7566,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 42,
       "sitelinks": 5,
-      "pageviews": 1318
+      "pageviews": 1172
+    },
+    {
+      "wikidata_id": "Q56214383",
+      "osm_id": "way/48800407",
+      "name_en": "Japanese Tower",
+      "name_pt": null,
+      "description_en": "pagoda in Brussels, Belgium",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 50.8929278,
+      "lng": 4.3615889,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/La_tour_japonaise_%C3%A0_Laeken.jpg/960px-La_tour_japonaise_%C3%A0_Laeken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Moyaertsd",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:La_tour_japonaise_%C3%A0_Laeken.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Japanese Tower, Brussels",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 50,
+      "sitelinks": 3,
+      "pageviews": 2484
     },
     {
       "wikidata_id": "Q60851528",
@@ -7632,11 +7606,11 @@
       "category": "monument",
       "lat": 50.816127,
       "lng": 4.371994,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Wikibruz23.jpg/960px-Wikibruz23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/N%C3%A8gres_marrons_surpris_par_des_chiens%2C_Louis_Samain.jpg/960px-N%C3%A8gres_marrons_surpris_par_des_chiens%2C_Louis_Samain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "Karmakolle",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wikibruz23.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:N%C3%A8gres_marrons_surpris_par_des_chiens,_Louis_Samain.jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
@@ -7670,9 +7644,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 55,
+      "popularity": 56,
       "sitelinks": 5,
-      "pageviews": 4684
+      "pageviews": 4322
     },
     {
       "wikidata_id": "Q93941138",
@@ -7696,9 +7670,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 11,
+      "popularity": 22,
       "sitelinks": 4,
-      "pageviews": 88
+      "pageviews": 185
     },
     {
       "wikidata_id": "Q96998633",
@@ -7748,9 +7722,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 26,
+      "popularity": 31,
       "sitelinks": 4,
-      "pageviews": 359
+      "pageviews": 392
+    },
+    {
+      "wikidata_id": "Q109937087",
+      "osm_id": "way/13854193",
+      "name_en": "Halle Gate",
+      "name_pt": null,
+      "description_en": "city gate in Brussels, Belgium",
+      "description_pt": null,
+      "category": "castle",
+      "lat": 50.83302,
+      "lng": 4.3449,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Halle_Gate.JPG/960px-Halle_Gate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Luu",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Halle_Gate.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Halle Gate",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 59,
+      "sitelinks": 12,
+      "pageviews": 5715
     },
     {
       "wikidata_id": "Q111632704",
@@ -7774,9 +7774,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 55,
+      "popularity": 56,
       "sitelinks": 5,
-      "pageviews": 4656
+      "pageviews": 4230
     },
     {
       "wikidata_id": "Q126810860",
@@ -7800,9 +7800,9 @@
       "opening_hours": "Tu off, PH Mo,We,Th,Fr 14:00-17:30, PH Sa 13:00-17:30, PH Su 10:00-17:30, Mo,We,Th,Fr 14:00-17:30, Sa 13:00-17:30, Su 10:00-17:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 52,
       "sitelinks": 6,
-      "pageviews": 3440
+      "pageviews": 2842
     }
   ]
 }

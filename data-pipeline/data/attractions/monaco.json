@@ -1,7 +1,7 @@
 {
   "city": "monaco",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 15,
+      "popularity": 14,
       "sitelinks": 5,
-      "pageviews": 570
+      "pageviews": 490
     },
     {
       "wikidata_id": "Q584191",
@@ -52,9 +52,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 11,
-      "pageviews": 3881
+      "pageviews": 3719
     },
     {
       "wikidata_id": "Q623013",
@@ -80,7 +80,7 @@
       "avg_visit_minutes": 30,
       "popularity": 46,
       "sitelinks": 9,
-      "pageviews": 3735
+      "pageviews": 3248
     },
     {
       "wikidata_id": "Q667450",
@@ -105,8 +105,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 85,
-      "sitelinks": 26,
-      "pageviews": 36356
+      "sitelinks": 27,
+      "pageviews": 35029
     },
     {
       "wikidata_id": "Q851527",
@@ -132,7 +132,33 @@
       "avg_visit_minutes": 90,
       "popularity": 70,
       "sitelinks": 33,
-      "pageviews": 15256
+      "pageviews": 14010
+    },
+    {
+      "wikidata_id": "Q1069352",
+      "osm_id": "way/335496412",
+      "name_en": "Chemin des Révoires",
+      "name_pt": "Chemin des Révoires",
+      "description_en": "mountain",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 43.7327778,
+      "lng": 7.4125,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/MonacoLibreDeDroits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": null,
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:MonacoLibreDeDroits.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Chemin des Révoires",
+      "wikipedia_pt": "Chemin des Révoires",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 48,
+      "sitelinks": 16,
+      "pageviews": 3866
     },
     {
       "wikidata_id": "Q1164788",
@@ -158,7 +184,7 @@
       "avg_visit_minutes": 75,
       "popularity": 100,
       "sitelinks": 32,
-      "pageviews": 90281
+      "pageviews": 87143
     },
     {
       "wikidata_id": "Q1384208",
@@ -184,7 +210,7 @@
       "avg_visit_minutes": 45,
       "popularity": 49,
       "sitelinks": 12,
-      "pageviews": 4373
+      "pageviews": 3989
     },
     {
       "wikidata_id": "Q1577048",
@@ -208,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 70,
+      "popularity": 71,
       "sitelinks": 20,
-      "pageviews": 15413
+      "pageviews": 14665
     },
     {
       "wikidata_id": "Q1955711",
@@ -234,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 11,
+      "popularity": 12,
       "sitelinks": 7,
-      "pageviews": 456
+      "pageviews": 436
     },
     {
       "wikidata_id": "Q2264191",
@@ -262,7 +288,7 @@
       "avg_visit_minutes": 90,
       "popularity": 38,
       "sitelinks": 5,
-      "pageviews": 2216
+      "pageviews": 2109
     },
     {
       "wikidata_id": "Q3329551",
@@ -286,9 +312,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 20,
+      "popularity": 21,
       "sitelinks": 5,
-      "pageviews": 782
+      "pageviews": 740
     },
     {
       "wikidata_id": "Q3330282",
@@ -314,7 +340,7 @@
       "avg_visit_minutes": 90,
       "popularity": 29,
       "sitelinks": 8,
-      "pageviews": 1291
+      "pageviews": 1184
     },
     {
       "wikidata_id": "Q3345073",
@@ -338,9 +364,9 @@
       "opening_hours": "10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 5,
-      "pageviews": 1616
+      "pageviews": 1562
     },
     {
       "wikidata_id": "Q3582883",
@@ -416,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 36,
+      "popularity": 37,
       "sitelinks": 4,
-      "pageviews": 2050
+      "pageviews": 1961
     },
     {
       "wikidata_id": "Q15229360",
@@ -442,9 +468,9 @@
       "opening_hours": "Apr 1-Oct 31 09:00-18:45; Nov 1-Mar 31 09:00-17:45",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 46,
+      "popularity": 45,
       "sitelinks": 11,
-      "pageviews": 3549
+      "pageviews": 3196
     },
     {
       "wikidata_id": "Q15268638",
@@ -468,9 +494,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 22,
+      "popularity": 23,
       "sitelinks": 4,
-      "pageviews": 878
+      "pageviews": 839
     },
     {
       "wikidata_id": "Q15965680",
@@ -494,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 85,
+      "popularity": 86,
       "sitelinks": 8,
-      "pageviews": 36182
+      "pageviews": 36312
     },
     {
       "wikidata_id": "Q16010845",
@@ -520,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 41,
       "sitelinks": 10,
-      "pageviews": 2860
+      "pageviews": 2503
     },
     {
       "wikidata_id": "Q16900477",
@@ -543,12 +569,12 @@
       "website": null,
       "wikipedia_en": "St Martin Gardens",
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "Apr 01-Oct 31 09:00-18:45; Nov 01-Mar 31 09:00-17:45",
       "fee": null,
       "avg_visit_minutes": 45,
       "popularity": 33,
       "sitelinks": 5,
-      "pageviews": 1636
+      "pageviews": 1524
     },
     {
       "wikidata_id": "Q16904614",
@@ -572,9 +598,9 @@
       "opening_hours": "Mar 01-May 31: 10:00-12:00,14:00-18:00; Jun 01-Sep 30: 09:00-12:00,14:00-19:00; Oct 01-Feb 28: 10:00-12:00,14:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 32,
+      "popularity": 33,
       "sitelinks": 3,
-      "pageviews": 1590
+      "pageviews": 1510
     },
     {
       "wikidata_id": "Q19600700",
@@ -598,9 +624,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 25,
+      "popularity": 28,
       "sitelinks": 5,
-      "pageviews": 1064
+      "pageviews": 1142
     },
     {
       "wikidata_id": "Q28223644",
@@ -626,7 +652,7 @@
       "avg_visit_minutes": 30,
       "popularity": 5,
       "sitelinks": 2,
-      "pageviews": 317
+      "pageviews": 279
     },
     {
       "wikidata_id": "Q48756324",
@@ -650,9 +676,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 1475
+      "pageviews": 1420
     },
     {
       "wikidata_id": "Q130216760",
@@ -676,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
-      "sitelinks": 2,
-      "pageviews": 3132
+      "popularity": 45,
+      "sitelinks": 3,
+      "pageviews": 3049
     },
     {
       "wikidata_id": "Q130216763",
@@ -702,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 18,
+      "popularity": 19,
       "sitelinks": 1,
-      "pageviews": 679
+      "pageviews": 644
     },
     {
       "wikidata_id": "Q130268665",
@@ -730,7 +756,7 @@
       "avg_visit_minutes": 20,
       "popularity": 19,
       "sitelinks": 1,
-      "pageviews": 728
+      "pageviews": 647
     }
   ]
 }

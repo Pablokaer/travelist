@@ -1,7 +1,7 @@
 {
   "city": "ipojuca",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 21,
-      "pageviews": 74054
+      "pageviews": 67988
     },
     {
       "wikidata_id": "Q9871759",
@@ -52,9 +52,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 17,
+      "popularity": 16,
       "sitelinks": 1,
-      "pageviews": 417
+      "pageviews": 361
     },
     {
       "wikidata_id": "Q10283981",
@@ -80,7 +80,7 @@
       "avg_visit_minutes": 90,
       "popularity": 5,
       "sitelinks": 1,
-      "pageviews": 195
+      "pageviews": 182
     },
     {
       "wikidata_id": "Q10284128",
@@ -106,7 +106,7 @@
       "avg_visit_minutes": 90,
       "popularity": 32,
       "sitelinks": 1,
-      "pageviews": 1054
+      "pageviews": 997
     },
     {
       "wikidata_id": "Q10324898",
@@ -130,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 46,
       "sitelinks": 3,
-      "pageviews": 2738
+      "pageviews": 2363
     },
     {
       "wikidata_id": "Q10353113",
@@ -156,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 57,
       "sitelinks": 3,
-      "pageviews": 5446
+      "pageviews": 4697
     },
     {
       "wikidata_id": "Q10358395",
@@ -182,9 +182,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 13,
+      "popularity": 12,
       "sitelinks": 1,
-      "pageviews": 320
+      "pageviews": 277
     },
     {
       "wikidata_id": "Q10358423",
@@ -210,7 +210,7 @@
       "avg_visit_minutes": 90,
       "popularity": 14,
       "sitelinks": 1,
-      "pageviews": 353
+      "pageviews": 320
     },
     {
       "wikidata_id": "Q97275018",
@@ -234,9 +234,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 16,
+      "popularity": 14,
       "sitelinks": 1,
-      "pageviews": 383
+      "pageviews": 315
     }
   ]
 }

@@ -1,9 +1,61 @@
 {
   "city": "hamburg",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
+    {
+      "wikidata_id": "Q1551",
+      "osm_id": "relation/110485",
+      "name_en": "Hamburg-Altstadt",
+      "name_pt": null,
+      "description_en": "borough of Hamburg in the district of Hamburg-Mitte",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 53.55,
+      "lng": 10.0,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Nikolaifleet%2C_Hamburg.jpg/960px-Nikolaifleet%2C_Hamburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Oxfordian Kissuth",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Nikolaifleet,_Hamburg.jpg",
+      "is_unesco": false,
+      "website": "https://www.hamburg.de/hamburg-altstadt/",
+      "wikipedia_en": "Altstadt, Hamburg",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 66,
+      "sitelinks": 16,
+      "pageviews": 3240
+    },
+    {
+      "wikidata_id": "Q1591",
+      "osm_id": "relation/77384",
+      "name_en": "Altona-Altstadt",
+      "name_pt": null,
+      "description_en": "one of 14 quarters in the district of Altona, Hamburg, Germany",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 53.5488889,
+      "lng": 9.9477778,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Hamburg.Altona.Stadtlagerhaus.wmt.jpg/960px-Hamburg.Altona.Stadtlagerhaus.wmt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Wmeinhart",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hamburg.Altona.Stadtlagerhaus.wmt.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Altona-Altstadt",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 52,
+      "sitelinks": 14,
+      "pageviews": 1008
+    },
     {
       "wikidata_id": "Q2472",
       "osm_id": "way/23734712",
@@ -26,9 +78,9 @@
       "opening_hours": "24/7",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 67,
+      "popularity": 66,
       "sitelinks": 12,
-      "pageviews": 3740
+      "pageviews": 3108
     },
     {
       "wikidata_id": "Q3987",
@@ -52,9 +104,9 @@
       "opening_hours": "Mo-Th 10:00-15:15; Fr-Su 10:00-13:15",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 84,
+      "popularity": 85,
       "sitelinks": 24,
-      "pageviews": 15230
+      "pageviews": 14384
     },
     {
       "wikidata_id": "Q51912",
@@ -78,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 86,
+      "popularity": 94,
       "sitelinks": 12,
-      "pageviews": 17254
+      "pageviews": 30720
     },
     {
       "wikidata_id": "Q51916",
@@ -106,7 +158,7 @@
       "avg_visit_minutes": 30,
       "popularity": 39,
       "sitelinks": 5,
-      "pageviews": 395
+      "pageviews": 340
     },
     {
       "wikidata_id": "Q51920",
@@ -132,7 +184,7 @@
       "avg_visit_minutes": 30,
       "popularity": 29,
       "sitelinks": 3,
-      "pageviews": 173
+      "pageviews": 154
     },
     {
       "wikidata_id": "Q114042",
@@ -182,9 +234,9 @@
       "opening_hours": "Mo,We-Fr 10:00-17:00; Sa,Su 10:00-18:00; Tu off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 9,
-      "pageviews": 682
+      "pageviews": 680
     },
     {
       "wikidata_id": "Q169542",
@@ -210,7 +262,7 @@
       "avg_visit_minutes": 90,
       "popularity": 86,
       "sitelinks": 34,
-      "pageviews": 17728
+      "pageviews": 16224
     },
     {
       "wikidata_id": "Q175551",
@@ -260,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 42,
       "sitelinks": 4,
-      "pageviews": 452
+      "pageviews": 432
     },
     {
       "wikidata_id": "Q218602",
@@ -312,9 +364,35 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 31,
+      "popularity": 32,
       "sitelinks": 5,
-      "pageviews": 208
+      "pageviews": 187
+    },
+    {
+      "wikidata_id": "Q248992",
+      "osm_id": "relation/32215",
+      "name_en": "Öjendorfer See",
+      "name_pt": null,
+      "description_en": "lake in Billstedt, Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.5583333,
+      "lng": 10.1388889,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Oejendorfer_See_01.jpg/960px-Oejendorfer_See_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Wikiman7002",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Oejendorfer_See_01.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Öjendorfer See",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 38,
+      "sitelinks": 8,
+      "pageviews": 308
     },
     {
       "wikidata_id": "Q264222",
@@ -338,9 +416,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 42,
       "sitelinks": 5,
-      "pageviews": 589
+      "pageviews": 439
     },
     {
       "wikidata_id": "Q317892",
@@ -364,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 39,
+      "popularity": 40,
       "sitelinks": 6,
-      "pageviews": 406
+      "pageviews": 374
     },
     {
       "wikidata_id": "Q438118",
@@ -392,7 +470,7 @@
       "avg_visit_minutes": 20,
       "popularity": 31,
       "sitelinks": 3,
-      "pageviews": 209
+      "pageviews": 173
     },
     {
       "wikidata_id": "Q444036",
@@ -444,7 +522,7 @@
       "avg_visit_minutes": 45,
       "popularity": 49,
       "sitelinks": 4,
-      "pageviews": 928
+      "pageviews": 787
     },
     {
       "wikidata_id": "Q444049",
@@ -470,7 +548,7 @@
       "avg_visit_minutes": 30,
       "popularity": 36,
       "sitelinks": 3,
-      "pageviews": 313
+      "pageviews": 269
     },
     {
       "wikidata_id": "Q450777",
@@ -494,9 +572,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 65,
+      "popularity": 66,
       "sitelinks": 10,
-      "pageviews": 3244
+      "pageviews": 3065
     },
     {
       "wikidata_id": "Q456499",
@@ -522,7 +600,7 @@
       "avg_visit_minutes": 30,
       "popularity": 69,
       "sitelinks": 12,
-      "pageviews": 4429
+      "pageviews": 4100
     },
     {
       "wikidata_id": "Q457196",
@@ -546,9 +624,9 @@
       "opening_hours": "Tu-Th 10:00-17:00; Fr-Sa 10:00-17:45; Su, PH 11:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 69,
+      "popularity": 70,
       "sitelinks": 9,
-      "pageviews": 4418
+      "pageviews": 4238
     },
     {
       "wikidata_id": "Q475236",
@@ -568,13 +646,13 @@
       "is_unesco": false,
       "website": "http://www.eroticartmuseum.de/",
       "wikipedia_en": "Erotic Art Museum (Hamburg)",
-      "wikipedia_pt": null,
+      "wikipedia_pt": "Museu de Arte Erótica de Hamburgo",
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 64,
-      "sitelinks": 5,
-      "pageviews": 2918
+      "popularity": 65,
+      "sitelinks": 6,
+      "pageviews": 2959
     },
     {
       "wikidata_id": "Q479965",
@@ -600,7 +678,7 @@
       "avg_visit_minutes": 90,
       "popularity": 74,
       "sitelinks": 10,
-      "pageviews": 6753
+      "pageviews": 6290
     },
     {
       "wikidata_id": "Q494440",
@@ -624,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 70,
+      "popularity": 69,
       "sitelinks": 18,
-      "pageviews": 4764
+      "pageviews": 4095
     },
     {
       "wikidata_id": "Q502326",
@@ -651,8 +729,8 @@
       "fee": "yes",
       "avg_visit_minutes": 45,
       "popularity": 81,
-      "sitelinks": 26,
-      "pageviews": 11718
+      "sitelinks": 27,
+      "pageviews": 11160
     },
     {
       "wikidata_id": "Q520613",
@@ -676,9 +754,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 64,
+      "popularity": 65,
       "sitelinks": 12,
-      "pageviews": 3050
+      "pageviews": 2958
     },
     {
       "wikidata_id": "Q535443",
@@ -704,7 +782,7 @@
       "avg_visit_minutes": 30,
       "popularity": 66,
       "sitelinks": 18,
-      "pageviews": 3413
+      "pageviews": 3167
     },
     {
       "wikidata_id": "Q540460",
@@ -728,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 72,
+      "popularity": 73,
       "sitelinks": 14,
-      "pageviews": 5534
+      "pageviews": 5399
     },
     {
       "wikidata_id": "Q558551",
@@ -755,8 +833,8 @@
       "fee": null,
       "avg_visit_minutes": 30,
       "popularity": 65,
-      "sitelinks": 15,
-      "pageviews": 3239
+      "sitelinks": 14,
+      "pageviews": 2877
     },
     {
       "wikidata_id": "Q562211",
@@ -780,9 +858,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 81,
+      "popularity": 82,
       "sitelinks": 17,
-      "pageviews": 12121
+      "pageviews": 11423
     },
     {
       "wikidata_id": "Q573491",
@@ -808,7 +886,7 @@
       "avg_visit_minutes": 30,
       "popularity": 62,
       "sitelinks": 16,
-      "pageviews": 2494
+      "pageviews": 2250
     },
     {
       "wikidata_id": "Q613250",
@@ -832,9 +910,9 @@
       "opening_hours": "Jan-Feb Mo-Su 09:00-16:00; Mar 01-Mar 25 Mo-Su 09:00-17:00; Mar 26-Apr 30 Mo-Su 09:00-19:00; May-Aug Mo-Su 09:00-20:00; Sep Mo-Su 09:00-19:00; Oct 01-Oct 28 Mo-Su 09:00-18:00; Oct 29-Dec 30 Mo-Su 09:00-16:00; Dec 24,Dec 31 off; off \"bei Glätte\"",
       "fee": "no",
       "avg_visit_minutes": 45,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 5,
-      "pageviews": 795
+      "pageviews": 726
     },
     {
       "wikidata_id": "Q616790",
@@ -860,7 +938,7 @@
       "avg_visit_minutes": 30,
       "popularity": 69,
       "sitelinks": 19,
-      "pageviews": 4388
+      "pageviews": 4078
     },
     {
       "wikidata_id": "Q636943",
@@ -884,9 +962,9 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 52,
       "sitelinks": 7,
-      "pageviews": 1079
+      "pageviews": 980
     },
     {
       "wikidata_id": "Q648375",
@@ -912,7 +990,7 @@
       "avg_visit_minutes": 20,
       "popularity": 76,
       "sitelinks": 11,
-      "pageviews": 7683
+      "pageviews": 7023
     },
     {
       "wikidata_id": "Q665171",
@@ -936,9 +1014,9 @@
       "opening_hours": "off \"Sanierung bis Ende 2028\"",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 53,
       "sitelinks": 17,
-      "pageviews": 1299
+      "pageviews": 1070
     },
     {
       "wikidata_id": "Q668264",
@@ -964,7 +1042,7 @@
       "avg_visit_minutes": 20,
       "popularity": 72,
       "sitelinks": 21,
-      "pageviews": 5688
+      "pageviews": 5226
     },
     {
       "wikidata_id": "Q673223",
@@ -990,7 +1068,7 @@
       "avg_visit_minutes": 30,
       "popularity": 100,
       "sitelinks": 41,
-      "pageviews": 54703
+      "pageviews": 51179
     },
     {
       "wikidata_id": "Q674472",
@@ -1016,7 +1094,7 @@
       "avg_visit_minutes": 30,
       "popularity": 88,
       "sitelinks": 27,
-      "pageviews": 21245
+      "pageviews": 19838
     },
     {
       "wikidata_id": "Q684896",
@@ -1068,7 +1146,7 @@
       "avg_visit_minutes": 30,
       "popularity": 73,
       "sitelinks": 16,
-      "pageviews": 6210
+      "pageviews": 5633
     },
     {
       "wikidata_id": "Q685524",
@@ -1094,7 +1172,7 @@
       "avg_visit_minutes": 90,
       "popularity": 97,
       "sitelinks": 30,
-      "pageviews": 42325
+      "pageviews": 39378
     },
     {
       "wikidata_id": "Q705453",
@@ -1118,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 76,
+      "popularity": 75,
       "sitelinks": 24,
-      "pageviews": 7858
+      "pageviews": 6813
     },
     {
       "wikidata_id": "Q759617",
@@ -1172,7 +1250,7 @@
       "avg_visit_minutes": 30,
       "popularity": 39,
       "sitelinks": 4,
-      "pageviews": 404
+      "pageviews": 329
     },
     {
       "wikidata_id": "Q805262",
@@ -1196,9 +1274,9 @@
       "opening_hours": "Mar-Oct 10:00-18:00; Jan-Feb,Nov-Dec 10:00-16:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 58,
+      "popularity": 59,
       "sitelinks": 6,
-      "pageviews": 1890
+      "pageviews": 1698
     },
     {
       "wikidata_id": "Q813228",
@@ -1222,9 +1300,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 69,
+      "popularity": 70,
       "sitelinks": 10,
-      "pageviews": 4624
+      "pageviews": 4456
+    },
+    {
+      "wikidata_id": "Q821069",
+      "osm_id": null,
+      "name_en": "Grimm",
+      "name_pt": null,
+      "description_en": "former island of Hamburg",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.54667,
+      "lng": 9.99594,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Grimm (Hamburg)",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 41,
+      "sitelinks": 3,
+      "pageviews": 420
     },
     {
       "wikidata_id": "Q822397",
@@ -1250,7 +1354,7 @@
       "avg_visit_minutes": 45,
       "popularity": 56,
       "sitelinks": 5,
-      "pageviews": 1538
+      "pageviews": 1416
     },
     {
       "wikidata_id": "Q835524",
@@ -1274,9 +1378,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 9,
+      "popularity": 7,
       "sitelinks": 7,
-      "pageviews": 36
+      "pageviews": 24
     },
     {
       "wikidata_id": "Q866205",
@@ -1300,9 +1404,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 3,
-      "pageviews": 570
+      "pageviews": 536
     },
     {
       "wikidata_id": "Q871581",
@@ -1328,7 +1432,7 @@
       "avg_visit_minutes": 90,
       "popularity": 48,
       "sitelinks": 7,
-      "pageviews": 843
+      "pageviews": 744
     },
     {
       "wikidata_id": "Q873570",
@@ -1404,9 +1508,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 34,
+      "popularity": 37,
       "sitelinks": 4,
-      "pageviews": 276
+      "pageviews": 299
     },
     {
       "wikidata_id": "Q877252",
@@ -1430,9 +1534,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 59,
+      "popularity": 58,
       "sitelinks": 5,
-      "pageviews": 1953
+      "pageviews": 1688
+    },
+    {
+      "wikidata_id": "Q877482",
+      "osm_id": "node/833475875",
+      "name_en": "Hasselbrack",
+      "name_pt": null,
+      "description_en": "mountain",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.43025,
+      "lng": 9.8638333,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hasselbrack-Stein_DSCN0857_small.JPG/960px-Hasselbrack-Stein_DSCN0857_small.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "TraceyR",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hasselbrack-Stein_DSCN0857_small.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Hasselbrack",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 51,
+      "sitelinks": 8,
+      "pageviews": 891
     },
     {
       "wikidata_id": "Q877566",
@@ -1456,9 +1586,9 @@
       "opening_hours": "Fr-We 11:00-19:00; Th 11:00-21:00",
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 53,
+      "popularity": 54,
       "sitelinks": 8,
-      "pageviews": 1271
+      "pageviews": 1139
     },
     {
       "wikidata_id": "Q879271",
@@ -1484,7 +1614,7 @@
       "avg_visit_minutes": 30,
       "popularity": 42,
       "sitelinks": 7,
-      "pageviews": 496
+      "pageviews": 422
     },
     {
       "wikidata_id": "Q880649",
@@ -1508,9 +1638,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 62,
+      "popularity": 60,
       "sitelinks": 7,
-      "pageviews": 2627
+      "pageviews": 1988
     },
     {
       "wikidata_id": "Q881121",
@@ -1534,9 +1664,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 72,
+      "popularity": 71,
       "sitelinks": 10,
-      "pageviews": 5713
+      "pageviews": 4724
+    },
+    {
+      "wikidata_id": "Q881814",
+      "osm_id": null,
+      "name_en": "Harburg Hills",
+      "name_pt": null,
+      "description_en": "mountain range",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.3964,
+      "lng": 9.86556,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fischbeker_Trockental_jm_P9010422.JPG/960px-Fischbeker_Trockental_jm_P9010422.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Joachim Müllerchern",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Fischbeker_Trockental_jm_P9010422.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Harburg Hills",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 47,
+      "sitelinks": 6,
+      "pageviews": 686
     },
     {
       "wikidata_id": "Q882600",
@@ -1562,7 +1718,7 @@
       "avg_visit_minutes": 90,
       "popularity": 64,
       "sitelinks": 6,
-      "pageviews": 2986
+      "pageviews": 2624
     },
     {
       "wikidata_id": "Q882620",
@@ -1586,9 +1742,35 @@
       "opening_hours": "Mo-Sa 09:00-20:00; Su 11:00-20:00",
       "fee": "9€",
       "avg_visit_minutes": 90,
-      "popularity": 76,
+      "popularity": 79,
       "sitelinks": 10,
-      "pageviews": 7724
+      "pageviews": 9215
+    },
+    {
+      "wikidata_id": "Q882640",
+      "osm_id": "node/1672089519",
+      "name_en": "Kiekeberg",
+      "name_pt": null,
+      "description_en": "mountain",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.4361,
+      "lng": 9.89796,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/RK_1709_1110128_Kiekeberg.jpg/960px-RK_1709_1110128_Kiekeberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Reinhard Kraasch",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:RK_1709_1110128_Kiekeberg.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Kiekeberg",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 36,
+      "sitelinks": 6,
+      "pageviews": 265
     },
     {
       "wikidata_id": "Q884363",
@@ -1614,7 +1796,7 @@
       "avg_visit_minutes": 30,
       "popularity": 39,
       "sitelinks": 5,
-      "pageviews": 410
+      "pageviews": 356
     },
     {
       "wikidata_id": "Q884982",
@@ -1638,9 +1820,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 47,
       "sitelinks": 13,
-      "pageviews": 708
+      "pageviews": 643
+    },
+    {
+      "wikidata_id": "Q888737",
+      "osm_id": null,
+      "name_en": "Boberger See",
+      "name_pt": null,
+      "description_en": "lake in Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.514644,
+      "lng": 10.135961,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Boberger_See_Badestelle.jpg/960px-Boberger_See_Badestelle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Hammonia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Boberger_See_Badestelle.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q896052",
@@ -1661,12 +1869,12 @@
       "website": "https://www.mkg-hamburg.de/",
       "wikipedia_en": "Museum für Kunst und Gewerbe Hamburg",
       "wikipedia_pt": null,
-      "opening_hours": "Tu,We,Fr-Su 10:00-18:00; Mo off; Th 10:00-21:00",
+      "opening_hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-21:00; Mo off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 62,
+      "popularity": 63,
       "sitelinks": 16,
-      "pageviews": 2637
+      "pageviews": 2372
     },
     {
       "wikidata_id": "Q896171",
@@ -1690,9 +1898,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 7,
-      "pageviews": 904
+      "pageviews": 814
     },
     {
       "wikidata_id": "Q896922",
@@ -1718,7 +1926,33 @@
       "avg_visit_minutes": 20,
       "popularity": 81,
       "sitelinks": 4,
-      "pageviews": 12035
+      "pageviews": 10367
+    },
+    {
+      "wikidata_id": "Q897573",
+      "osm_id": "relation/2515655",
+      "name_en": "Bramfelder See",
+      "name_pt": null,
+      "description_en": "lake in Hamburg",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.6193939,
+      "lng": 10.0670814,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Bramfelder-see-panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Nuckelhamster at de.wikipedia",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Bramfelder-see-panorama.jpg",
+      "is_unesco": false,
+      "website": "http://www.hamburg.de/sehenswuerdigkeiten/4626398/bramfelder-see/",
+      "wikipedia_en": "Bramfelder See",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 35,
+      "sitelinks": 6,
+      "pageviews": 241
     },
     {
       "wikidata_id": "Q937608",
@@ -1744,7 +1978,33 @@
       "avg_visit_minutes": 90,
       "popularity": 67,
       "sitelinks": 11,
-      "pageviews": 3787
+      "pageviews": 3290
+    },
+    {
+      "wikidata_id": "Q944351",
+      "osm_id": "way/163703598",
+      "name_en": "Flottbektal",
+      "name_pt": "Flottbektal",
+      "description_en": "nature reserve in Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.5494,
+      "lng": 9.86917,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Flottbektal_%282%29.jpg/960px-Flottbektal_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "flamenc",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Flottbektal_(2).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q961913",
@@ -1770,7 +2030,7 @@
       "avg_visit_minutes": 20,
       "popularity": 62,
       "sitelinks": 10,
-      "pageviews": 2504
+      "pageviews": 2257
     },
     {
       "wikidata_id": "Q1036600",
@@ -1794,9 +2054,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 30,
+      "popularity": 33,
       "sitelinks": 3,
-      "pageviews": 195
+      "pageviews": 215
     },
     {
       "wikidata_id": "Q1054368",
@@ -1822,7 +2082,7 @@
       "avg_visit_minutes": 20,
       "popularity": 51,
       "sitelinks": 11,
-      "pageviews": 1060
+      "pageviews": 880
     },
     {
       "wikidata_id": "Q1098472",
@@ -1874,7 +2134,7 @@
       "avg_visit_minutes": 90,
       "popularity": 48,
       "sitelinks": 4,
-      "pageviews": 811
+      "pageviews": 712
     },
     {
       "wikidata_id": "Q1183156",
@@ -1900,7 +2160,7 @@
       "avg_visit_minutes": 90,
       "popularity": 58,
       "sitelinks": 10,
-      "pageviews": 1831
+      "pageviews": 1636
     },
     {
       "wikidata_id": "Q1187879",
@@ -1924,9 +2184,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 38,
       "sitelinks": 3,
-      "pageviews": 354
+      "pageviews": 313
     },
     {
       "wikidata_id": "Q1206138",
@@ -2028,9 +2288,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 3,
-      "pageviews": 654
+      "pageviews": 589
     },
     {
       "wikidata_id": "Q1275609",
@@ -2056,7 +2316,7 @@
       "avg_visit_minutes": 30,
       "popularity": 33,
       "sitelinks": 3,
-      "pageviews": 250
+      "pageviews": 201
     },
     {
       "wikidata_id": "Q1300206",
@@ -2080,9 +2340,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 68,
       "sitelinks": 8,
-      "pageviews": 3837
+      "pageviews": 3704
     },
     {
       "wikidata_id": "Q1313651",
@@ -2106,9 +2366,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 24,
+      "popularity": 23,
       "sitelinks": 2,
-      "pageviews": 121
+      "pageviews": 92
     },
     {
       "wikidata_id": "Q1377140",
@@ -2137,6 +2397,58 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q1388709",
+      "osm_id": "relation/10843",
+      "name_en": "Stadtparksee",
+      "name_pt": null,
+      "description_en": "lake in Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.5930556,
+      "lng": 10.0255556,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Stadtparksee_Hamburg_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Amodorrado",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Stadtparksee_Hamburg_2007.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q1402655",
+      "osm_id": "relation/1547774",
+      "name_en": "Rodenbeker Quellental",
+      "name_pt": "Rodenbeker Quellental",
+      "description_en": "nature reserve in Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.6838,
+      "lng": 10.1179,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Berdenbek_-_Landschop.jpg/960px-Berdenbek_-_Landschop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "flamenc",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Berdenbek_-_Landschop.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q1407572",
       "osm_id": null,
       "name_en": "Theater in der Basilika",
@@ -2158,9 +2470,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 23,
+      "popularity": 25,
       "sitelinks": 2,
-      "pageviews": 112
+      "pageviews": 106
     },
     {
       "wikidata_id": "Q1408998",
@@ -2184,9 +2496,9 @@
       "opening_hours": "Nov-Mar: off; Mo-Fr 10:00-17:00; Tu off; Sa,Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 48,
+      "popularity": 47,
       "sitelinks": 4,
-      "pageviews": 800
+      "pageviews": 684
     },
     {
       "wikidata_id": "Q1417357",
@@ -2241,6 +2553,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q1419835",
+      "osm_id": "way/995355716",
+      "name_en": "Fischbeker Heide",
+      "name_pt": "Fischbeker Heide",
+      "description_en": "nature reserve in Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.45,
+      "lng": 9.85,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Fischbeker-Heide-Baum.jpg/960px-Fischbeker-Heide-Baum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Funk soul brother",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Fischbeker-Heide-Baum.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q1422053",
       "osm_id": "way/45574500",
       "name_en": "St. Nikolai (Hamburg-Harvestehude)",
@@ -2288,9 +2626,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 24,
+      "popularity": 26,
       "sitelinks": 2,
-      "pageviews": 120
+      "pageviews": 118
     },
     {
       "wikidata_id": "Q1434349",
@@ -2371,6 +2709,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q1493581",
+      "osm_id": "node/2718041320",
+      "name_en": "Gannaberg",
+      "name_pt": null,
+      "description_en": "mountain",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.40048,
+      "lng": 9.86961,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Rosengarten_Sender.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Doris Antony , Berlin",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Rosengarten_Sender.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q1512919",
       "osm_id": "way/1185675089",
       "name_en": "Gerhart-Hauptmann-Platz",
@@ -2392,9 +2756,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 34,
       "sitelinks": 4,
-      "pageviews": 288
+      "pageviews": 236
     },
     {
       "wikidata_id": "Q1515851",
@@ -2475,6 +2839,58 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q1543317",
+      "osm_id": "relation/9075175",
+      "name_en": "Hohendeicher See",
+      "name_pt": null,
+      "description_en": "lake in Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.438173,
+      "lng": 10.110027,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/RK_1009_9980_Oortkaten_Hohendeicher_See.jpg/960px-RK_1009_9980_Oortkaten_Hohendeicher_See.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Reinhard Kraasch",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:RK_1009_9980_Oortkaten_Hohendeicher_See.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q1555231",
+      "osm_id": null,
+      "name_en": "Gurlitt-Insel",
+      "name_pt": null,
+      "description_en": "island",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.5592778,
+      "lng": 10.008,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q1555405",
       "osm_id": "way/45184883",
       "name_en": "Gustaf Adolf Church",
@@ -2496,9 +2912,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 35,
+      "popularity": 36,
       "sitelinks": 7,
-      "pageviews": 282
+      "pageviews": 266
     },
     {
       "wikidata_id": "Q1558796",
@@ -2522,9 +2938,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 59,
+      "popularity": 61,
       "sitelinks": 6,
-      "pageviews": 1969
+      "pageviews": 2069
     },
     {
       "wikidata_id": "Q1572883",
@@ -2548,9 +2964,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 3,
-      "pageviews": 928
+      "pageviews": 876
     },
     {
       "wikidata_id": "Q1573007",
@@ -2628,7 +3044,33 @@
       "avg_visit_minutes": 30,
       "popularity": 30,
       "sitelinks": 2,
-      "pageviews": 190
+      "pageviews": 165
+    },
+    {
+      "wikidata_id": "Q1612616",
+      "osm_id": "way/42222646",
+      "name_en": "Timmermoor",
+      "name_pt": null,
+      "description_en": null,
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.663243,
+      "lng": 10.140939,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Timmermoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Pedwiki",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Timmermoor.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Timmermoor",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 25,
+      "sitelinks": 3,
+      "pageviews": 108
     },
     {
       "wikidata_id": "Q1646022",
@@ -2654,7 +3096,7 @@
       "avg_visit_minutes": 30,
       "popularity": 26,
       "sitelinks": 2,
-      "pageviews": 136
+      "pageviews": 116
     },
     {
       "wikidata_id": "Q1652585",
@@ -2683,6 +3125,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q1677672",
+      "osm_id": "way/27634292",
+      "name_en": "Hainesch/Iland",
+      "name_pt": "Hainesch/Iland",
+      "description_en": "nature reserve in Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.6666667,
+      "lng": 10.1166667,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Haingraben_Tal.JPG/960px-Haingraben_Tal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Vitavia",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Haingraben_Tal.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q1686858",
       "osm_id": "way/34630699",
       "name_en": "Jenisch House",
@@ -2704,9 +3172,9 @@
       "opening_hours": "Mo, We-Su 11:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 53,
+      "popularity": 54,
       "sitelinks": 4,
-      "pageviews": 1210
+      "pageviews": 1127
     },
     {
       "wikidata_id": "Q1716682",
@@ -2782,9 +3250,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 6,
-      "pageviews": 578
+      "pageviews": 542
     },
     {
       "wikidata_id": "Q1739633",
@@ -2834,9 +3302,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 52,
+      "popularity": 53,
       "sitelinks": 5,
-      "pageviews": 1142
+      "pageviews": 1042
     },
     {
       "wikidata_id": "Q1773801",
@@ -2862,7 +3330,33 @@
       "avg_visit_minutes": 90,
       "popularity": 46,
       "sitelinks": 6,
-      "pageviews": 719
+      "pageviews": 618
+    },
+    {
+      "wikidata_id": "Q1790251",
+      "osm_id": "way/10714528",
+      "name_en": "Krupunder See",
+      "name_pt": null,
+      "description_en": "lake in Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.6239,
+      "lng": 9.87361,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Krupunder_See_north-west_2..jpg/960px-Krupunder_See_north-west_2..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Olaf Studt ( Hämbörger )",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Krupunder_See_north-west_2..jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 5,
+      "sitelinks": 5,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q1794664",
@@ -2912,9 +3406,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 3,
-      "pageviews": 538
+      "pageviews": 525
     },
     {
       "wikidata_id": "Q1877348",
@@ -2938,9 +3432,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 47,
+      "popularity": 52,
       "sitelinks": 3,
-      "pageviews": 764
+      "pageviews": 960
+    },
+    {
+      "wikidata_id": "Q1946813",
+      "osm_id": null,
+      "name_en": "Moorburger Berg",
+      "name_pt": null,
+      "description_en": "mountain in Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.4966667,
+      "lng": 9.9302778,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 4,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q1979473",
@@ -2966,7 +3486,7 @@
       "avg_visit_minutes": 90,
       "popularity": 48,
       "sitelinks": 2,
-      "pageviews": 834
+      "pageviews": 735
     },
     {
       "wikidata_id": "Q1986601",
@@ -3018,7 +3538,7 @@
       "avg_visit_minutes": 30,
       "popularity": 61,
       "sitelinks": 6,
-      "pageviews": 2391
+      "pageviews": 2009
     },
     {
       "wikidata_id": "Q2127412",
@@ -3042,9 +3562,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 30,
+      "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 199
+      "pageviews": 257
     },
     {
       "wikidata_id": "Q2246310",
@@ -3070,7 +3590,7 @@
       "avg_visit_minutes": 30,
       "popularity": 46,
       "sitelinks": 3,
-      "pageviews": 706
+      "pageviews": 631
     },
     {
       "wikidata_id": "Q2308634",
@@ -3146,9 +3666,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 71,
+      "popularity": 72,
       "sitelinks": 3,
-      "pageviews": 5120
+      "pageviews": 5193
     },
     {
       "wikidata_id": "Q2321881",
@@ -3250,9 +3770,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 5,
-      "pageviews": 510
+      "pageviews": 488
     },
     {
       "wikidata_id": "Q2401758",
@@ -3270,15 +3790,15 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:Telemannmuseum_hamburg1.JPG",
       "is_unesco": false,
-      "website": "http://www.telemann-hamburg.de/",
+      "website": "https://telemann-hamburg.de/telemann-museum/",
       "wikipedia_en": "Telemann Museum",
       "wikipedia_pt": null,
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 4,
-      "pageviews": 957
+      "pageviews": 927
     },
     {
       "wikidata_id": "Q2411082",
@@ -3304,7 +3824,7 @@
       "avg_visit_minutes": 30,
       "popularity": 47,
       "sitelinks": 5,
-      "pageviews": 748
+      "pageviews": 662
     },
     {
       "wikidata_id": "Q2415813",
@@ -3330,7 +3850,7 @@
       "avg_visit_minutes": 30,
       "popularity": 25,
       "sitelinks": 2,
-      "pageviews": 134
+      "pageviews": 108
     },
     {
       "wikidata_id": "Q2432764",
@@ -3484,9 +4004,61 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 43,
       "sitelinks": 3,
-      "pageviews": 495
+      "pageviews": 466
+    },
+    {
+      "wikidata_id": "Q3238460",
+      "osm_id": null,
+      "name_en": "Binnenalster",
+      "name_pt": "Binnenalster",
+      "description_en": "reservoir in Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.55471,
+      "lng": 9.99511,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Hamburg_Binnenalster.jpg/960px-Hamburg_Binnenalster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Magnus Manske",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Hamburg_Binnenalster.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Binnenalster",
+      "wikipedia_pt": "Binnenalster",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 77,
+      "sitelinks": 17,
+      "pageviews": 7636
+    },
+    {
+      "wikidata_id": "Q3392985",
+      "osm_id": "relation/51218",
+      "name_en": "Außenalster",
+      "name_pt": "Außenalster",
+      "description_en": "lake and reservoir in Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.565,
+      "lng": 10.01,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Aerial_image_of_Binnenalster_and_Au%C3%9Fenalster_%28view_from_the_southwest%29.jpg/960px-Aerial_image_of_Binnenalster_and_Au%C3%9Fenalster_%28view_from_the_southwest%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Carsten Steger",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Binnenalster_and_Au%C3%9Fenalster_(view_from_the_southwest).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Außenalster",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 78,
+      "sitelinks": 14,
+      "pageviews": 8562
     },
     {
       "wikidata_id": "Q3398986",
@@ -3510,9 +4082,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 34,
+      "popularity": 36,
       "sitelinks": 5,
-      "pageviews": 273
+      "pageviews": 261
     },
     {
       "wikidata_id": "Q3647646",
@@ -3536,9 +4108,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 47,
+      "popularity": 46,
       "sitelinks": 4,
-      "pageviews": 784
+      "pageviews": 623
     },
     {
       "wikidata_id": "Q6063200",
@@ -3590,7 +4162,7 @@
       "avg_visit_minutes": 90,
       "popularity": 31,
       "sitelinks": 2,
-      "pageviews": 217
+      "pageviews": 183
     },
     {
       "wikidata_id": "Q9187671",
@@ -3614,9 +4186,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 57,
+      "popularity": 55,
       "sitelinks": 6,
-      "pageviews": 1661
+      "pageviews": 1310
     },
     {
       "wikidata_id": "Q10602002",
@@ -3663,12 +4235,38 @@
       "website": "https://www.biologie.uni-hamburg.de/loki-schmidt-garten/01ueber-uns/tropengewaechshaeuser.html",
       "wikipedia_en": "Alter Botanischer Garten Hamburg",
       "wikipedia_pt": null,
-      "opening_hours": null,
+      "opening_hours": "Oct-Mar 07:00-20:00;Apr 07:00-22:00;May-Sep 07:00-23:00",
       "fee": null,
       "avg_visit_minutes": 45,
       "popularity": 50,
       "sitelinks": 3,
-      "pageviews": 973
+      "pageviews": 834
+    },
+    {
+      "wikidata_id": "Q11955183",
+      "osm_id": "way/131690664",
+      "name_en": "Wohldorfer Wald",
+      "name_pt": "Wohldorfer Wald",
+      "description_en": "nature reserve in Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.705338,
+      "lng": 10.147107,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Wohldorfer_Wald_AmmersbekSumpf1.JPG/960px-Wohldorfer_Wald_AmmersbekSumpf1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Vitavia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wohldorfer_Wald_AmmersbekSumpf1.JPG",
+      "is_unesco": false,
+      "website": "http://www.hamburg.de/wohldorfer-wald/",
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q12307568",
@@ -3721,6 +4319,32 @@
       "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q14552143",
+      "osm_id": "way/407803674",
+      "name_en": "Alter Schwede",
+      "name_pt": null,
+      "description_en": "glacial erratic in Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.544588,
+      "lng": 9.895631,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Findling.Alter_Schwede.wmt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Wolfgang Meinhart, Hamburg",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Findling.Alter_Schwede.wmt.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Der Alte Schwede",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 54,
+      "sitelinks": 5,
+      "pageviews": 1208
     },
     {
       "wikidata_id": "Q14906925",
@@ -3874,9 +4498,9 @@
       "opening_hours": "Tu-Su 11:00-17:00; Fr off; Sa off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 36,
+      "popularity": 34,
       "sitelinks": 2,
-      "pageviews": 308
+      "pageviews": 220
     },
     {
       "wikidata_id": "Q16320906",
@@ -3900,6 +4524,32 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q16830357",
+      "osm_id": "relation/9487813",
+      "name_en": "Alte Süderelbe",
+      "name_pt": null,
+      "description_en": "lake in Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.5166667,
+      "lng": 9.85,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/P1010488-Alte-S%C3%BCderelbe.JPG/960px-P1010488-Alte-S%C3%BCderelbe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "myself",
+      "image_license": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:P1010488-Alte-S%C3%BCderelbe.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
       "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
@@ -3954,7 +4604,7 @@
       "avg_visit_minutes": 90,
       "popularity": 53,
       "sitelinks": 4,
-      "pageviews": 1199
+      "pageviews": 1073
     },
     {
       "wikidata_id": "Q17765644",
@@ -4004,9 +4654,61 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 440
+      "pageviews": 404
+    },
+    {
+      "wikidata_id": "Q19259871",
+      "osm_id": null,
+      "name_en": "Aussenmuehlenteich",
+      "name_pt": null,
+      "description_en": null,
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.446778,
+      "lng": 9.977582,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Horborg_-Butenmoehldiek.jpg/960px-Horborg_-Butenmoehldiek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "flamenc",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Horborg_-Butenmoehldiek.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q19285933",
+      "osm_id": "node/9398062808",
+      "name_en": "Hülsenberg",
+      "name_pt": null,
+      "description_en": null,
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.40886,
+      "lng": 9.86823,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 4,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q19298641",
@@ -4030,9 +4732,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 30,
+      "popularity": 34,
       "sitelinks": 4,
-      "pageviews": 194
+      "pageviews": 225
     },
     {
       "wikidata_id": "Q20618352",
@@ -4110,7 +4812,7 @@
       "avg_visit_minutes": 30,
       "popularity": 54,
       "sitelinks": 3,
-      "pageviews": 1300
+      "pageviews": 1151
     },
     {
       "wikidata_id": "Q24886347",
@@ -4134,9 +4836,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 5,
-      "pageviews": 980
+      "pageviews": 924
     },
     {
       "wikidata_id": "Q25089266",
@@ -4160,9 +4862,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 45,
+      "popularity": 44,
       "sitelinks": 5,
-      "pageviews": 652
+      "pageviews": 524
+    },
+    {
+      "wikidata_id": "Q26268576",
+      "osm_id": null,
+      "name_en": "Poppenbüttler Graben",
+      "name_pt": null,
+      "description_en": null,
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.676457,
+      "lng": 10.059367,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Naturdenkmal_Poppenb%C3%BCttler_Graben_3.nnw.jpg/960px-Naturdenkmal_Poppenb%C3%BCttler_Graben_3.nnw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "NordNordWest",
+      "image_license": "CC BY-SA 3.0 de",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Naturdenkmal_Poppenb%C3%BCttler_Graben_3.nnw.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Poppenbüttler Graben",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 20,
+      "sitelinks": 4,
+      "pageviews": 74
     },
     {
       "wikidata_id": "Q26821519",
@@ -4186,6 +4914,32 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q28025256",
+      "osm_id": "way/50809704",
+      "name_en": "Kreuzkirche Kirchdorf",
+      "name_pt": null,
+      "description_en": "church building in Wilhelmsburg, Germany",
+      "description_pt": null,
+      "category": "church",
+      "lat": 53.48722,
+      "lng": 10.01611,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/198_Kirchdorfer_Strasse_168.JPG/960px-198_Kirchdorfer_Strasse_168.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Hinnerk11",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:198_Kirchdorfer_Strasse_168.JPG",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 30,
       "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
@@ -4264,9 +5018,9 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 53,
+      "popularity": 55,
       "sitelinks": 5,
-      "pageviews": 1281
+      "pageviews": 1260
     },
     {
       "wikidata_id": "Q29048962",
@@ -4316,9 +5070,35 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 57,
-      "sitelinks": 5,
-      "pageviews": 1713
+      "popularity": 58,
+      "sitelinks": 6,
+      "pageviews": 1628
+    },
+    {
+      "wikidata_id": "Q34418025",
+      "osm_id": null,
+      "name_en": "Marsh of Neuland",
+      "name_pt": null,
+      "description_en": "nature reserve in Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.45,
+      "lng": 10.0333333,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Naturschutzgebiet_Neul%C3%A4nder_Moorwiesen_Schr%C3%A4gluftbild_mit_Schutzgebietsgrenzen.jpg/960px-Naturschutzgebiet_Neul%C3%A4nder_Moorwiesen_Schr%C3%A4gluftbild_mit_Schutzgebietsgrenzen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "BUE/Aufwind",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Naturschutzgebiet_Neul%C3%A4nder_Moorwiesen_Schr%C3%A4gluftbild_mit_Schutzgebietsgrenzen.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q43812915",
@@ -4344,7 +5124,7 @@
       "avg_visit_minutes": 20,
       "popularity": 5,
       "sitelinks": 3,
-      "pageviews": 26
+      "pageviews": 21
     },
     {
       "wikidata_id": "Q56640733",
@@ -4370,7 +5150,7 @@
       "avg_visit_minutes": 90,
       "popularity": 47,
       "sitelinks": 3,
-      "pageviews": 738
+      "pageviews": 675
     },
     {
       "wikidata_id": "Q56640840",
@@ -4394,9 +5174,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 44,
       "sitelinks": 3,
-      "pageviews": 481
+      "pageviews": 518
     },
     {
       "wikidata_id": "Q56641015",
@@ -4420,9 +5200,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 53,
+      "popularity": 54,
       "sitelinks": 5,
-      "pageviews": 1228
+      "pageviews": 1182
     },
     {
       "wikidata_id": "Q56641198",
@@ -4446,9 +5226,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 55,
       "sitelinks": 4,
-      "pageviews": 1349
+      "pageviews": 1223
+    },
+    {
+      "wikidata_id": "Q60668394",
+      "osm_id": null,
+      "name_en": "Wittmoor",
+      "name_pt": null,
+      "description_en": "nature reserve in Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.7071871,
+      "lng": 10.0810725,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wittmoor_in_Froehjohrstiet.jpg/960px-Wittmoor_in_Froehjohrstiet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "flamenc",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Wittmoor_in_Froehjohrstiet.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q60790820",
@@ -4474,7 +5280,7 @@
       "avg_visit_minutes": 45,
       "popularity": 31,
       "sitelinks": 3,
-      "pageviews": 209
+      "pageviews": 182
     },
     {
       "wikidata_id": "Q60791255",
@@ -4498,9 +5304,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 37,
       "sitelinks": 2,
-      "pageviews": 281
+      "pageviews": 301
     },
     {
       "wikidata_id": "Q62269147",
@@ -4576,9 +5382,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 85,
+      "popularity": 86,
       "sitelinks": 8,
-      "pageviews": 17012
+      "pageviews": 16203
     },
     {
       "wikidata_id": "Q81332733",
@@ -4628,9 +5434,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 46,
       "sitelinks": 3,
-      "pageviews": 637
+      "pageviews": 616
     },
     {
       "wikidata_id": "Q101093682",
@@ -4659,6 +5465,58 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q106736052",
+      "osm_id": null,
+      "name_en": "Cremon",
+      "name_pt": null,
+      "description_en": "island in Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.5454,
+      "lng": 9.9908,
+      "image_url": null,
+      "image_author": null,
+      "image_license": null,
+      "image_license_url": null,
+      "image_page_url": null,
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Cremon",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 44,
+      "sitelinks": 2,
+      "pageviews": 500
+    },
+    {
+      "wikidata_id": "Q110998226",
+      "osm_id": "relation/2342700",
+      "name_en": "Lake Helmuth Schack",
+      "name_pt": null,
+      "description_en": "lake in Osdorf, Hamburg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 53.5944823,
+      "lng": 9.841566,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Helmuth-Schack-See_in_HH-Osdorf_%287%29.jpg/960px-Helmuth-Schack-See_in_HH-Osdorf_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Pauli-Pirat",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Helmuth-Schack-See_in_HH-Osdorf_(7).jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Lake Helmuth Schack",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 22,
+      "sitelinks": 3,
+      "pageviews": 87
+    },
+    {
       "wikidata_id": "Q113046424",
       "osm_id": null,
       "name_en": "Museum at the Rothenbaum – Cultures and Arts of the World",
@@ -4682,7 +5540,7 @@
       "avg_visit_minutes": 90,
       "popularity": 56,
       "sitelinks": 10,
-      "pageviews": 1622
+      "pageviews": 1396
     }
   ]
 }

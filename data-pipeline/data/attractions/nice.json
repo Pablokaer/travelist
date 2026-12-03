@@ -1,7 +1,7 @@
 {
   "city": "nice",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -28,7 +28,7 @@
       "avg_visit_minutes": 30,
       "popularity": 5,
       "sitelinks": 7,
-      "pageviews": 0
+      "pageviews": 91
     },
     {
       "wikidata_id": "Q608423",
@@ -52,9 +52,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 39,
+      "popularity": 55,
       "sitelinks": 11,
-      "pageviews": 3419
+      "pageviews": 3041
     },
     {
       "wikidata_id": "Q630118",
@@ -78,9 +78,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 5,
+      "popularity": 28,
       "sitelinks": 5,
-      "pageviews": 596
+      "pageviews": 453
     },
     {
       "wikidata_id": "Q807839",
@@ -130,9 +130,9 @@
       "opening_hours": "11:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 25,
+      "popularity": 43,
       "sitelinks": 9,
-      "pageviews": 1659
+      "pageviews": 1373
     },
     {
       "wikidata_id": "Q1084011",
@@ -156,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 61,
+      "popularity": 71,
       "sitelinks": 16,
-      "pageviews": 10469
+      "pageviews": 9666
     },
     {
       "wikidata_id": "Q1547643",
@@ -182,9 +182,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 36,
+      "popularity": 53,
       "sitelinks": 8,
-      "pageviews": 2935
+      "pageviews": 2681
     },
     {
       "wikidata_id": "Q1563354",
@@ -208,9 +208,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 54,
+      "popularity": 66,
       "sitelinks": 13,
-      "pageviews": 7207
+      "pageviews": 6703
     },
     {
       "wikidata_id": "Q1849491",
@@ -236,7 +236,7 @@
       "avg_visit_minutes": 20,
       "popularity": 100,
       "sitelinks": 31,
-      "pageviews": 78012
+      "pageviews": 73970
     },
     {
       "wikidata_id": "Q1857046",
@@ -260,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 69,
+      "popularity": 77,
       "sitelinks": 13,
-      "pageviews": 15781
+      "pageviews": 14814
     },
     {
       "wikidata_id": "Q2133894",
@@ -286,9 +286,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 32,
+      "popularity": 49,
       "sitelinks": 6,
-      "pageviews": 2303
+      "pageviews": 2070
     },
     {
       "wikidata_id": "Q2205594",
@@ -312,9 +312,9 @@
       "opening_hours": "Mo-Fr 10:00-13:30,14:00-17:30; Sa 10:00-18:00; Su 12:00-18:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 68,
+      "popularity": 75,
       "sitelinks": 14,
-      "pageviews": 14930
+      "pageviews": 13119
     },
     {
       "wikidata_id": "Q2396560",
@@ -338,7 +338,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -364,13 +364,13 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 4,
+      "popularity": 5,
       "sitelinks": 5,
       "pageviews": 0
     },
     {
       "wikidata_id": "Q2464410",
-      "osm_id": null,
+      "osm_id": "way/90911904",
       "name_en": "Russian Orthodox Cemetery in Nice",
       "name_pt": null,
       "description_en": "cemetery in France",
@@ -390,9 +390,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 49,
       "sitelinks": 8,
-      "pageviews": 2230
+      "pageviews": 2084
     },
     {
       "wikidata_id": "Q2640864",
@@ -416,7 +416,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 4,
+      "popularity": 5,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -442,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 5,
+      "popularity": 30,
       "sitelinks": 5,
-      "pageviews": 587
+      "pageviews": 545
     },
     {
       "wikidata_id": "Q2866137",
@@ -494,9 +494,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 52,
+      "popularity": 65,
       "sitelinks": 16,
-      "pageviews": 6694
+      "pageviews": 6298
+    },
+    {
+      "wikidata_id": "Q2940840",
+      "osm_id": "node/324241372",
+      "name_en": "Cascade de Gairault",
+      "name_pt": null,
+      "description_en": "building in France",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 43.7378278,
+      "lng": 7.2596611,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cascade_de_Gairaut_vue_de_l%27ouest.jpg/960px-Cascade_de_Gairaut_vue_de_l%27ouest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Kheper",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Cascade_de_Gairaut_vue_de_l%27ouest.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q2942491",
@@ -520,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 7,
+      "popularity": 33,
       "sitelinks": 8,
-      "pageviews": 635
+      "pageviews": 639
     },
     {
       "wikidata_id": "Q2944184",
@@ -546,7 +572,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 4,
+      "popularity": 5,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -572,7 +598,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -650,7 +676,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -676,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 55,
+      "popularity": 67,
       "sitelinks": 5,
-      "pageviews": 7868
+      "pageviews": 6997
     },
     {
       "wikidata_id": "Q2972611",
@@ -688,8 +714,8 @@
       "description_en": "cemetery in Nice, in France",
       "description_pt": null,
       "category": "landmark",
-      "lat": 43.6980556,
-      "lng": 7.2805556,
+      "lat": 43.6974,
+      "lng": 7.2807,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cimeti%C3%A8re_Colline_du_Ch%C3%A2teau_Nice.JPG/960px-Cimeti%C3%A8re_Colline_du_Ch%C3%A2teau_Nice.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "Tubantia",
       "image_license": "CC BY-SA 3.0",
@@ -702,9 +728,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 53,
       "sitelinks": 6,
-      "pageviews": 2973
+      "pageviews": 2707
     },
     {
       "wikidata_id": "Q2974372",
@@ -728,7 +754,7 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -780,7 +806,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -806,9 +832,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 28,
+      "popularity": 46,
       "sitelinks": 11,
-      "pageviews": 1949
+      "pageviews": 1643
     },
     {
       "wikidata_id": "Q3320265",
@@ -837,6 +863,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q3321705",
+      "osm_id": "node/2944464034",
+      "name_en": "Mont Boron",
+      "name_pt": null,
+      "description_en": "mountain in France",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 43.69,
+      "lng": 7.30083,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Port_de_nice.jpg/960px-Port_de_nice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "CHRIS BONTEMPS",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Port_de_nice.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q3323294",
       "osm_id": "node/204105723",
       "name_en": "Monument aux morts de Rauba-Capeù",
@@ -858,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 16,
+      "popularity": 46,
       "sitelinks": 5,
-      "pageviews": 1020
+      "pageviews": 1606
     },
     {
       "wikidata_id": "Q3323412",
@@ -884,7 +936,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 4,
+      "popularity": 5,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -910,7 +962,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -936,9 +988,9 @@
       "opening_hours": "10:00-18:00; Tu off; Nov-Apr We-Mo 10:00-17:00; Dec 24,Dec 31 10:00-16:00; Jan 01,May 01,Dec 25 off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 64,
       "sitelinks": 13,
-      "pageviews": 6204
+      "pageviews": 5649
     },
     {
       "wikidata_id": "Q3329270",
@@ -962,8 +1014,8 @@
       "opening_hours": "Nov-Apr 11:00-18:00; May-Oct 10:00-18:00; Tu off; Jan 01,May 01,Dec 25,easter off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 3,
-      "sitelinks": 3,
+      "popularity": 4,
+      "sitelinks": 4,
       "pageviews": 0
     },
     {
@@ -1014,9 +1066,9 @@
       "opening_hours": "Mo-Su 10:00-17:00; Tu off",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 12,
+      "popularity": 35,
       "sitelinks": 5,
-      "pageviews": 845
+      "pageviews": 729
     },
     {
       "wikidata_id": "Q3330218",
@@ -1040,9 +1092,9 @@
       "opening_hours": "Jan 01 off; Oct 16-Jun 22 11:00-18:00; Jun 23-Oct 15 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 55,
       "sitelinks": 14,
-      "pageviews": 3490
+      "pageviews": 3157
     },
     {
       "wikidata_id": "Q3330613",
@@ -1066,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 18,
+      "popularity": 40,
       "sitelinks": 5,
-      "pageviews": 1120
+      "pageviews": 1039
     },
     {
       "wikidata_id": "Q3330734",
@@ -1092,9 +1144,9 @@
       "opening_hours": "May-Oct Tu-Su,PH 10:00-18:00; Nov-Apr Tu-Su,PH 11:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 13,
+      "popularity": 36,
       "sitelinks": 7,
-      "pageviews": 885
+      "pageviews": 830
     },
     {
       "wikidata_id": "Q3330894",
@@ -1118,9 +1170,9 @@
       "opening_hours": "Tu-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 6,
+      "popularity": 30,
       "sitelinks": 4,
-      "pageviews": 626
+      "pageviews": 548
     },
     {
       "wikidata_id": "Q3338617",
@@ -1144,9 +1196,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 52,
       "sitelinks": 3,
-      "pageviews": 2724
+      "pageviews": 2492
     },
     {
       "wikidata_id": "Q3360882",
@@ -1170,9 +1222,9 @@
       "opening_hours": "We-Mo 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 75,
-      "popularity": 43,
+      "popularity": 58,
       "sitelinks": 8,
-      "pageviews": 4225
+      "pageviews": 3863
     },
     {
       "wikidata_id": "Q3360951",
@@ -1196,7 +1248,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -1222,7 +1274,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 75,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -1248,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 23,
+      "popularity": 43,
       "sitelinks": 7,
-      "pageviews": 1509
+      "pageviews": 1285
     },
     {
       "wikidata_id": "Q3389830",
@@ -1274,7 +1326,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -1300,9 +1352,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 61,
+      "popularity": 71,
       "sitelinks": 7,
-      "pageviews": 10333
+      "pageviews": 9715
     },
     {
       "wikidata_id": "Q3497588",
@@ -1326,7 +1378,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -1352,9 +1404,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 22,
+      "popularity": 43,
       "sitelinks": 8,
-      "pageviews": 1387
+      "pageviews": 1329
     },
     {
       "wikidata_id": "Q3527730",
@@ -1378,9 +1430,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 5,
+      "popularity": 29,
       "sitelinks": 2,
-      "pageviews": 588
+      "pageviews": 489
+    },
+    {
+      "wikidata_id": "Q3558059",
+      "osm_id": "relation/5395518",
+      "name_en": "Old Nice",
+      "name_pt": null,
+      "description_en": "Oldtown of Nice in France",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 43.696727,
+      "lng": 7.275889,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Vue_du_Vieux-Nice.jpg/960px-Vue_du_Vieux-Nice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Baptiste Rossi",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Vue_du_Vieux-Nice.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 5,
+      "sitelinks": 5,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q3576402",
@@ -1404,7 +1482,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -1430,9 +1508,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 4,
+      "popularity": 13,
       "sitelinks": 5,
-      "pageviews": 0
+      "pageviews": 157
     },
     {
       "wikidata_id": "Q3581467",
@@ -1482,9 +1560,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 27,
+      "popularity": 46,
       "sitelinks": 6,
-      "pageviews": 1856
+      "pageviews": 1641
     },
     {
       "wikidata_id": "Q3582555",
@@ -1534,7 +1612,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -1544,7 +1622,7 @@
       "name_en": "pont Napoléon-III",
       "name_pt": null,
       "description_en": "bridge in France",
-      "description_pt": null,
+      "description_pt": "ponte em França",
       "category": "landmark",
       "lat": 43.6637,
       "lng": 7.19859,
@@ -1560,7 +1638,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -1586,7 +1664,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 4,
+      "popularity": 5,
       "sitelinks": 5,
       "pageviews": 0
     },
@@ -1638,7 +1716,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -1664,7 +1742,7 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     },
@@ -1690,7 +1768,33 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 3,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q31393983",
+      "osm_id": "node/1584068013",
+      "name_en": "Mont Gros",
+      "name_pt": null,
+      "description_en": "mountain in La Trinité, Alpes-Maritimes, France",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 43.726995,
+      "lng": 7.299364,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Nice_observatoire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": null,
+      "image_license": "CC BY-SA 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Nice_observatoire.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
     }

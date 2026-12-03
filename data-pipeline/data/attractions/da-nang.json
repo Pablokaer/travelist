@@ -1,7 +1,7 @@
 {
   "city": "da-nang",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -10,7 +10,7 @@
       "name_en": "Dragon River Bridge",
       "name_pt": null,
       "description_en": "bridge in Vietnam",
-      "description_pt": null,
+      "description_pt": "ponte no Vietname",
       "category": "landmark",
       "lat": 16.0611111,
       "lng": 108.2266667,
@@ -26,9 +26,9 @@
       "opening_hours": "24/7",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 75,
+      "popularity": 76,
       "sitelinks": 19,
-      "pageviews": 24711
+      "pageviews": 23702
     },
     {
       "wikidata_id": "Q6940790",
@@ -52,9 +52,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 52,
-      "sitelinks": 11,
-      "pageviews": 5885
+      "popularity": 51,
+      "sitelinks": 12,
+      "pageviews": 5323
     },
     {
       "wikidata_id": "Q7560606",
@@ -80,7 +80,7 @@
       "avg_visit_minutes": 90,
       "popularity": 64,
       "sitelinks": 11,
-      "pageviews": 12598
+      "pageviews": 11736
     },
     {
       "wikidata_id": "Q7798648",
@@ -88,7 +88,7 @@
       "name_en": "Thuận Phước Bridge",
       "name_pt": null,
       "description_en": "bridge in Vietnam",
-      "description_pt": null,
+      "description_pt": "ponte no Vietname",
       "category": "landmark",
       "lat": 16.0919,
       "lng": 108.222,
@@ -105,8 +105,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 35,
-      "sitelinks": 8,
-      "pageviews": 2129
+      "sitelinks": 9,
+      "pageviews": 2002
     },
     {
       "wikidata_id": "Q7833322",
@@ -114,7 +114,7 @@
       "name_en": "Tran Thi Ly Bridge",
       "name_pt": null,
       "description_en": "bridge in Vietnam",
-      "description_pt": null,
+      "description_pt": "ponte no Vietname",
       "category": "landmark",
       "lat": 16.0502778,
       "lng": 108.2294444,
@@ -130,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 19,
+      "popularity": 18,
       "sitelinks": 8,
-      "pageviews": 812
+      "pageviews": 698
     },
     {
       "wikidata_id": "Q10752400",
@@ -140,7 +140,7 @@
       "name_en": "Han River Bridge",
       "name_pt": null,
       "description_en": "bridge in Vietnam",
-      "description_pt": null,
+      "description_pt": "ponte no Vietname",
       "category": "landmark",
       "lat": 16.0722778,
       "lng": 108.2267222,
@@ -156,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 44,
       "sitelinks": 12,
-      "pageviews": 3449
+      "pageviews": 3364
     },
     {
       "wikidata_id": "Q10752410",
@@ -166,7 +166,7 @@
       "name_en": "Tiên Sơn Bridge",
       "name_pt": null,
       "description_en": "bridge in Vietnam",
-      "description_pt": null,
+      "description_pt": "ponte no Vietname",
       "category": "landmark",
       "lat": 16.035466,
       "lng": 108.236068,
@@ -184,7 +184,7 @@
       "avg_visit_minutes": 20,
       "popularity": 5,
       "sitelinks": 3,
-      "pageviews": 346
+      "pageviews": 320
     },
     {
       "wikidata_id": "Q10796763",
@@ -260,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 22,
+      "popularity": 20,
       "sitelinks": 4,
-      "pageviews": 945
+      "pageviews": 786
     },
     {
       "wikidata_id": "Q18164670",
@@ -286,9 +286,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 3,
-      "pageviews": 4521
+      "pageviews": 4288
     },
     {
       "wikidata_id": "Q18277260",
@@ -312,8 +312,8 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 3,
-      "sitelinks": 3,
+      "popularity": 4,
+      "sitelinks": 4,
       "pageviews": 0
     },
     {
@@ -339,8 +339,8 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 100,
-      "sitelinks": 24,
-      "pageviews": 109923
+      "sitelinks": 25,
+      "pageviews": 101987
     },
     {
       "wikidata_id": "Q60853845",
@@ -390,9 +390,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 22,
+      "popularity": 23,
       "sitelinks": 2,
-      "pageviews": 969
+      "pageviews": 952
     }
   ]
 }

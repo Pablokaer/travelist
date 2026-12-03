@@ -1,7 +1,7 @@
 {
   "city": "lyon",
-  "retrieved": "2026-09-28",
-  "pageviews_range": ["20250901", "20260831"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
     {
@@ -26,9 +26,9 @@
       "opening_hours": "Tu-Fr 11:00-18:00; Sa-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 61,
+      "popularity": 52,
       "sitelinks": 8,
-      "pageviews": 3647
+      "pageviews": 3215
     },
     {
       "wikidata_id": "Q511",
@@ -40,11 +40,11 @@
       "category": "museum",
       "lat": 45.7669444,
       "lng": 4.8336111,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Facade_Musee_des_Beaux-Arts_de_Lyon_n02.jpg/960px-Facade_Musee_des_Beaux-Arts_de_Lyon_n02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Jastrow",
-      "image_license": "CC BY 2.5",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Facade_Musee_des_Beaux-Arts_de_Lyon_n02.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Avant_du_mus%C3%A9e_des_Beaux-Arts_%28Lyon%2C_2026%29.jpg/960px-Avant_du_mus%C3%A9e_des_Beaux-Arts_%28Lyon%2C_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Corentin Eustacchi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Avant_du_mus%C3%A9e_des_Beaux-Arts_(Lyon,_2026).jpg",
       "is_unesco": false,
       "website": "https://www.mba-lyon.fr/",
       "wikipedia_en": "Museum of Fine Arts of Lyon",
@@ -52,9 +52,9 @@
       "opening_hours": "We,Th,Sa-Mo 10:00-18:00, Fr 10:30-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 74,
-      "sitelinks": 29,
-      "pageviews": 10207
+      "popularity": 68,
+      "sitelinks": 30,
+      "pageviews": 8918
     },
     {
       "wikidata_id": "Q614",
@@ -66,11 +66,11 @@
       "category": "landmark",
       "lat": 45.7575,
       "lng": 4.8322222,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyon_PlaceBellecour.JPG/960px-Lyon_PlaceBellecour.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Claude",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lyon_PlaceBellecour.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Place_Bellecour_%28Lyon%2C_2024%2C_version_recentr%C3%A9e_2%29.jpg/960px-Place_Bellecour_%28Lyon%2C_2024%2C_version_recentr%C3%A9e_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Corentin Eustacchi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Place_Bellecour_(Lyon,_2024,_version_recentr%C3%A9e_2).jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Place Bellecour",
@@ -78,9 +78,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 74,
+      "popularity": 70,
       "sitelinks": 15,
-      "pageviews": 10288
+      "pageviews": 9948
     },
     {
       "wikidata_id": "Q625",
@@ -92,11 +92,11 @@
       "category": "landmark",
       "lat": 45.7637694,
       "lng": 4.8222667,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Lyon_-_Tour_m%C3%A9tallique_de_Fourvi%C3%A8re%2C_septembre_2015.jpg/960px-Lyon_-_Tour_m%C3%A9tallique_de_Fourvi%C3%A8re%2C_septembre_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Yann Caradec from Paris, France",
-      "image_license": "CC BY-SA 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lyon_-_Tour_m%C3%A9tallique_de_Fourvi%C3%A8re,_septembre_2015.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Tour_m%C3%A9tallique_%28Lyon%2C_2026%2C_2%29.jpg/960px-Tour_m%C3%A9tallique_%28Lyon%2C_2026%2C_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Corentin Eustacchi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Tour_m%C3%A9tallique_(Lyon,_2026,_2).jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Metallic tower of Fourvière",
@@ -104,9 +104,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 66,
       "sitelinks": 12,
-      "pageviews": 6179
+      "pageviews": 7718
     },
     {
       "wikidata_id": "Q665",
@@ -132,7 +132,7 @@
       "avg_visit_minutes": 20,
       "popularity": 100,
       "sitelinks": 33,
-      "pageviews": 76596
+      "pageviews": 69210
     },
     {
       "wikidata_id": "Q1506",
@@ -156,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 70,
+      "popularity": 64,
       "sitelinks": 11,
-      "pageviews": 7400
+      "pageviews": 7003
     },
     {
       "wikidata_id": "Q1510",
@@ -182,9 +182,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 75,
+      "popularity": 69,
       "sitelinks": 13,
-      "pageviews": 10634
+      "pageviews": 9525
     },
     {
       "wikidata_id": "Q1516",
@@ -196,11 +196,11 @@
       "category": "church",
       "lat": 45.7622917,
       "lng": 4.8225556,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_%2815939822990%29.jpg/960px-France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_%2815939822990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Dennis G. Jarvis",
-      "image_license": "CC BY-SA 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:France-003038_-_Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_(15939822990).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Chevet_de_la_basilique_de_Fourvi%C3%A8re_%28Lyon%2C_2026%2C_2%29.jpg/960px-Chevet_de_la_basilique_de_Fourvi%C3%A8re_%28Lyon%2C_2026%2C_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Corentin Eustacchi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Chevet_de_la_basilique_de_Fourvi%C3%A8re_(Lyon,_2026,_2).jpg",
       "is_unesco": false,
       "website": "http://www.fourviere.org/",
       "wikipedia_en": "Basilica of Notre-Dame de Fourvière",
@@ -208,9 +208,9 @@
       "opening_hours": "Mo-Sa 07:00-20:00; Su 07:00-21:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 90,
+      "popularity": 88,
       "sitelinks": 26,
-      "pageviews": 34676
+      "pageviews": 31784
     },
     {
       "wikidata_id": "Q1521",
@@ -234,9 +234,9 @@
       "opening_hours": "Mo-Th 08:15-19:45; Fr 08:15-20:45; Sa 08:15-19:00; Su 08:00-19:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 84,
+      "popularity": 81,
       "sitelinks": 27,
-      "pageviews": 22487
+      "pageviews": 20836
     },
     {
       "wikidata_id": "Q1531",
@@ -260,9 +260,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 45,
+      "popularity": 39,
       "sitelinks": 7,
-      "pageviews": 1054
+      "pageviews": 1342
     },
     {
       "wikidata_id": "Q1535",
@@ -286,9 +286,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 41,
+      "popularity": 28,
       "sitelinks": 5,
-      "pageviews": 761
+      "pageviews": 671
     },
     {
       "wikidata_id": "Q1540",
@@ -312,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 31,
       "sitelinks": 3,
-      "pageviews": 862
+      "pageviews": 815
     },
     {
       "wikidata_id": "Q3124",
@@ -338,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 65,
+      "popularity": 59,
       "sitelinks": 14,
-      "pageviews": 5242
+      "pageviews": 4886
     },
     {
       "wikidata_id": "Q3175",
@@ -364,9 +364,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 50,
       "sitelinks": 9,
-      "pageviews": 2973
+      "pageviews": 2830
     },
     {
       "wikidata_id": "Q3246",
@@ -390,9 +390,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 56,
-      "sitelinks": 10,
-      "pageviews": 2427
+      "popularity": 47,
+      "sitelinks": 11,
+      "pageviews": 2327
     },
     {
       "wikidata_id": "Q3991",
@@ -416,9 +416,9 @@
       "opening_hours": "Apr 15-Oct 14 06:30-22:30 ; Oct 15-Apr 14 06:30-20:30",
       "fee": "no",
       "avg_visit_minutes": 45,
-      "popularity": 74,
+      "popularity": 67,
       "sitelinks": 14,
-      "pageviews": 10304
+      "pageviews": 8440
     },
     {
       "wikidata_id": "Q4221",
@@ -442,9 +442,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 37,
       "sitelinks": 6,
-      "pageviews": 1361
+      "pageviews": 1214
     },
     {
       "wikidata_id": "Q4233",
@@ -468,9 +468,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 73,
+      "popularity": 69,
       "sitelinks": 10,
-      "pageviews": 9065
+      "pageviews": 9540
     },
     {
       "wikidata_id": "Q4250",
@@ -494,9 +494,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 19,
       "sitelinks": 4,
-      "pageviews": 457
+      "pageviews": 387
     },
     {
       "wikidata_id": "Q4258",
@@ -508,11 +508,11 @@
       "category": "landmark",
       "lat": 45.750832,
       "lng": 4.827799,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Place-carnot.jpg/960px-Place-carnot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Jean-Louis Lascoux",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Place-carnot.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Place_Carnot_%28Lyon%2C_2025%29.jpg/960px-Place_Carnot_%28Lyon%2C_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Corentin Eustacchi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Place_Carnot_(Lyon,_2025).jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Place Carnot",
@@ -520,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 46,
+      "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 1123
+      "pageviews": 956
     },
     {
       "wikidata_id": "Q5278",
@@ -546,9 +546,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 67,
+      "popularity": 60,
       "sitelinks": 12,
-      "pageviews": 5797
+      "pageviews": 5261
     },
     {
       "wikidata_id": "Q8238",
@@ -572,9 +572,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 54,
+      "popularity": 46,
       "sitelinks": 8,
-      "pageviews": 2234
+      "pageviews": 2090
     },
     {
       "wikidata_id": "Q8250",
@@ -598,9 +598,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 61,
+      "popularity": 53,
       "sitelinks": 10,
-      "pageviews": 3594
+      "pageviews": 3338
     },
     {
       "wikidata_id": "Q8294",
@@ -624,9 +624,9 @@
       "opening_hours": "Mo-Su 10:30-18:30",
       "fee": "yes",
       "avg_visit_minutes": 45,
-      "popularity": 44,
+      "popularity": 31,
       "sitelinks": 3,
-      "pageviews": 976
+      "pageviews": 821
     },
     {
       "wikidata_id": "Q8305",
@@ -650,9 +650,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 28,
       "sitelinks": 6,
-      "pageviews": 711
+      "pageviews": 659
     },
     {
       "wikidata_id": "Q8323",
@@ -676,9 +676,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 40,
+      "popularity": 26,
       "sitelinks": 4,
-      "pageviews": 741
+      "pageviews": 605
     },
     {
       "wikidata_id": "Q8330",
@@ -702,14 +702,14 @@
       "opening_hours": "We-Su 11:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 45,
+      "popularity": 34,
       "sitelinks": 8,
-      "pageviews": 1051
+      "pageviews": 985
     },
     {
       "wikidata_id": "Q8348",
       "osm_id": "node/26131828",
-      "name_en": "Centre d'Histoire de la Résistance et de la Déportation",
+      "name_en": "Center for the History of the Resistance and Deportation",
       "name_pt": null,
       "description_en": "WW2 museum in Lyon, France",
       "description_pt": null,
@@ -728,9 +728,9 @@
       "opening_hours": "We-Sa 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 53,
+      "popularity": 43,
       "sitelinks": 6,
-      "pageviews": 1960
+      "pageviews": 1714
     },
     {
       "wikidata_id": "Q8352",
@@ -754,9 +754,9 @@
       "opening_hours": "Tu-Su 10:30-18:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 74,
+      "popularity": 69,
       "sitelinks": 9,
-      "pageviews": 10126
+      "pageviews": 9333
     },
     {
       "wikidata_id": "Q8383",
@@ -780,9 +780,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 33,
+      "popularity": 18,
       "sitelinks": 3,
-      "pageviews": 410
+      "pageviews": 355
     },
     {
       "wikidata_id": "Q8389",
@@ -806,9 +806,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 37,
+      "popularity": 24,
       "sitelinks": 5,
-      "pageviews": 567
+      "pageviews": 536
     },
     {
       "wikidata_id": "Q8397",
@@ -832,9 +832,61 @@
       "opening_hours": "We-Su 10:30-18:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 49,
+      "popularity": 37,
       "sitelinks": 8,
-      "pageviews": 1414
+      "pageviews": 1210
+    },
+    {
+      "wikidata_id": "Q8399",
+      "osm_id": "way/236823541",
+      "name_en": "Vieux Lyon",
+      "name_pt": null,
+      "description_en": "renaissance district of Lyon, France",
+      "description_pt": null,
+      "category": "landmark",
+      "lat": 45.763056,
+      "lng": 4.828056,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Vieuxlyon_saintjean_toits.jpg/960px-Vieuxlyon_saintjean_toits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Karldupart",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Vieuxlyon_saintjean_toits.jpg",
+      "is_unesco": true,
+      "website": null,
+      "wikipedia_en": "Vieux Lyon",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 73,
+      "sitelinks": 19,
+      "pageviews": 12429
+    },
+    {
+      "wikidata_id": "Q8417",
+      "osm_id": "way/447939578",
+      "name_en": "île Barbe",
+      "name_pt": null,
+      "description_en": "island in the middle of the Saône, Lyon, France",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 45.7979,
+      "lng": 4.8335,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ile_Barbe_-_Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Groumfy69",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Ile_Barbe_-_Lyon.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Île Barbe",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 42,
+      "sitelinks": 7,
+      "pageviews": 1666
     },
     {
       "wikidata_id": "Q8600",
@@ -858,9 +910,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 46,
+      "popularity": 35,
       "sitelinks": 10,
-      "pageviews": 1181
+      "pageviews": 1074
     },
     {
       "wikidata_id": "Q8630",
@@ -884,9 +936,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 26,
       "sitelinks": 5,
-      "pageviews": 625
+      "pageviews": 599
     },
     {
       "wikidata_id": "Q8654",
@@ -898,11 +950,11 @@
       "category": "church",
       "lat": 45.7645,
       "lng": 4.828,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Temple_Change_Lyon_7.jpg/960px-Temple_Change_Lyon_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Chabe01",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Temple_du_Change_%28Lyon%2C_2026%2C_2%29.jpg/960px-Temple_du_Change_%28Lyon%2C_2026%2C_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Corentin Eustacchi",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Temple_Change_Lyon_7.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Temple_du_Change_(Lyon,_2026,_2).jpg",
       "is_unesco": false,
       "website": "https://lyon-ouest-change.epudf.org/",
       "wikipedia_en": "Temple du Change",
@@ -910,9 +962,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 38,
       "sitelinks": 5,
-      "pageviews": 1349
+      "pageviews": 1298
+    },
+    {
+      "wikidata_id": "Q8656",
+      "osm_id": "node/3376789223",
+      "name_en": "La Croix-Rousse",
+      "name_pt": "Croix-Rousse",
+      "description_en": "hill in the town of Lyon, France",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 45.7794444,
+      "lng": 4.8275,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Croix-Rousse.jpg/960px-Croix-Rousse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "YCrem's",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Croix-Rousse.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "La Croix-Rousse",
+      "wikipedia_pt": "Croix-Rousse",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 67,
+      "sitelinks": 14,
+      "pageviews": 8141
     },
     {
       "wikidata_id": "Q8668",
@@ -936,9 +1014,9 @@
       "opening_hours": "Oct-Mar 09:00-17:00; Apr-Sep 09:00-18:00",
       "fee": "no",
       "avg_visit_minutes": 45,
-      "popularity": 51,
+      "popularity": 39,
       "sitelinks": 9,
-      "pageviews": 1654
+      "pageviews": 1393
     },
     {
       "wikidata_id": "Q8670",
@@ -962,9 +1040,9 @@
       "opening_hours": "Apr-Oct Sa 13:00-18:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 46,
+      "popularity": 33,
       "sitelinks": 6,
-      "pageviews": 1124
+      "pageviews": 935
     },
     {
       "wikidata_id": "Q9466",
@@ -988,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 5,
+      "popularity": 14,
       "sitelinks": 10,
-      "pageviews": 48
+      "pageviews": 268
     },
     {
       "wikidata_id": "Q9485",
@@ -1014,9 +1092,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 36,
       "sitelinks": 4,
-      "pageviews": 1298
+      "pageviews": 1146
     },
     {
       "wikidata_id": "Q9494",
@@ -1040,9 +1118,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 39,
+      "popularity": 28,
       "sitelinks": 8,
-      "pageviews": 697
+      "pageviews": 673
     },
     {
       "wikidata_id": "Q9496",
@@ -1066,9 +1144,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 56,
+      "popularity": 49,
       "sitelinks": 11,
-      "pageviews": 2596
+      "pageviews": 2675
     },
     {
       "wikidata_id": "Q9502",
@@ -1092,9 +1170,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 38,
+      "popularity": 24,
       "sitelinks": 5,
-      "pageviews": 641
+      "pageviews": 524
     },
     {
       "wikidata_id": "Q9504",
@@ -1118,9 +1196,9 @@
       "opening_hours": "06:30-22:30",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 39,
+      "popularity": 24,
       "sitelinks": 4,
-      "pageviews": 676
+      "pageviews": 524
     },
     {
       "wikidata_id": "Q9516",
@@ -1144,9 +1222,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 42,
+      "popularity": 29,
       "sitelinks": 5,
-      "pageviews": 828
+      "pageviews": 725
     },
     {
       "wikidata_id": "Q9517",
@@ -1170,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 21,
       "sitelinks": 5,
-      "pageviews": 475
+      "pageviews": 439
     },
     {
       "wikidata_id": "Q9518",
@@ -1196,9 +1274,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 43,
+      "popularity": 32,
       "sitelinks": 4,
-      "pageviews": 921
+      "pageviews": 862
     },
     {
       "wikidata_id": "Q9526",
@@ -1222,9 +1300,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 42,
+      "popularity": 29,
       "sitelinks": 7,
-      "pageviews": 834
+      "pageviews": 716
     },
     {
       "wikidata_id": "Q9528",
@@ -1248,9 +1326,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 49,
+      "popularity": 40,
       "sitelinks": 8,
-      "pageviews": 1510
+      "pageviews": 1447
     },
     {
       "wikidata_id": "Q10144",
@@ -1274,9 +1352,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 73,
-      "sitelinks": 8,
-      "pageviews": 9580
+      "popularity": 68,
+      "sitelinks": 9,
+      "pageviews": 9014
     },
     {
       "wikidata_id": "Q10163",
@@ -1300,9 +1378,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 27,
+      "popularity": 15,
       "sitelinks": 3,
-      "pageviews": 264
+      "pageviews": 286
     },
     {
       "wikidata_id": "Q10169",
@@ -1326,9 +1404,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 58,
+      "popularity": 50,
       "sitelinks": 4,
-      "pageviews": 3004
+      "pageviews": 2807
     },
     {
       "wikidata_id": "Q10180",
@@ -1352,9 +1430,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 38,
+      "popularity": 25,
       "sitelinks": 6,
-      "pageviews": 632
+      "pageviews": 556
     },
     {
       "wikidata_id": "Q10181",
@@ -1378,9 +1456,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 48,
+      "popularity": 37,
       "sitelinks": 9,
-      "pageviews": 1363
+      "pageviews": 1222
     },
     {
       "wikidata_id": "Q10182",
@@ -1404,9 +1482,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 32,
       "sitelinks": 7,
-      "pageviews": 899
+      "pageviews": 891
     },
     {
       "wikidata_id": "Q10183",
@@ -1456,9 +1534,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 39,
+      "popularity": 26,
       "sitelinks": 4,
-      "pageviews": 652
+      "pageviews": 610
     },
     {
       "wikidata_id": "Q2387471",
@@ -1482,9 +1560,9 @@
       "opening_hours": "Apr-Oct: We-Mo 09:30-18:30, Oct-Apr: We-Mo 09:30-17:00",
       "fee": "no",
       "avg_visit_minutes": 45,
-      "popularity": 53,
+      "popularity": 44,
       "sitelinks": 6,
-      "pageviews": 1992
+      "pageviews": 1883
     },
     {
       "wikidata_id": "Q2820699",
@@ -1508,9 +1586,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 32,
       "sitelinks": 5,
-      "pageviews": 1036
+      "pageviews": 884
     },
     {
       "wikidata_id": "Q2859228",
@@ -1560,9 +1638,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 36,
+      "popularity": 22,
       "sitelinks": 4,
-      "pageviews": 532
+      "pageviews": 457
     },
     {
       "wikidata_id": "Q2887170",
@@ -1612,9 +1690,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 29,
+      "popularity": 14,
       "sitelinks": 3,
-      "pageviews": 319
+      "pageviews": 275
     },
     {
       "wikidata_id": "Q2957011",
@@ -1664,9 +1742,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 43,
+      "popularity": 33,
       "sitelinks": 5,
-      "pageviews": 944
+      "pageviews": 946
     },
     {
       "wikidata_id": "Q2969565",
@@ -1690,9 +1768,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 44,
+      "popularity": 33,
       "sitelinks": 4,
-      "pageviews": 1020
+      "pageviews": 928
     },
     {
       "wikidata_id": "Q3078033",
@@ -1742,9 +1820,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 38,
+      "popularity": 27,
       "sitelinks": 6,
-      "pageviews": 621
+      "pageviews": 632
     },
     {
       "wikidata_id": "Q3078191",
@@ -1768,9 +1846,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 35,
+      "popularity": 19,
       "sitelinks": 4,
-      "pageviews": 494
+      "pageviews": 373
     },
     {
       "wikidata_id": "Q3078202",
@@ -1794,9 +1872,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 31,
+      "popularity": 12,
       "sitelinks": 4,
-      "pageviews": 354
+      "pageviews": 247
     },
     {
       "wikidata_id": "Q3078295",
@@ -1820,9 +1898,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 27,
+      "popularity": 12,
       "sitelinks": 4,
-      "pageviews": 261
+      "pageviews": 243
     },
     {
       "wikidata_id": "Q3151766",
@@ -1846,9 +1924,9 @@
       "opening_hours": "Tu-Su 10:00-18:30",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 66,
+      "popularity": 61,
       "sitelinks": 7,
-      "pageviews": 5472
+      "pageviews": 5646
     },
     {
       "wikidata_id": "Q3162538",
@@ -1872,9 +1950,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 39,
+      "popularity": 26,
       "sitelinks": 5,
-      "pageviews": 683
+      "pageviews": 586
     },
     {
       "wikidata_id": "Q3227778",
@@ -1898,9 +1976,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 45,
+      "popularity": 34,
       "sitelinks": 3,
-      "pageviews": 1067
+      "pageviews": 1002
     },
     {
       "wikidata_id": "Q3320192",
@@ -1924,9 +2002,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 22,
+      "popularity": 10,
       "sitelinks": 2,
-      "pageviews": 181
+      "pageviews": 214
     },
     {
       "wikidata_id": "Q3329681",
@@ -1976,9 +2054,9 @@
       "opening_hours": null,
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 46,
+      "popularity": 35,
       "sitelinks": 6,
-      "pageviews": 1168
+      "pageviews": 1045
     },
     {
       "wikidata_id": "Q3346910",
@@ -2028,9 +2106,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 20,
+      "popularity": 5,
       "sitelinks": 3,
-      "pageviews": 156
+      "pageviews": 153
     },
     {
       "wikidata_id": "Q3364131",
@@ -2054,9 +2132,9 @@
       "opening_hours": "Apr 15-Oct 14 06:30-22:30; Oct 15-Apr 14 06:30-20:30",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 32,
+      "popularity": 19,
       "sitelinks": 4,
-      "pageviews": 376
+      "pageviews": 383
     },
     {
       "wikidata_id": "Q3364195",
@@ -2080,9 +2158,9 @@
       "opening_hours": "Apr,May,Oct,Nov 08:00-19:00; Dec-Mar 08:00-18:00; Jun-Sep 08:00-22:00",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 29,
+      "popularity": 14,
       "sitelinks": 4,
-      "pageviews": 303
+      "pageviews": 280
     },
     {
       "wikidata_id": "Q3368308",
@@ -2090,7 +2168,7 @@
       "name_en": "Passerelle de la Paix",
       "name_pt": null,
       "description_en": "bridge in France",
-      "description_pt": null,
+      "description_pt": "ponte em França",
       "category": "landmark",
       "lat": 45.7869,
       "lng": 4.85423,
@@ -2106,9 +2184,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 21,
       "sitelinks": 4,
-      "pageviews": 442
+      "pageviews": 439
     },
     {
       "wikidata_id": "Q3368319",
@@ -2116,7 +2194,7 @@
       "name_en": "Passerelle du Palais de Justice",
       "name_pt": null,
       "description_en": "bridge in France",
-      "description_pt": null,
+      "description_pt": "ponte em França",
       "category": "landmark",
       "lat": 45.7615,
       "lng": 4.83002,
@@ -2158,9 +2236,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 26,
+      "popularity": 14,
       "sitelinks": 5,
-      "pageviews": 242
+      "pageviews": 265
     },
     {
       "wikidata_id": "Q3390131",
@@ -2184,9 +2262,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 25,
       "sitelinks": 5,
-      "pageviews": 626
+      "pageviews": 561
     },
     {
       "wikidata_id": "Q3390431",
@@ -2210,9 +2288,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 25,
       "sitelinks": 4,
-      "pageviews": 619
+      "pageviews": 560
     },
     {
       "wikidata_id": "Q3396474",
@@ -2246,15 +2324,15 @@
       "name_en": "Pont Lafayette",
       "name_pt": null,
       "description_en": "bridge in France",
-      "description_pt": null,
+      "description_pt": "ponte em França",
       "category": "landmark",
       "lat": 45.7636,
       "lng": 4.83984,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pont-R08-Lafayet-10.JPG/960px-Pont-R08-Lafayet-10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Basilio",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pont-R08-Lafayet-10.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Pont_Lafayette_%28Lyon%2C_2026%29.jpg/960px-Pont_Lafayette_%28Lyon%2C_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Corentin Eustacchi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pont_Lafayette_(Lyon,_2026).jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
@@ -2276,11 +2354,11 @@
       "category": "landmark",
       "lat": 45.7601,
       "lng": 4.83931,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Pont_Wilson_%28Lyon%2C_2026%29.jpg/960px-Pont_Wilson_%28Lyon%2C_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Pont_Wilson_%28Lyon%2C_2026%2C_2%29.jpg/960px-Pont_Wilson_%28Lyon%2C_2026%2C_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "image_author": "Corentin Eustacchi",
       "image_license": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pont_Wilson_(Lyon,_2026).jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pont_Wilson_(Lyon,_2026,_2).jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
@@ -2298,15 +2376,15 @@
       "name_en": "Pont de l'Université",
       "name_pt": null,
       "description_en": "bridge in France",
-      "description_pt": null,
+      "description_pt": "ponte em França",
       "category": "landmark",
       "lat": 45.7525,
       "lng": 4.8352778,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Pont-R11-Univer-01_%28cropped%29.JPG/960px-Pont-R11-Univer-01_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "User:Basilio",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pont-R11-Univer-01_(cropped).JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pont_de_l%E2%80%99Universit%C3%A9_%28Lyon%2C_2026%29.jpg/960px-Pont_de_l%E2%80%99Universit%C3%A9_%28Lyon%2C_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Corentin Eustacchi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Pont_de_l%E2%80%99Universit%C3%A9_(Lyon,_2026).jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": null,
@@ -2324,7 +2402,7 @@
       "name_en": "Pont de la Guillotière",
       "name_pt": null,
       "description_en": "bridge in France",
-      "description_pt": null,
+      "description_pt": "ponte em França",
       "category": "landmark",
       "lat": 45.7567,
       "lng": 4.83825,
@@ -2343,32 +2421,6 @@
       "popularity": 4,
       "sitelinks": 3,
       "pageviews": 0
-    },
-    {
-      "wikidata_id": "Q3502860",
-      "osm_id": "way/141056561",
-      "name_en": "La Sucrière",
-      "name_pt": null,
-      "description_en": "art museum in Lyon, France",
-      "description_pt": "museu na França",
-      "category": "museum",
-      "lat": 45.737094,
-      "lng": 4.814908,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sucriere-2011.JPG/960px-Sucriere-2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Bourrel",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Sucriere-2011.JPG",
-      "is_unesco": false,
-      "website": "http://www.lasucriere-lyon.com",
-      "wikipedia_en": "La Sucrière",
-      "wikipedia_pt": null,
-      "opening_hours": null,
-      "fee": null,
-      "avg_visit_minutes": 90,
-      "popularity": 43,
-      "sitelinks": 5,
-      "pageviews": 931
     },
     {
       "wikidata_id": "Q3527572",
@@ -2626,9 +2678,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 56,
+      "popularity": 47,
       "sitelinks": 9,
-      "pageviews": 2539
+      "pageviews": 2333
     },
     {
       "wikidata_id": "Q3582223",
@@ -2652,9 +2704,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 47,
+      "popularity": 36,
       "sitelinks": 6,
-      "pageviews": 1295
+      "pageviews": 1112
     },
     {
       "wikidata_id": "Q3583585",
@@ -2860,9 +2912,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 27,
       "sitelinks": 2,
-      "pageviews": 740
+      "pageviews": 637
     },
     {
       "wikidata_id": "Q7200216",
@@ -2874,11 +2926,11 @@
       "category": "landmark",
       "lat": 45.770216,
       "lng": 4.836336,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Lyon_cx_paquet_049.JPG/960px-Lyon_cx_paquet_049.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Frachet",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lyon_cx_paquet_049.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Place_Croix-Paquet_%28Lyon%2C_2026%29.jpg/960px-Place_Croix-Paquet_%28Lyon%2C_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Corentin Eustacchi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Place_Croix-Paquet_(Lyon,_2026).jpg",
       "is_unesco": false,
       "website": null,
       "wikipedia_en": "Place Croix-Paquet",
@@ -2886,9 +2938,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 15,
       "sitelinks": 4,
-      "pageviews": 356
+      "pageviews": 297
     },
     {
       "wikidata_id": "Q7902722",
@@ -2912,9 +2964,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 31,
+      "popularity": 17,
       "sitelinks": 9,
-      "pageviews": 355
+      "pageviews": 329
     },
     {
       "wikidata_id": "Q13518318",
@@ -2938,9 +2990,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 20,
-      "popularity": 64,
+      "popularity": 57,
       "sitelinks": 5,
-      "pageviews": 4547
+      "pageviews": 4332
     },
     {
       "wikidata_id": "Q14922289",
@@ -2964,9 +3016,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 38,
+      "popularity": 26,
       "sitelinks": 5,
-      "pageviews": 623
+      "pageviews": 601
     },
     {
       "wikidata_id": "Q15055998",
@@ -3146,9 +3198,9 @@
       "opening_hours": "Mo-Su 06:30-22:30",
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 40,
+      "popularity": 25,
       "sitelinks": 3,
-      "pageviews": 708
+      "pageviews": 548
     },
     {
       "wikidata_id": "Q16668920",
@@ -3203,6 +3255,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q17156468",
+      "osm_id": "relation/255155",
+      "name_en": "Tête d'Or Lake",
+      "name_pt": null,
+      "description_en": "lake in parc de la Tête d'Or, Lyon, France",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 45.7791,
+      "lng": 4.8503,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Lac_du_Parc_de_la_t%C3%AAte_d%27or%2C_Lyon.jpg/960px-Lac_du_Parc_de_la_t%C3%AAte_d%27or%2C_Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Matt Neale from Leicester, UK",
+      "image_license": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lac_du_Parc_de_la_t%C3%AAte_d%27or,_Lyon.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
       "wikidata_id": "Q17341711",
       "osm_id": "relation/19766250",
       "name_en": "Monument aux morts de l'île du Souvenir",
@@ -3224,9 +3302,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 37,
+      "popularity": 22,
       "sitelinks": 3,
-      "pageviews": 559
+      "pageviews": 463
     },
     {
       "wikidata_id": "Q17357148",
@@ -3250,9 +3328,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 86,
+      "popularity": 47,
       "sitelinks": 4,
-      "pageviews": 26544
+      "pageviews": 2279
     },
     {
       "wikidata_id": "Q18642357",
@@ -3406,9 +3484,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 32,
+      "popularity": 15,
       "sitelinks": 3,
-      "pageviews": 390
+      "pageviews": 294
     },
     {
       "wikidata_id": "Q20006804",
@@ -3588,9 +3666,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 37,
+      "popularity": 24,
       "sitelinks": 2,
-      "pageviews": 597
+      "pageviews": 534
     },
     {
       "wikidata_id": "Q28495272",
@@ -3640,9 +3718,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 24,
+      "popularity": 11,
       "sitelinks": 2,
-      "pageviews": 212
+      "pageviews": 221
     },
     {
       "wikidata_id": "Q31958399",
@@ -3718,9 +3796,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 41,
+      "popularity": 28,
       "sitelinks": 3,
-      "pageviews": 783
+      "pageviews": 669
     },
     {
       "wikidata_id": "Q63341416",
@@ -3770,9 +3848,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 34,
+      "popularity": 20,
       "sitelinks": 2,
-      "pageviews": 441
+      "pageviews": 394
     },
     {
       "wikidata_id": "Q85810295",
@@ -3784,11 +3862,11 @@
       "category": "landmark",
       "lat": 45.76025,
       "lng": 4.85866,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Lyon_3e_-_Place_Charles_B%C3%A9raudier%2C_depuis_la_base_de_vie_chantier_%283%29.jpg/960px-Lyon_3e_-_Place_Charles_B%C3%A9raudier%2C_depuis_la_base_de_vie_chantier_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "image_author": "Romainbehar",
-      "image_license": "CC0",
-      "image_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Lyon_3e_-_Place_Charles_B%C3%A9raudier,_depuis_la_base_de_vie_chantier_(3).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tour_To-Lyon_%282026%2C_2%29.jpg/960px-Tour_To-Lyon_%282026%2C_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Corentin Eustacchi",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Tour_To-Lyon_(2026,_2).jpg",
       "is_unesco": false,
       "website": "https://www.lyon-partdieu.com/operations/to-lyon/",
       "wikipedia_en": "Tour To-Lyon",
@@ -3796,9 +3874,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 53,
+      "popularity": 43,
       "sitelinks": 4,
-      "pageviews": 1985
+      "pageviews": 1788
     },
     {
       "wikidata_id": "Q121633652",
@@ -3822,9 +3900,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 35,
+      "popularity": 28,
       "sitelinks": 2,
-      "pageviews": 504
+      "pageviews": 670
     }
   ]
 }

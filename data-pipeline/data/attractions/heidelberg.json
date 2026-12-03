@@ -1,9 +1,35 @@
 {
   "city": "heidelberg",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
+    {
+      "wikidata_id": "Q27114",
+      "osm_id": "node/28200525",
+      "name_en": "Königstuhl",
+      "name_pt": "Königstuhl",
+      "description_en": "mountain in Heidelberg, Baden-Württemberg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 49.40307,
+      "lng": 8.72923,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Blick_auf_Heidelberg.jpg/960px-Blick_auf_Heidelberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Markus.martin2003 at German Wikipedia",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Blick_auf_Heidelberg.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Königstuhl (Odenwald)",
+      "wikipedia_pt": "Königstuhl",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 69,
+      "sitelinks": 19,
+      "pageviews": 5714
+    },
     {
       "wikidata_id": "Q220035",
       "osm_id": "way/5182648",
@@ -28,7 +54,7 @@
       "avg_visit_minutes": 45,
       "popularity": 52,
       "sitelinks": 8,
-      "pageviews": 1479
+      "pageviews": 1358
     },
     {
       "wikidata_id": "Q263620",
@@ -78,9 +104,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 61,
+      "popularity": 63,
       "sitelinks": 8,
-      "pageviews": 3290
+      "pageviews": 3198
+    },
+    {
+      "wikidata_id": "Q322627",
+      "osm_id": "node/800626543",
+      "name_en": "Weißer Stein",
+      "name_pt": null,
+      "description_en": "Odenwald mountain in Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 49.4536111,
+      "lng": 8.7233333,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Weisser_Stein_Aussichtsturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Armin Kübelbeck ( de:Benutzer:Kuebi )",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Weisser_Stein_Aussichtsturm.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Weißer Stein",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 38,
+      "sitelinks": 9,
+      "pageviews": 397
     },
     {
       "wikidata_id": "Q327265",
@@ -106,7 +158,7 @@
       "avg_visit_minutes": 90,
       "popularity": 100,
       "sitelinks": 40,
-      "pageviews": 81843
+      "pageviews": 77118
     },
     {
       "wikidata_id": "Q334066",
@@ -130,9 +182,9 @@
       "opening_hours": "Mo-Sa 09:15-11:45,14:30-17:15; Su 11:00-11:45,14:30-17:15",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 44,
+      "popularity": 45,
       "sitelinks": 9,
-      "pageviews": 820
+      "pageviews": 733
     },
     {
       "wikidata_id": "Q435416",
@@ -156,9 +208,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 72,
+      "popularity": 73,
       "sitelinks": 11,
-      "pageviews": 8159
+      "pageviews": 7657
     },
     {
       "wikidata_id": "Q435645",
@@ -209,8 +261,8 @@
       "fee": "no",
       "avg_visit_minutes": 30,
       "popularity": 77,
-      "sitelinks": 15,
-      "pageviews": 12315
+      "sitelinks": 16,
+      "pageviews": 11176
     },
     {
       "wikidata_id": "Q660785",
@@ -260,9 +312,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 6,
-      "pageviews": 1341
+      "pageviews": 1249
     },
     {
       "wikidata_id": "Q819654",
@@ -286,9 +338,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 28,
+      "popularity": 29,
       "sitelinks": 4,
-      "pageviews": 203
+      "pageviews": 191
     },
     {
       "wikidata_id": "Q866441",
@@ -312,9 +364,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 52,
       "sitelinks": 4,
-      "pageviews": 1336
+      "pageviews": 1300
     },
     {
       "wikidata_id": "Q866529",
@@ -338,9 +390,9 @@
       "opening_hours": "Mar 16-Oct 31 00:00-24:00",
       "fee": "no",
       "avg_visit_minutes": 20,
-      "popularity": 13,
+      "popularity": 12,
       "sitelinks": 4,
-      "pageviews": 60
+      "pageviews": 43
     },
     {
       "wikidata_id": "Q874724",
@@ -364,9 +416,9 @@
       "opening_hours": "Tu-Su 10:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 56,
+      "popularity": 57,
       "sitelinks": 9,
-      "pageviews": 2144
+      "pageviews": 2019
     },
     {
       "wikidata_id": "Q875332",
@@ -392,7 +444,7 @@
       "avg_visit_minutes": 45,
       "popularity": 44,
       "sitelinks": 8,
-      "pageviews": 771
+      "pageviews": 655
     },
     {
       "wikidata_id": "Q884093",
@@ -468,9 +520,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 549
+      "pageviews": 514
     },
     {
       "wikidata_id": "Q1205535",
@@ -520,9 +572,9 @@
       "opening_hours": "Tu 09:30-19:45; We-Fr 09:30-16:30; Sa,Su 11:00-16:30",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 50,
       "sitelinks": 9,
-      "pageviews": 1399
+      "pageviews": 1103
     },
     {
       "wikidata_id": "Q1280713",
@@ -652,7 +704,7 @@
       "avg_visit_minutes": 20,
       "popularity": 33,
       "sitelinks": 3,
-      "pageviews": 321
+      "pageviews": 260
     },
     {
       "wikidata_id": "Q1407296",
@@ -678,7 +730,7 @@
       "avg_visit_minutes": 20,
       "popularity": 46,
       "sitelinks": 3,
-      "pageviews": 912
+      "pageviews": 815
     },
     {
       "wikidata_id": "Q1456792",
@@ -702,8 +754,8 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 3,
-      "sitelinks": 3,
+      "popularity": 4,
+      "sitelinks": 4,
       "pageviews": 0
     },
     {
@@ -785,6 +837,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q1491343",
+      "osm_id": "node/671953740",
+      "name_en": "Gaisberg",
+      "name_pt": null,
+      "description_en": "mountain in Heidelberg, Baden-Württemberg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 49.4031,
+      "lng": 8.7048,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Gaisberg_in_Heidelberg.jpg/960px-Gaisberg_in_Heidelberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Immanuel Giel",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Gaisberg_in_Heidelberg.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Gaisberg (Heidelberg)",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 34,
+      "sitelinks": 5,
+      "pageviews": 293
+    },
+    {
       "wikidata_id": "Q1557230",
       "osm_id": "way/125998745",
       "name_en": "Gutleuthofkapelle",
@@ -837,6 +915,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q1567222",
+      "osm_id": "node/477261206",
+      "name_en": "Hoher Nistler",
+      "name_pt": null,
+      "description_en": "mountain",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 49.44592,
+      "lng": 8.70773,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gedenkstein_Hoher_Nistler.jpg/960px-Gedenkstein_Hoher_Nistler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Cerroramon",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Gedenkstein_Hoher_Nistler.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Hoher Nistler",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 20,
+      "sitelinks": 6,
+      "pageviews": 89
+    },
+    {
       "wikidata_id": "Q1573189",
       "osm_id": "way/92838836",
       "name_en": "St. Bonifatius",
@@ -858,9 +962,35 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 39,
+      "popularity": 41,
       "sitelinks": 5,
-      "pageviews": 502
+      "pageviews": 526
+    },
+    {
+      "wikidata_id": "Q1594011",
+      "osm_id": "node/338507616",
+      "name_en": "Heidelberg old town",
+      "name_pt": "Altstadt",
+      "description_en": "quarter of Heidelberg, Baden-Württemberg, Germany",
+      "description_pt": "Distrito alemão da cidade de Heidelberg",
+      "category": "landmark",
+      "lat": 49.4108,
+      "lng": 8.70639,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Heidelberg_corr.jpg/960px-Heidelberg_corr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Miholz",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Heidelberg_corr.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": "Altstadt (Heidelberg)",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 20,
+      "popularity": 15,
+      "sitelinks": 5,
+      "pageviews": 58
     },
     {
       "wikidata_id": "Q1594062",
@@ -889,6 +1019,32 @@
       "pageviews": 0
     },
     {
+      "wikidata_id": "Q1595132",
+      "osm_id": "node/672138639",
+      "name_en": "Heiligenberg",
+      "name_pt": "Heiligenberg",
+      "description_en": "mountain in Heidelberg, Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 49.4258,
+      "lng": 8.70611,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bismarckplatz_und_Heiligenberg_Heidelberg.jpg/960px-Bismarckplatz_und_Heiligenberg_Heidelberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Immanuel Giel",
+      "image_license": "Public domain",
+      "image_license_url": null,
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Bismarckplatz_und_Heiligenberg_Heidelberg.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Heiligenberg (Heidelberg)",
+      "wikipedia_pt": "Heiligenberg (Heidelberg)",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 64,
+      "sitelinks": 9,
+      "pageviews": 3719
+    },
+    {
       "wikidata_id": "Q1700798",
       "osm_id": "way/171691938",
       "name_en": "Kornmarkt",
@@ -910,9 +1066,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 49,
+      "popularity": 50,
       "sitelinks": 3,
-      "pageviews": 1169
+      "pageviews": 1079
     },
     {
       "wikidata_id": "Q1701506",
@@ -936,15 +1092,15 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 47,
+      "popularity": 48,
       "sitelinks": 2,
-      "pageviews": 1051
+      "pageviews": 927
     },
     {
       "wikidata_id": "Q1733998",
       "osm_id": "way/87436457",
-      "name_en": "Karlstor (Heidelberg)",
-      "name_pt": "Karlstor (Heidelberg)",
+      "name_en": "Karlstor",
+      "name_pt": "Karlstor",
       "description_en": null,
       "description_pt": null,
       "category": "monument",
@@ -964,7 +1120,7 @@
       "avg_visit_minutes": 20,
       "popularity": 5,
       "sitelinks": 4,
-      "pageviews": 31
+      "pageviews": 24
     },
     {
       "wikidata_id": "Q1746087",
@@ -1014,9 +1170,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 50,
+      "popularity": 52,
       "sitelinks": 3,
-      "pageviews": 1336
+      "pageviews": 1257
     },
     {
       "wikidata_id": "Q1788339",
@@ -1066,9 +1222,9 @@
       "opening_hours": "easter-Oct 31: Mo-Fr 14:00-17:00",
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 50,
+      "popularity": 51,
       "sitelinks": 7,
-      "pageviews": 1304
+      "pageviews": 1186
     },
     {
       "wikidata_id": "Q2113901",
@@ -1092,9 +1248,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 550
+      "pageviews": 519
     },
     {
       "wikidata_id": "Q2139635",
@@ -1112,15 +1268,15 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "image_page_url": "https://commons.wikimedia.org/wiki/File:President_Friedrich_Ebert_Memorial.jpg",
       "is_unesco": false,
-      "website": "https://www.ebert-gedenkstaette.de/",
+      "website": "https://ebert-gedenkstaette.de/",
       "wikipedia_en": "President Friedrich Ebert Memorial",
       "wikipedia_pt": null,
       "opening_hours": "Mo-Fr 09:00-18:00; Sa-Su 10:00-18:00; Nov-Mar Mo-Fr 09:00-17:00; Nov-Mar Sa-Su 10:00-17:00",
       "fee": "no",
       "avg_visit_minutes": 90,
-      "popularity": 42,
+      "popularity": 44,
       "sitelinks": 4,
-      "pageviews": 671
+      "pageviews": 643
     },
     {
       "wikidata_id": "Q2231897",
@@ -1274,9 +1430,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 40,
+      "popularity": 41,
       "sitelinks": 4,
-      "pageviews": 555
+      "pageviews": 523
     },
     {
       "wikidata_id": "Q2421205",
@@ -1300,9 +1456,9 @@
       "opening_hours": null,
       "fee": "no",
       "avg_visit_minutes": 30,
-      "popularity": 82,
+      "popularity": 83,
       "sitelinks": 5,
-      "pageviews": 17746
+      "pageviews": 17716
     },
     {
       "wikidata_id": "Q2431829",
@@ -1352,9 +1508,9 @@
       "opening_hours": "We-Sa 14:00-18:00; Su,PH 11:00-18:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 46,
+      "popularity": 52,
       "sitelinks": 3,
-      "pageviews": 950
+      "pageviews": 1330
     },
     {
       "wikidata_id": "Q2551657",
@@ -1406,7 +1562,7 @@
       "avg_visit_minutes": 20,
       "popularity": 35,
       "sitelinks": 3,
-      "pageviews": 385
+      "pageviews": 315
     },
     {
       "wikidata_id": "Q15106417",
@@ -1482,9 +1638,9 @@
       "opening_hours": "Mo off; Tu,Th-Su,PH 11:00-17:00; We 11:00-20:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 57,
+      "popularity": 60,
       "sitelinks": 5,
-      "pageviews": 2349
+      "pageviews": 2492
     },
     {
       "wikidata_id": "Q19628095",
@@ -1508,6 +1664,32 @@
       "opening_hours": "Mar-Sep: We-Su 10:00-19:00; Oct-Dec: We-Su 10:00-16:30; Dec 24 off; Dec 31 off; Jan-Feb: off",
       "fee": "no",
       "avg_visit_minutes": 15,
+      "popularity": 3,
+      "sitelinks": 3,
+      "pageviews": 0
+    },
+    {
+      "wikidata_id": "Q19962237",
+      "osm_id": "node/672138642",
+      "name_en": "Dossenheimer Kopf",
+      "name_pt": null,
+      "description_en": "mountain in Germany",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 49.4580278,
+      "lng": 8.7464167,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Dossenheimer_Kopf.jpg/960px-Dossenheimer_Kopf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Muck",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Dossenheimer_Kopf.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
       "popularity": 3,
       "sitelinks": 3,
       "pageviews": 0
@@ -1560,9 +1742,9 @@
       "opening_hours": "24/7",
       "fee": null,
       "avg_visit_minutes": 20,
-      "popularity": 68,
+      "popularity": 69,
       "sitelinks": 4,
-      "pageviews": 5965
+      "pageviews": 5391
     }
   ]
 }

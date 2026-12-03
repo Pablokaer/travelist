@@ -1,9 +1,61 @@
 {
   "city": "lucerne",
-  "retrieved": "2026-10-03",
-  "pageviews_range": ["20251001", "20260930"],
+  "retrieved": "2026-12-03",
+  "pageviews_range": ["20251201", "20261130"],
   "sources": ["wikidata", "openstreetmap", "wikipedia-pageviews", "wikimedia-commons"],
   "attractions": [
+    {
+      "wikidata_id": "Q14381",
+      "osm_id": "relation/1442399",
+      "name_en": "Lake Lucerne",
+      "name_pt": "Lago dos Quatro Cantões",
+      "description_en": "lake at Lucerne, Switzerland",
+      "description_pt": "lago na Suíça Central",
+      "category": "nature",
+      "lat": 47.0194,
+      "lng": 8.4011,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Vierwaldstaettersee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Ttrainer",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Vierwaldstaettersee.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Lake Lucerne",
+      "wikipedia_pt": "Lago dos Quatro Cantões",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 90,
+      "sitelinks": 60,
+      "pageviews": 50077
+    },
+    {
+      "wikidata_id": "Q16940",
+      "osm_id": null,
+      "name_en": "Rotsee",
+      "name_pt": "Lago Rotsee",
+      "description_en": "lake in Switzerland",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 47.0697222,
+      "lng": 8.3141667,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Rotsee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_author": "Tobias Grosch",
+      "image_license": "CC BY 2.5",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.5",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Rotsee.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Rotsee",
+      "wikipedia_pt": "Lago Rotsee",
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 45,
+      "sitelinks": 17,
+      "pageviews": 2126
+    },
     {
       "wikidata_id": "Q25225",
       "osm_id": "way/396669328",
@@ -27,8 +79,34 @@
       "fee": null,
       "avg_visit_minutes": 20,
       "popularity": 87,
-      "sitelinks": 32,
-      "pageviews": 42679
+      "sitelinks": 33,
+      "pageviews": 39535
+    },
+    {
+      "wikidata_id": "Q43246",
+      "osm_id": "node/26863095",
+      "name_en": "Bürgenstock",
+      "name_pt": null,
+      "description_en": "mountain with hotel complex on Lake Lucerne in Ennetbürgen and Stansstad in the canton of Nidwalden, Switzerland",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 47.0003056,
+      "lng": 8.3983889,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Prise_de_vue_de_Vitznau_01_-_B%C3%BCrgenstock.jpg/960px-Prise_de_vue_de_Vitznau_01_-_B%C3%BCrgenstock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Oblic",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Prise_de_vue_de_Vitznau_01_-_B%C3%BCrgenstock.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": "Bürgenstock",
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 76,
+      "sitelinks": 19,
+      "pageviews": 19298
     },
     {
       "wikidata_id": "Q665311",
@@ -52,9 +130,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 56,
+      "popularity": 55,
       "sitelinks": 9,
-      "pageviews": 4665
+      "pageviews": 4348
     },
     {
       "wikidata_id": "Q665447",
@@ -78,9 +156,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 63,
+      "popularity": 62,
       "sitelinks": 13,
-      "pageviews": 7761
+      "pageviews": 7229
     },
     {
       "wikidata_id": "Q670595",
@@ -106,7 +184,7 @@
       "avg_visit_minutes": 90,
       "popularity": 60,
       "sitelinks": 15,
-      "pageviews": 6438
+      "pageviews": 5922
     },
     {
       "wikidata_id": "Q675515",
@@ -132,7 +210,7 @@
       "avg_visit_minutes": 30,
       "popularity": 65,
       "sitelinks": 16,
-      "pageviews": 9129
+      "pageviews": 8637
     },
     {
       "wikidata_id": "Q680284",
@@ -158,7 +236,7 @@
       "avg_visit_minutes": 20,
       "popularity": 57,
       "sitelinks": 10,
-      "pageviews": 4951
+      "pageviews": 4753
     },
     {
       "wikidata_id": "Q688214",
@@ -184,7 +262,33 @@
       "avg_visit_minutes": 20,
       "popularity": 100,
       "sitelinks": 25,
-      "pageviews": 107191
+      "pageviews": 102569
+    },
+    {
+      "wikidata_id": "Q1224233",
+      "osm_id": "node/2731948681",
+      "name_en": "Dietschiberg",
+      "name_pt": null,
+      "description_en": null,
+      "description_pt": null,
+      "category": "nature",
+      "lat": 47.065316,
+      "lng": 8.341298,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Dietschiberg_Hombrig_h%C3%B6chster_Punkt.jpg/960px-Dietschiberg_Hombrig_h%C3%B6chster_Punkt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "Huku15",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Dietschiberg_Hombrig_h%C3%B6chster_Punkt.jpg",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 4,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q1257952",
@@ -234,9 +338,9 @@
       "opening_hours": "Tu-Su 10:00-17:00; Mo off",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 29,
+      "popularity": 26,
       "sitelinks": 4,
-      "pageviews": 679
+      "pageviews": 560
     },
     {
       "wikidata_id": "Q1450270",
@@ -346,9 +450,9 @@
       "wikidata_id": "Q1792543",
       "osm_id": "node/507115898",
       "name_en": "Kunstmuseum Luzern",
-      "name_pt": null,
+      "name_pt": "Kunstmuseum de Lucerna",
       "description_en": "art museum and museum collection in the city of Lucerne, Switzerland",
-      "description_pt": null,
+      "description_pt": "museu de arte em Lucerna, Suíça",
       "category": "museum",
       "lat": 47.0502778,
       "lng": 8.3119444,
@@ -366,7 +470,7 @@
       "avg_visit_minutes": 90,
       "popularity": 43,
       "sitelinks": 3,
-      "pageviews": 1934
+      "pageviews": 1766
     },
     {
       "wikidata_id": "Q1910595",
@@ -442,9 +546,35 @@
       "opening_hours": "Apr-Oct: Mo-Su,PH 10:00-18:00; Nov-Mar: Mo-Su,PH 11:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 51,
+      "popularity": 50,
       "sitelinks": 5,
-      "pageviews": 3248
+      "pageviews": 3044
+    },
+    {
+      "wikidata_id": "Q2301829",
+      "osm_id": "node/1227248043",
+      "name_en": "Sonnenberg",
+      "name_pt": null,
+      "description_en": "mountain in Kriens, Switzerland",
+      "description_pt": null,
+      "category": "nature",
+      "lat": 47.042882,
+      "lng": 8.264693,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Kriens_3.tiff/lossy-page1-960px-Kriens_3.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_author": "chrisaliv",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Kriens_3.tiff",
+      "is_unesco": false,
+      "website": null,
+      "wikipedia_en": null,
+      "wikipedia_pt": null,
+      "opening_hours": null,
+      "fee": null,
+      "avg_visit_minutes": 90,
+      "popularity": 4,
+      "sitelinks": 3,
+      "pageviews": 0
     },
     {
       "wikidata_id": "Q2551817",
@@ -520,9 +650,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 22,
+      "popularity": 23,
       "sitelinks": 5,
-      "pageviews": 439
+      "pageviews": 449
     },
     {
       "wikidata_id": "Q7930499",
@@ -546,9 +676,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 45,
-      "popularity": 64,
+      "popularity": 65,
       "sitelinks": 7,
-      "pageviews": 8561
+      "pageviews": 8588
     },
     {
       "wikidata_id": "Q15261844",
@@ -572,9 +702,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 90,
-      "popularity": 56,
+      "popularity": 58,
       "sitelinks": 3,
-      "pageviews": 4653
+      "pageviews": 5286
     },
     {
       "wikidata_id": "Q17326297",
@@ -650,9 +780,9 @@
       "opening_hours": "Tu-Su 10:00-17:00",
       "fee": "yes",
       "avg_visit_minutes": 90,
-      "popularity": 49,
+      "popularity": 48,
       "sitelinks": 6,
-      "pageviews": 2811
+      "pageviews": 2552
     },
     {
       "wikidata_id": "Q29522346",
@@ -702,9 +832,9 @@
       "opening_hours": null,
       "fee": null,
       "avg_visit_minutes": 30,
-      "popularity": 7,
+      "popularity": 9,
       "sitelinks": 3,
-      "pageviews": 150
+      "pageviews": 163
     },
     {
       "wikidata_id": "Q106666200",
@@ -808,7 +938,7 @@
       "avg_visit_minutes": 90,
       "popularity": 5,
       "sitelinks": 2,
-      "pageviews": 128
+      "pageviews": 124
     }
   ]
 }
