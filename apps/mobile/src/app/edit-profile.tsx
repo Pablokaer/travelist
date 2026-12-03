@@ -30,6 +30,7 @@ function EditProfileForm({ profile }: { profile: Profile }) {
       language: profile.language,
       units: profile.units,
       homeCountry: profile.homeCountry ?? '',
+      home: profile.home,
       nationalities: profile.nationalities,
       passportExpiry: profile.passportExpiry,
     },

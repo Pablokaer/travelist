@@ -23,6 +23,22 @@ export const nicknameSchema = z
 export const emailSchema = z.email({ message: 'validation.email' });
 export const passwordSchema = z.string().min(8, { message: 'validation.passwordLength' });
 
+/**
+ * Home city and the airport the traveller flies from ("When to travel?" plan); null until
+ * chosen. The place is the traveller's home (the airport's city when picked); the airport may be
+ * another nearby one. The DB checks the code against `airports`.
+ * @example homeAirportSchema.parse({ iata: 'VCP', placeName: ' Campinas ' }) // { iata: 'VCP', placeName: 'Campinas' }
+ */
+export const homeAirportSchema = z
+  .object({
+    iata: z.string().regex(/^[A-Z]{3}$/, { message: 'validation.airport' }),
+    placeName: z.string().trim().min(1, { message: 'validation.required' }).max(120, {
+      message: 'validation.tooLong',
+    }),
+  })
+  .nullable();
+export type HomeAirport = z.infer<typeof homeAirportSchema>;
+
 /** Email or nickname: nicknames never contain "@" (see `nicknameSchema`). */
 export const signInSchema = z.object({
   login: z.string().trim().min(1, { message: 'validation.required' }),
@@ -33,6 +49,7 @@ export const signUpSchema = z.object({
   nickname: nicknameSchema,
   email: emailSchema,
   password: passwordSchema,
+  home: homeAirportSchema,
 });
 export const magicLinkSchema = z.object({ email: emailSchema });
 /** "Forgot password?": the address the reset link goes to (D-066). */
@@ -61,6 +78,7 @@ export const profileFormSchema = z.object({
   language: languageSchema,
   units: unitsSchema,
   homeCountry: countryCodeSchema,
+  home: homeAirportSchema,
   nationalities: nationalitiesSchema,
   passportExpiry: isoDateSchema.nullable(),
 });
@@ -69,6 +87,6 @@ export type ProfileForm = z.infer<typeof profileFormSchema>;
 /** Onboarding steps validate subsets of the profile. */
 export const onboardingStepSchemas = [
   profileFormSchema.pick({ displayName: true, nickname: true, language: true, units: true }),
-  profileFormSchema.pick({ homeCountry: true, nationalities: true }),
+  profileFormSchema.pick({ homeCountry: true, home: true, nationalities: true }),
   profileFormSchema.pick({ passportExpiry: true }),
 ] as const;

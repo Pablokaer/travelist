@@ -79,6 +79,14 @@
     "search": "Search countries",
     "noResults": "No countries match your search."
   },
+  "airportPicker": {
+    "choose": "Choose a city",
+    "change": "Change",
+    "remove": "Remove",
+    "search": "Search a city, airport or code",
+    "typeMore": "Type at least 2 letters.",
+    "noResults": "No airport matches your search."
+  },
   "explore": {
     "title": "Where to next?",
     "subtitle": "Pick a destination to see what to know before you go, explore attractions and plan a walking route.",
@@ -474,7 +482,11 @@
     },
     "avoidTitle": "Countries I do not want to visit",
     "avoidNone": "None yet. You can rule countries out when you plan a trip.",
-    "avoidRemove": "Stop avoiding {{country}}"
+    "avoidRemove": "Stop avoiding {{country}}",
+    "home": "City you live in",
+    "homeHint": "Optional. Used to estimate airfares from the airport you fly from.",
+    "homeAirport": "Airport you fly from",
+    "homeAirportHint": "Pick another one if you usually fly from a nearby airport."
   },
   "about": {
     "title": "About",
@@ -490,6 +502,7 @@
       "ors": "Walking routes © openrouteservice.org by HeiGIT",
       "openMeteo": "Weather data by Open-Meteo.com (CC BY 4.0)",
       "passportIndex": "Visa data from the passport-index-dataset (MIT)",
+      "ourAirports": "Airports from OurAirports (public domain)",
       "canada": "Travel advisories from the Government of Canada (Open Government Licence – Canada)",
       "fx": "Exchange rates from Frankfurter (European Central Bank) and ExchangeRate-API"
     },
@@ -514,7 +527,8 @@
     "tripPasswordLength": "Use 4 to 72 characters",
     "time": "Use HH:MM, 24-hour (e.g. 09:30).",
     "timeNeedsDate": "Choose a date for this time.",
-    "startInPast": "Choose a date and time in the future."
+    "startInPast": "Choose a date and time in the future.",
+    "airport": "Choose an airport from the list"
   },
   "errors": {
     "generic": "Something went wrong. Please try again.",

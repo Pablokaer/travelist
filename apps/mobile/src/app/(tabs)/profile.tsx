@@ -104,6 +104,11 @@ export default function ProfileScreen() {
                 value={p.homeCountry ? name(p.homeCountry) : '–'}
               />
               <ListRow
+                icon="flight"
+                label={t('profile.home')}
+                value={p.home ? `${p.home.placeName} (${p.home.iata})` : '–'}
+              />
+              <ListRow
                 icon="passport"
                 label={t('profile.passportExpiry')}
                 value={p.passportExpiry ? formatDate(p.passportExpiry, lang) : t('profile.notSet')}

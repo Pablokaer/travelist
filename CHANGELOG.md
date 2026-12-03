@@ -28,6 +28,7 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
 
 ### Added
 
+- **Home city** (D-090): an optional **City you live in** at sign-up, in onboarding step 2 and in Edit profile. It is searched by city, airport or code among airports with scheduled flights. The airport you fly from can be changed while the city stays (Campinas → GRU), and the Profile tab shows "Campinas (VCP)". This is phase 1 of the "When to travel?" plan; currency comes next. New table `airports`, columns `profiles.home_place_name` and `home_airport_iata`, and pipeline command `airports` (OurAirports, public domain). About lists OurAirports.
 - **Plan trip** (D-085), ported from the TravelisHachtoberfest fork:
   - An interview of ten questions, one at a time: where you start, the date, how long, how far, countries to avoid, weather, attractions, the kind of city, and two follow-ups written by the AI.
   - A shortlist built by code within your distance and month, then ordered by **OpenAI** with a reason per city, and **"About €50 a day"** for food and drinks.

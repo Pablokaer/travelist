@@ -18,6 +18,25 @@ export type Database = {
                   Relationships: [
                     
                   ]
+                },"airports": {
+                  Row: {
+                    "city": string,"country_code": string,"iata": string,"kind": string,"location": unknown,"name": string,"search_key": string
+                  }
+                  Insert: {
+                    "city"?: string,"country_code": string,"iata": string,"kind": string,"location": unknown,"name": string,"search_key": string
+                  }
+                  Update: {
+                    "city"?: string,"country_code"?: string,"iata"?: string,"kind"?: string,"location"?: unknown,"name"?: string,"search_key"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "airports_country_code_fkey"
+      columns: ["country_code"]
+isOneToOne: false
+      referencedRelation: "countries"
+      referencedColumns: ["code"]
+    }
+                  ]
                 },"attraction_review_totals": {
                   Row: {
                     "attraction_id": string,"rating_sum": number,"review_count": number
@@ -333,15 +352,22 @@ isOneToOne: false
                   ]
                 },"profiles": {
                   Row: {
-                    "avatar_path": string | null,"avoid_countries": (string)[],"created_at": string,"display_name": string | null,"home_country": string | null,"id": string,"language": string,"nickname": string | null,"onboarded_at": string | null,"passport_expiry": string | null,"public_id": string,"theme": string,"units": string,"updated_at": string,"welcome_email_sent_at": string | null
+                    "avatar_path": string | null,"avoid_countries": (string)[],"created_at": string,"display_name": string | null,"home_airport_iata": string | null,"home_country": string | null,"home_place_name": string | null,"id": string,"language": string,"nickname": string | null,"onboarded_at": string | null,"passport_expiry": string | null,"public_id": string,"theme": string,"units": string,"updated_at": string,"welcome_email_sent_at": string | null
                   }
                   Insert: {
-                    "avatar_path"?: string | null,"avoid_countries"?: (string)[],"created_at"?: string,"display_name"?: string | null,"home_country"?: string | null,"id": string,"language"?: string,"nickname"?: string | null,"onboarded_at"?: string | null,"passport_expiry"?: string | null,"public_id"?: string,"theme"?: string,"units"?: string,"updated_at"?: string,"welcome_email_sent_at"?: string | null
+                    "avatar_path"?: string | null,"avoid_countries"?: (string)[],"created_at"?: string,"display_name"?: string | null,"home_airport_iata"?: string | null,"home_country"?: string | null,"home_place_name"?: string | null,"id": string,"language"?: string,"nickname"?: string | null,"onboarded_at"?: string | null,"passport_expiry"?: string | null,"public_id"?: string,"theme"?: string,"units"?: string,"updated_at"?: string,"welcome_email_sent_at"?: string | null
                   }
                   Update: {
-                    "avatar_path"?: string | null,"avoid_countries"?: (string)[],"created_at"?: string,"display_name"?: string | null,"home_country"?: string | null,"id"?: string,"language"?: string,"nickname"?: string | null,"onboarded_at"?: string | null,"passport_expiry"?: string | null,"public_id"?: string,"theme"?: string,"units"?: string,"updated_at"?: string,"welcome_email_sent_at"?: string | null
+                    "avatar_path"?: string | null,"avoid_countries"?: (string)[],"created_at"?: string,"display_name"?: string | null,"home_airport_iata"?: string | null,"home_country"?: string | null,"home_place_name"?: string | null,"id"?: string,"language"?: string,"nickname"?: string | null,"onboarded_at"?: string | null,"passport_expiry"?: string | null,"public_id"?: string,"theme"?: string,"units"?: string,"updated_at"?: string,"welcome_email_sent_at"?: string | null
                   }
                   Relationships: [
+                    {
+      foreignKeyName: "profiles_home_airport_iata_fkey"
+      columns: ["home_airport_iata"]
+isOneToOne: false
+      referencedRelation: "airports"
+      referencedColumns: ["iata"]
+    },
                     {
       foreignKeyName: "profiles_home_country_fkey"
       columns: ["home_country"]

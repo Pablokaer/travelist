@@ -103,6 +103,7 @@ Everything except the landing page, the About page and shared walk list links re
   - Sign-up checks it is free before creating the account ("This nickname is taken. Try another."). A nickname taken meanwhile is left empty rather than failing the sign-up.
   - Google, Apple and magic-link sign-ups, and accounts from before nicknames, choose one in onboarding step 1. It can be changed in Edit profile.
   - The Profile tab shows `@nickname · email`. In the walk group chat every message shows its author's `@nickname`: your own replace "You", and without a nickname the chat keeps the name or "You".
+- The sign-up form has an optional **City you live in** field (D-090, see [Onboarding and profile](#2-onboarding-and-profile)), saved with the account; an airport code the database does not know is dropped instead of failing the sign-up.
 - The sign-up form has a **Language** field (EN/PT, English by default); the screen switches at once and the choice is saved with the account (D-086). The sign-in screen has an EN/PT switch in its footer; both have a link to About.
 
 ### 2. Onboarding and profile
@@ -110,7 +111,11 @@ Everything except the landing page, the About page and shared walk list links re
 **Onboarding** (`onboarding.tsx`) runs once, right after the first sign-in, in 2 steps. Each step is validated before moving on:
 
 1. **Name and preferences** — display name, language (EN/PT), units (metric/imperial).
-2. **Nationalities and home country** — 1 to 5 nationalities (no duplicates) and the home country. Nationalities drive the visa and passport checks; the home country drives power (plugs/voltage) and currency comparison.
+2. **Nationalities and home country** — 1 to 5 nationalities (no duplicates) and the home country. Nationalities drive the visa and passport checks; the home country drives power (plugs/voltage) and currency comparison. Then the optional **City you live in** (D-090):
+   - **Choose a city** opens a search over airports with scheduled flights (`features/profile/home-airport-field.tsx`, `airport-search-sheet.tsx`). The search matches the city, the airport name or the IATA code, without accents ("sao paulo", "GRU"), from the second letter, with up to 20 results: an exact code first, then larger airports. "Type at least 2 letters." / "No airport matches your search."
+   - Picking one sets the home city (the airport's city) and the **Airport you fly from**.
+   - **Change** picks another airport and keeps the city (live in Campinas, fly from GRU). **Remove** clears both.
+   - It is the origin of the airfare estimates planned in [docs/plans/when-to-travel.md](./docs/plans/when-to-travel.md).
 
 The passport expiry date is not asked here (D-069): the passport is assumed valid. It can still be added in **Edit profile** (optional `YYYY-MM-DD`; only the date is stored — never passport numbers or scans).
 
@@ -118,7 +123,7 @@ Finishing sets `onboarded_at`, which unlocks the main app.
 
 **Profile tab** (`(tabs)/profile.tsx`):
 
-- Shows the profile photo (or the initials), name, email, nationalities, home country and passport expiry.
+- Shows the profile photo (or the initials), name, email, nationalities, home country, home city with its airport ("Campinas (VCP)", or "–") and passport expiry.
 - **Edit profile** (`edit-profile.tsx`) — **Profile photo** first, then the same fields as onboarding on one screen.
 - **Profile photo** (D-039, `features/profile/profile-photo-editor.tsx`) — **Add photo** / **Change photo** opens the photo library: the native crop on iOS/Android, a file dialog on web. The app keeps the centre square, resizes it to 512 × 512 and uploads it as JPEG. **Remove photo** goes back to the initials. Changes apply at once, not with Save, and the old file is deleted. The photo is shown on the profile and next to the user's reviews, and anyone can see it (the note under the buttons says so). If photo library access is denied, the app says to allow it in Settings. **Delete account** also deletes the user's photos.
 - **Language**, **Units** and **Theme** (Light / Dark) switches — applied instantly and saved to the profile.
@@ -310,7 +315,7 @@ First version of subscriptions; **no payment yet** (no checkout, billing or prov
 
 ### 9. About / data sources
 
-`about.tsx` (reachable from Profile and from the sign-in / sign-up footer) lists the data sources and licences — OpenStreetMap, Wikidata, Wikimedia Commons, Wikipedia pageviews, Wikipedia (city descriptions), OpenFreeMap, openrouteservice, Open-Meteo, passport-index, Government of Canada, FX providers — and the app version. Details in [docs/DATA_SOURCES.md](./docs/DATA_SOURCES.md).
+`about.tsx` (reachable from Profile and from the sign-in / sign-up footer) lists the data sources and licences — OpenStreetMap, Wikidata, Wikimedia Commons, Wikipedia pageviews, Wikipedia (city descriptions), OpenFreeMap, openrouteservice, Open-Meteo, passport-index, OurAirports, Government of Canada, FX providers — and the app version. Details in [docs/DATA_SOURCES.md](./docs/DATA_SOURCES.md).
 
 ---
 
@@ -408,7 +413,7 @@ Request/response schemas live in `packages/shared/src/schemas` and are copied in
 
 ### Tables
 
-- **Reference (read-only for clients, written by the pipeline seeds):** `countries`, `cities`, `attractions` (PostGIS `geography`), `visa_requirements`, `api_cache` (service role only).
+- **Reference (read-only for clients, written by the pipeline seeds):** `countries`, `airports` (D-090: IATA code, name, city, country, `geography` point, `kind` large/medium/small, accent-free `search_key`; readable signed out for sign-up), `cities`, `attractions` (PostGIS `geography`), `visa_requirements`, `api_cache` (service role only).
 - **Notable people (D-071):** `notable_people` (city → Wikidata id, primary key both; names and descriptions EN/PT, `categories` text[] — at least one of `history`, `writer`, `music`, `art` —, birth/death year (negative BCE), `born_here`, `died_here`, Commons photo and credit, Wikipedia titles, `sitelinks` as fame). Readable by everyone, written only by the seed (`50_people.sql` empties and refills it), cascades with the city.
 - **Reference data additions:** `cities.summary_en`, `summary_pt`, `wikipedia_en`, `wikipedia_pt` — the city's Wikipedia introduction and article titles (D-036) — and `history_en`, `history_pt`, the History excerpt (D-070), readable by everyone like the rest of `cities`. `attractions.summary_en`, `summary_pt`, `history_en`, `history_pt`: the attraction article's introduction and History excerpt (D-070; titles were already in `wikipedia_*`).
 - **Trip planner reference data (D-084):** `city_climate` (city × month: mean and maximum temperature, rain, snow, sunshine hours; Open-Meteo normals), `city_facts` (population, founding year, OpenStreetMap beaches), `city_prices` (ten everyday prices in euros, modelled; `big_mac_is_real`, `price_level`) and the view `city_profiles` (attraction counts per category and UNESCO). Readable by everyone, written only by the seeds `70`–`90`, cascade with the city.
@@ -418,6 +423,7 @@ Request/response schemas live in `packages/shared/src/schemas` and are copied in
 - **Saved lists:** `saved_trips` (user → trip, unique; both sides cascade). RLS: users read and delete their own rows and insert only for shared lists that are not theirs (D-035).
 - **Meetups:** `trips.starts_at` (optional; a trigger sets `trip_date` to its day in the city's time zone) and `walk_attendees` (trip → user, unique; both sides cascade). RLS: users see and delete their own attendance and join through `set_walk_attendance` (idempotent; any public list that is not theirs, D-044); counts come from `list_walklists` / `shared_trip` (D-041). Each join or leave is announced on the private Realtime topic `walk-people:<trip id>`, which only chat members may receive (a policy on `realtime.messages`, D-061).
 - **Plans and subscriptions (D-047):** `plans` (id, price in cents, currency, billing interval, `max_lists`, `max_items_per_list` — null = unlimited —, `can_delete_lists`, one `is_default`), readable by everyone, written only by migrations; `subscriptions` (user → plan, `status` `active` / `cancelled` / `expired` / `past_due`, `started_at`, `current_period_end`, `cancelled_at`, `provider`, `provider_subscription_id`; one row per subscription, so history is kept), users read their own, only the service role writes. Only an `active`, unexpired subscription grants its plan today (`subscription_grants_plan`, the one place to change). No plan limits are enforced (D-065): the limit triggers and `plan_allows_deleting_lists` were dropped, the `trips` delete policy is owner-only, and the Free row is unlimited.
+- **Home city (D-090):** `profiles.home_airport_iata` (→ `airports`, set null if the airport goes) and `profiles.home_place_name` (1–120 characters); both null until chosen. `handle_new_user` reads `home_airport_iata` and `home_place_name` from the sign-up metadata and drops an unknown code with its place.
 - **Nicknames (D-048):** `profiles.nickname` (unique; check `^[a-z0-9_]{3,20}$`; null until chosen). `nickname_login_failures` (nickname, time) feeds the sign-in throttle. It has RLS on, no policies and no grants, and rows older than a day are deleted on the next attempt.
 - **Public profiles:** `profiles.public_id` (random, unique) identifies a traveller in links; `list_reviews` and `list_walk_messages` return it as `author_public_id`, and `public_profile` shows only public fields. The account id never leaves the database (D-045).
 - **Group chat:** `walk_messages` (trip → author → body, 1–1000 characters, trimmed; cascades with the trip and the user). RLS: members (organiser, or going to a public list) read and insert as themselves; no update or delete. In the `supabase_realtime` publication, so members receive inserts instantly (D-043).
@@ -755,6 +761,7 @@ Providers sit behind small function types (`RoutingProvider`, the checklist prov
 | `people --region europe \| --city <slug> \| --all`           | Notable people born (P19) or died (P20) in each city with ≥ 20 sitelinks; details and occupation → category roots from Wikidata, photos from Commons; at most 12 per category and 40 per city → `data/people/<slug>.json`, `50_people.sql` (D-071) |
 | `attraction-texts --region europe \| --city <slug> \| --all` | Wikipedia introduction and History excerpt EN/PT of each attraction with an article → `data/attraction_texts/<slug>.json`, `40_attractions.sql` (D-070)                                                                                            |
 | `visa`                                                       | passport-index dataset → `30_visa.sql`                                                                                                                                                                                                             |
+| `airports`                                                   | OurAirports `airports.csv` → airports with scheduled service and an IATA code (large, medium, small) in a known country → `data/airports.csv`, `15_airports.sql` (D-090)                                                                           |
 | `climate --city <slug> \| --all [--refresh]`                 | monthly climate normals (Open-Meteo archive, ERA5) → `data/climate/<slug>.json` → `70_city_climate.sql` (D-084)                                                                                                                                    |
 | `facts --city <slug> \| --all [--refresh]`                   | population and founding year (Wikidata), beaches (OpenStreetMap) → `data/facts/<slug>.json` → `80_city_facts.sql` (D-084)                                                                                                                          |
 | `prices --city <slug> \| --all [--refresh]`                  | estimated everyday prices (reference basket × World Bank price level, Big Mac index) → `data/prices/<slug>.json` → `90_city_prices.sql` (D-084)                                                                                                    |

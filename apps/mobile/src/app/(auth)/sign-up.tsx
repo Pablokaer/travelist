@@ -8,6 +8,7 @@ import type { z } from 'zod';
 import { Button } from '@/components/button';
 import { TextField } from '@/components/text-field';
 import { nicknameAvailable, signUp } from '@/features/auth/api';
+import { HomeAirportField } from '@/features/profile/home-airport-field';
 import {
   AuthFooter,
   AuthLayout,
@@ -30,7 +31,7 @@ export default function SignUpScreen() {
     setError: setFieldError,
   } = useForm<Form>({
     resolver: zodResolver(signUpSchema),
-    defaultValues: { displayName: '', nickname: '', email: '', password: '' },
+    defaultValues: { displayName: '', nickname: '', email: '', password: '', home: null },
   });
 
   const onSubmit = handleSubmit(async (form) => {
@@ -136,6 +137,17 @@ export default function SignUpScreen() {
             textContentType="newPassword"
             onSubmitEditing={onSubmit}
             testID="password"
+          />
+        )}
+      />
+      <Controller
+        control={control}
+        name="home"
+        render={({ field, fieldState }) => (
+          <HomeAirportField
+            value={field.value}
+            onChange={field.onChange}
+            error={fieldState.error?.message}
           />
         )}
       />

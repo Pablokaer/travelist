@@ -32,6 +32,7 @@ const profile: Profile = {
   displayName: null,
   nickname: null,
   homeCountry: null,
+  home: null,
   language: 'en',
   units: 'metric',
   theme: 'light',

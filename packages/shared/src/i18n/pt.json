@@ -79,6 +79,14 @@
     "search": "Pesquisar países",
     "noResults": "Nenhum país corresponde à pesquisa."
   },
+  "airportPicker": {
+    "choose": "Escolher cidade",
+    "change": "Trocar",
+    "remove": "Remover",
+    "search": "Busque uma cidade, aeroporto ou código",
+    "typeMore": "Digite pelo menos 2 letras.",
+    "noResults": "Nenhum aeroporto encontrado."
+  },
   "explore": {
     "title": "Para onde vamos?",
     "subtitle": "Escolha um destino para saber do que você precisa antes de viajar, explorar atrações e planejar um roteiro a pé.",
@@ -474,7 +482,11 @@
     },
     "avoidTitle": "Países que não quero visitar",
     "avoidNone": "Nenhum ainda. Você pode excluir países ao planejar uma viagem.",
-    "avoidRemove": "Deixar de evitar {{country}}"
+    "avoidRemove": "Deixar de evitar {{country}}",
+    "home": "Cidade onde você mora",
+    "homeHint": "Opcional. Usada para estimar o preço das passagens a partir do aeroporto de onde você sai.",
+    "homeAirport": "Aeroporto de partida",
+    "homeAirportHint": "Escolha outro se você costuma sair de um aeroporto próximo."
   },
   "about": {
     "title": "Sobre",
@@ -490,6 +502,7 @@
       "ors": "Rotas a pé © openrouteservice.org by HeiGIT",
       "openMeteo": "Dados meteorológicos por Open-Meteo.com (CC BY 4.0)",
       "passportIndex": "Dados de vistos do passport-index-dataset (MIT)",
+      "ourAirports": "Aeroportos do OurAirports (domínio público)",
       "canada": "Alertas de viagem do Governo do Canadá (Open Government Licence – Canada)",
       "fx": "Câmbios do Frankfurter (Banco Central Europeu) e ExchangeRate-API"
     },
@@ -514,7 +527,8 @@
     "tripPasswordLength": "Use de 4 a 72 caracteres",
     "time": "Use HH:MM, 24 horas (ex.: 09:30).",
     "timeNeedsDate": "Escolha uma data para este horário.",
-    "startInPast": "Escolha uma data e um horário no futuro."
+    "startInPast": "Escolha uma data e um horário no futuro.",
+    "airport": "Escolha um aeroporto da lista"
   },
   "errors": {
     "generic": "Algo deu errado. Tente novamente.",

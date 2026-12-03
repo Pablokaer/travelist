@@ -23,7 +23,7 @@ import { useTheme } from '@/theme/use-theme';
 // The passport expiry step was removed: the passport is assumed valid (still editable in the profile).
 const STEP_FIELDS = [
   ['displayName', 'nickname', 'language', 'units'],
-  ['nationalities', 'homeCountry'],
+  ['nationalities', 'homeCountry', 'home'],
 ] as const satisfies readonly (readonly (keyof ProfileForm)[])[];
 
 export default function OnboardingScreen() {
@@ -41,6 +41,7 @@ export default function OnboardingScreen() {
       language: (i18n.resolvedLanguage as Language) ?? DEFAULT_LANGUAGE,
       units: profile.data?.units ?? 'metric',
       homeCountry: profile.data?.homeCountry ?? '',
+      home: profile.data?.home ?? null,
       nationalities: profile.data?.nationalities ?? [],
       passportExpiry: profile.data?.passportExpiry ?? null,
     },
