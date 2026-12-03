@@ -13,6 +13,7 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
 
 ### Changed
 
+- **Data refresh** (D-089): the monthly run now refreshes the attractions of one third of the cities, chosen by the month (`ingest --all --part K/3`), so each city's attractions are refreshed once every three months. Refreshing all 198 cities took about four hours and the run of 2026-12-01 was cancelled at the 150-minute limit after 118 cities. Countries, visa rules and city texts are still refreshed every month. New option `ingest --all --part K/N`.
 - **Plan trip is "In development"** (D-087): its tabs (Plan trip and Future trips) show an **In development** badge, and only the emails in the server's `PLAN_ALLOWED_EMAILS` can use them. Everyone else sees the tabs locked with "This feature is still in development", and the `plan` function answers them `403 plan_in_development`; the **Countries to avoid** section of the profile is hidden for them. New route `POST /plan/access` → `{ allowed }`.
 - The planner's model is now **`gpt-5.4-nano`** instead of `gpt-4.1-mini` (D-087): cheaper, and enough for short questions that code checks. `gpt-4.1-nano` is deprecated by OpenAI (HTTP 404) and `gpt-5-nano` refuses the `temperature` the planner sends.
 - The planner's AI writes Portuguese in **Brazilian Portuguese** instead of European Portuguese (D-087).

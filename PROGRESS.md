@@ -281,6 +281,12 @@ Every page of the static export has its own title, description, canonical URL an
   - The stale `node-forge` ignore was removed (it had a fix that the override already installs).
 - **Verified:** Deno checklist 36 tests, `node --test scripts/*.test.mjs` 33, the new script against GitHub's API (no new fix), actionlint on both workflows.
 
+## 2026-12-03 — Data refresh: attractions rotate by thirds (D-089)
+
+- **Why:** the monthly Data refresh failed: all 198 cities' attractions needed about four hours (wikimedia.org 429s), and the run of 2026-12-01 was cancelled at the 150-minute limit after 118 cities.
+- **Done:** `ingest --all --part K/N` (by sorted slug); the workflow ingests part `month % 3`, so each city is refreshed once a quarter in a run of about 85 minutes. Countries, visa rules and city texts stay monthly.
+- **Verified:** pipeline tests (264), the new `test_rotation.py`, bad `--part` values rejected with their value.
+
 ## Remaining (M5 and launch)
 
 - Native iOS/Android runs not verified here: this machine has no Xcode/Android SDK. Build with `expo run:ios|android` or EAS (`eas.json` included).

@@ -793,3 +793,18 @@ Non-trivial choices made while building Wayfarer. Format: context → decision �
 - **Trade-offs:**
   - Readers in Portugal now get Brazilian Portuguese.
   - Data texts are unchanged: city and attraction names and Wikipedia excerpts stay as their sources write them, in either variant.
+
+## D-089 — The monthly data refresh ingests one third of the cities' attractions
+
+- **Context:** `ingest --all --jobs 3` for 198 cities needed about four hours on GitHub's runners, most of it waiting out wikimedia.org 429s. The Data refresh of 2026-12-01 was cancelled at its 150-minute limit after 118 cities, so no pull request opened and countries, visa rules and city texts were not refreshed either.
+- **Decision:**
+  - `ingest --all --part K/N` ingests only part K (0-based) of N, picking every Nth city by sorted slug, so reordering `cities.yaml` does not reshuffle the parts.
+  - The workflow ingests part `month % 3`: one third (about 66 cities, about 85 minutes) per month, every city once every three months. Countries, visa rules and city texts stay monthly.
+  - The cities not ingested keep their committed files, so the data gate sees them unchanged.
+- **Alternatives:**
+  - A longer timeout (up to six hours): rejected, as a run that long is fragile and keeps hitting the rate limits.
+  - More cities at once (`--jobs`): rejected, since the 429s come from the same hosts and would only grow.
+  - One job per dataset or per region in parallel: rejected for the same reason.
+- **Trade-offs:**
+  - An attraction's data can be up to three months old instead of one; attraction texts, photos and rankings change slowly.
+  - A new city is still ingested by hand when added, not left to the rotation.
