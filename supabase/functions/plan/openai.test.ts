@@ -20,6 +20,16 @@ Deno.test('the request carries the key, the model and a strict JSON schema', asy
   assertEquals(body.response_format.json_schema.strict, true);
 });
 
+Deno.test('without OPENAI_MODEL the model is gpt-5.4-nano (D-087)', async () => {
+  const fake = new FakeFetch(() => completion(JSON.stringify(goodQuestion)));
+  await new OpenAiChatModel({ apiKey: 'sk-test', fetch: fake.fn }).complete(
+    [],
+    questionSchema(),
+    0,
+  );
+  assertEquals(JSON.parse(String(fake.requests[0]!.init.body)).model, 'gpt-5.4-nano');
+});
+
 Deno.test('an HTTP error becomes a ModelError with the status', async () => {
   const fake = new FakeFetch(() => new Response('{"error":"bad key"}', { status: 401 }));
   const model = new OpenAiChatModel({ apiKey: 'sk-bad', fetch: fake.fn });
