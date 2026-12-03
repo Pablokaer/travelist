@@ -289,6 +289,7 @@ Every page of the static export has its own title, description, canonical URL an
 
 ## Remaining (M5 and launch)
 
+- **"When to travel?"** — home city, currency and airfare seasonality, in four phases: [docs/plans/when-to-travel.md](./docs/plans/when-to-travel.md). Before phase 2 the owner reviews the Travelpayouts terms.
 - Native iOS/Android runs not verified here: this machine has no Xcode/Android SDK. Build with `expo run:ios|android` or EAS (`eas.json` included).
 - Route stop drag and drop (D-027) is verified on web only; check it on iOS/Android with a development build (gesture vs page scroll).
 - Map: clustering for dense areas; check photo markers and the card popup on iOS/Android (D-029).
