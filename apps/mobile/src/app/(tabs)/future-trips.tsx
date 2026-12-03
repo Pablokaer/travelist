@@ -94,7 +94,11 @@ function SavedTrips() {
     );
   }
   return (
-    <WrapGrid items={saved} keyOf={(s) => s.city.slug} renderItem={(s) => <SavedCard saved={s} />} />
+    <WrapGrid
+      items={saved}
+      keyOf={(s) => s.city.slug}
+      renderItem={(s) => <SavedCard saved={s} />}
+    />
   );
 }
 
