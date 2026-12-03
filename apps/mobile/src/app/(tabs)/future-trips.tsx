@@ -10,6 +10,7 @@ import { WrapGrid } from '@/components/wrap-grid';
 import { cityName, useCities, type City } from '@/features/destinations/api';
 import { CityCard } from '@/features/destinations/city-card';
 import { useFutureTrips, useRemoveFutureTrip, type FutureTrip } from '@/features/future-trips/api';
+import { InDevelopmentBadge, PlannerGate } from '@/features/plan/in-development';
 import { formatDate } from '@/lib/format';
 import { spacing } from '@/theme/colors';
 
@@ -29,7 +30,7 @@ function SavedCard({ saved }: { saved: Saved }) {
       {trip.plannedFor ? (
         <Text variant="caption" secondary>
           {t('futureTrips.plannedFor', {
-            date: formatDate(trip.plannedFor, lang === 'pt' ? 'pt-PT' : 'en-GB'),
+            date: formatDate(trip.plannedFor, t('common.locale')),
           })}
         </Text>
       ) : null}
@@ -47,9 +48,26 @@ function SavedCard({ saved }: { saved: Saved }) {
 
 /**
  * Future trips (D-081): the destinations saved from the trip planner. Each card opens the city
- * page, with its lists, attractions and everything else any city has.
+ * page, with its lists, attractions and everything else any city has. Locked, like the planner,
+ * for users outside its allow list while it is in development (D-087).
  */
 export default function FutureTripsScreen() {
+  const { t } = useTranslation();
+  return (
+    <Screen width="wide">
+      <PageHeader
+        title={t('futureTrips.title')}
+        subtitle={t('futureTrips.subtitle')}
+        eyebrow={<InDevelopmentBadge />}
+      />
+      <PlannerGate>
+        <SavedTrips />
+      </PlannerGate>
+    </Screen>
+  );
+}
+
+function SavedTrips() {
   const { t } = useTranslation();
   const trips = useFutureTrips();
   const cities = useCities();
@@ -59,30 +77,28 @@ export default function FutureTripsScreen() {
     const city = cities.data.find((c) => c.slug === trip.citySlug);
     return city ? [{ trip, city }] : [];
   });
+  if (saved.length === 0) {
+    return (
+      <EmptyState
+        icon="bookmark"
+        title={t('futureTrips.empty')}
+        body={t('futureTrips.emptyBody')}
+        action={
+          <Button
+            icon="sparkles"
+            label={t('futureTrips.plan')}
+            onPress={() => router.navigate('/plan')}
+          />
+        }
+      />
+    );
+  }
   return (
-    <Screen width="wide">
-      <PageHeader title={t('futureTrips.title')} subtitle={t('futureTrips.subtitle')} />
-      {saved.length === 0 ? (
-        <EmptyState
-          icon="bookmark"
-          title={t('futureTrips.empty')}
-          body={t('futureTrips.emptyBody')}
-          action={
-            <Button
-              icon="sparkles"
-              label={t('futureTrips.plan')}
-              onPress={() => router.navigate('/plan')}
-            />
-          }
-        />
-      ) : (
-        <WrapGrid
-          items={saved}
-          keyOf={(s) => s.city.slug}
-          renderItem={(s) => <SavedCard saved={s} />}
-        />
-      )}
-    </Screen>
+    <WrapGrid
+      items={saved}
+      keyOf={(s) => s.city.slug}
+      renderItem={(s) => <SavedCard saved={s} />}
+    />
   );
 }
 

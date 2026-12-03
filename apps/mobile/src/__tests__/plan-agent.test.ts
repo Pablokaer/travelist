@@ -1,5 +1,6 @@
 import i18n from '@/lib/i18n';
 import { CORE_QUESTION_IDS, FOLLOW_UP_COUNT, type PlanQuestion } from '@/features/plan/plan-flow';
+import { fetchPlannerAccess } from '@/features/plan/access';
 import { EdgePlanAgent } from '@/features/plan/plan-agent';
 import { coreQuestion, fallbackQuestion } from '@/features/plan/questions';
 
@@ -130,5 +131,20 @@ describe('EdgePlanAgent (D-085)', () => {
   test('rank is null when the function is not there, so the app ranks by score', async () => {
     const offline = new FakeInvoke(null, null, true);
     expect(await new EdgePlanAgent(offline.invoke).rank(summary, [], 'en', 6)).toBeNull();
+  });
+});
+
+describe('fetchPlannerAccess (D-087)', () => {
+  test('asks the plan function whether this user may use the planner', async () => {
+    const fake = new FakeInvoke({ allowed: true });
+    expect(await fetchPlannerAccess(fake.invoke)).toBe(true);
+    expect(fake.calls).toEqual([{ name: 'plan/access', body: {} }]);
+    expect(await fetchPlannerAccess(new FakeInvoke({ allowed: false }).invoke)).toBe(false);
+  });
+
+  test('an error, an odd answer or being offline count as not allowed', async () => {
+    expect(await fetchPlannerAccess(new FakeInvoke(null, new Error('403')).invoke)).toBe(false);
+    expect(await fetchPlannerAccess(new FakeInvoke({ allowed: 'yes' }).invoke)).toBe(false);
+    expect(await fetchPlannerAccess(new FakeInvoke(null, null, true).invoke)).toBe(false);
   });
 });

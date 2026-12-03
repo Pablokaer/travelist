@@ -257,6 +257,30 @@ Every page of the static export has its own title, description, canonical URL an
 - **Done:** the app starts in English instead of the device or browser language; the sign-up form has a **Language** field, saved with the account and applied once signed in.
 - **Verified:** Jest tests for the starting language (a Portuguese device still starts in English) and for sign-up saving `pt` after picking Português.
 
+## 2026-12-03 — Trip planner in development: allow list, gpt-5.4-nano, Brazilian Portuguese (D-087)
+
+- **Why:** the owner wants the planner usable only by their account for now, on the cheapest model, writing Brazilian Portuguese.
+- **Done:**
+  - `PLAN_ALLOWED_EMAILS` allow list in the `plan` function (`403 plan_in_development` otherwise, `POST /plan/access`).
+  - The Plan trip and Future trips tabs are shown locked with an **In development** badge for everyone else.
+  - The default model is `gpt-5.4-nano`, and the prompts ask for Brazilian Portuguese.
+- **Verified:**
+  - Deno 158 tests and Jest 591.
+  - A real OpenAI run of the `plan` code: `gpt-5.4-nano` passed every check on the first try in pt and en.
+  - `gpt-4.1-nano` is deprecated (404) and `gpt-5-nano` rejects `temperature` (400).
+- **Open:**
+  - Put `PLAN_ALLOWED_EMAILS` in the VPS's `.env` and copy the updated `docker-compose.travelist.yml`. Until then nobody can use the planner.
+  - Before opening it to everyone, add a per-user daily limit on the `plan` function.
+
+## 2026-12-03 — Pipelines: three tries for live sources, issues closed when clear, ignored advisories watched
+
+- **Why:** the owner asked for fewer false alarms from Live data sources, for its issue to close by itself, and for ignored advisories to be reviewed automatically.
+- **Done:**
+  - Live data sources: three tries over about 5 min with a 15 s timeout, and the `data-source` issue closes on the next clean run.
+  - New weekly Security job comparing ignored advisories with their fix when ignored.
+  - The stale `node-forge` ignore was removed (it had a fix that the override already installs).
+- **Verified:** Deno checklist 36 tests, `node --test scripts/*.test.mjs` 33, the new script against GitHub's API (no new fix), actionlint on both workflows.
+
 ## Remaining (M5 and launch)
 
 - Native iOS/Android runs not verified here: this machine has no Xcode/Android SDK. Build with `expo run:ios|android` or EAS (`eas.json` included).

@@ -11,6 +11,7 @@ import { Text } from '@/components/text';
 import { countryOf, useCities, type City } from '@/features/destinations/api';
 import { useSaveFutureTrips } from '@/features/future-trips/api';
 import { defaultPlanAgent } from '@/features/plan/default-agent';
+import { InDevelopmentBadge, PlannerGate } from '@/features/plan/in-development';
 import { useProfile, useSaveAvoidedCountries } from '@/features/profile/api';
 import { fetchPlanCities } from '@/features/plan/plan-data';
 import { futureTripsFrom } from '@/features/plan/plan-flow';
@@ -138,8 +139,15 @@ export default function PlanScreen() {
   const loading = profile.isPending && profile.fetchStatus !== 'idle';
   return (
     <Screen>
-      <PageHeader title={t('plan.title')} subtitle={t('plan.subtitle')} />
-      {loading ? <LoadingState /> : <Interview avoided={profile.data?.avoidCountries ?? []} />}
+      <PageHeader
+        title={t('plan.title')}
+        subtitle={t('plan.subtitle')}
+        eyebrow={<InDevelopmentBadge />}
+      />
+      {/* In development (D-087): only the server's allow list gets the interview. */}
+      <PlannerGate>
+        {loading ? <LoadingState /> : <Interview avoided={profile.data?.avoidCountries ?? []} />}
+      </PlannerGate>
     </Screen>
   );
 }

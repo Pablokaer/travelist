@@ -1,8 +1,8 @@
-import { render, screen, userEvent } from '@testing-library/react-native';
+import { act, render, screen, userEvent } from '@testing-library/react-native';
 import { router } from 'expo-router';
 
 import { futureTripFromRow, type FutureTrip } from '@/features/future-trips/api';
-import '@/lib/i18n';
+import i18n from '@/lib/i18n';
 
 import FutureTripsScreen from '../app/(tabs)/future-trips';
 
@@ -12,6 +12,14 @@ class MockFutureTrips {
   static removed: string[] = [];
 }
 
+/** Whether the plan function lets this user in (D-087), per test. */
+class MockPlannerAccess {
+  static allowed = true;
+}
+
+jest.mock('@/features/plan/access', () => ({
+  usePlannerAccess: () => ({ isPending: false, data: MockPlannerAccess.allowed }),
+}));
 jest.mock('expo-router', () => ({ router: { push: jest.fn(), navigate: jest.fn() } }));
 jest.mock('@/features/profile/api', () => ({ useProfile: () => ({ data: undefined }) }));
 jest.mock('@/features/destinations/api', () => ({
@@ -45,7 +53,12 @@ beforeEach(() => {
     { citySlug: 'kyoto', reason: null, plannedFor: null },
   ];
   MockFutureTrips.removed = [];
+  MockPlannerAccess.allowed = true;
   jest.clearAllMocks();
+});
+
+afterEach(async () => {
+  await act(() => i18n.changeLanguage('en'));
 });
 
 describe('futureTripFromRow (D-085)', () => {
@@ -62,6 +75,16 @@ describe('futureTripFromRow (D-085)', () => {
   });
 });
 
+describe('FutureTripsScreen while in development (D-087)', () => {
+  test('is locked for a user outside the allow list: badge and message, no saved cities', () => {
+    MockPlannerAccess.allowed = false;
+    render(<FutureTripsScreen />);
+    expect(screen.getByText('In development')).toBeOnTheScreen();
+    expect(screen.getByText('This feature is still in development')).toBeOnTheScreen();
+    expect(screen.queryByText('Lisbon')).toBeNull();
+  });
+});
+
 describe('FutureTripsScreen (D-085)', () => {
   test('lists the saved cities with the reason and the planned day', () => {
     render(<FutureTripsScreen />);
@@ -69,6 +92,12 @@ describe('FutureTripsScreen (D-085)', () => {
     expect(screen.getByText('Warm and sunny in December')).toBeOnTheScreen();
     expect(screen.getByText(/10 Dec 2026/)).toBeOnTheScreen();
     expect(screen.getByText('Kyoto')).toBeOnTheScreen();
+  });
+
+  test('in Portuguese the planned day is written the Brazilian way (D-088)', async () => {
+    await act(() => i18n.changeLanguage('pt'));
+    render(<FutureTripsScreen />);
+    expect(screen.getByText(/10 de dez\. de 2026/)).toBeOnTheScreen();
   });
 
   test('a city opens its page, with its lists and everything else', async () => {

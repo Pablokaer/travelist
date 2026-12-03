@@ -4,6 +4,17 @@ import '@/lib/i18n';
 
 import PlanScreen from '../app/(tabs)/plan';
 
+/** Whether the plan function lets this user in (D-087), per test. */
+class MockPlannerAccess {
+  static allowed: boolean | undefined = true;
+}
+
+jest.mock('@/features/plan/access', () => ({
+  usePlannerAccess: () => ({
+    isPending: MockPlannerAccess.allowed === undefined,
+    data: MockPlannerAccess.allowed,
+  }),
+}));
 jest.mock('expo-router', () => ({ router: { push: jest.fn(), navigate: jest.fn() } }));
 jest.mock('expo-location', () => ({
   Accuracy: { Balanced: 3 },
@@ -38,7 +49,23 @@ jest.mock('@/features/future-trips/api', () => ({
 }));
 
 beforeEach(() => {
+  MockPlannerAccess.allowed = true;
   jest.clearAllMocks();
+});
+
+describe('PlanScreen while in development (D-087)', () => {
+  test('shows the In development badge to everyone', () => {
+    render(<PlanScreen />);
+    expect(screen.getByText('In development')).toBeOnTheScreen();
+  });
+
+  test('is locked, with a message and no interview, for a user outside the allow list', () => {
+    MockPlannerAccess.allowed = false;
+    render(<PlanScreen />);
+    expect(screen.getByText('Plan your next trip')).toBeOnTheScreen();
+    expect(screen.getByText('This feature is still in development')).toBeOnTheScreen();
+    expect(screen.queryByRole('button', { name: 'Start' })).toBeNull();
+  });
 });
 
 describe('PlanScreen (D-085)', () => {

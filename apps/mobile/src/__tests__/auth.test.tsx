@@ -169,7 +169,7 @@ describe('signed-out experience', () => {
     await userEvent.type(screen.getByTestId('email'), 'ana@example.com');
     await userEvent.type(screen.getByTestId('password'), 'long-enough-password');
     await userEvent.press(screen.getByRole('button', { name: 'Criar conta' }));
-    expect(await screen.findByRole('header', { name: 'Verifique o seu email' })).toBeOnTheScreen();
+    expect(await screen.findByRole('header', { name: 'Verifique seu email' })).toBeOnTheScreen();
     expect(supabase.auth.signUp).toHaveBeenCalledWith(
       expect.objectContaining({
         options: expect.objectContaining({

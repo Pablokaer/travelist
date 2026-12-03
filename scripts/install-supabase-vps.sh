@@ -83,6 +83,7 @@ add_env EMAIL_FROM ''
 add_env ORS_API_KEY ''
 add_env OPENAI_API_KEY ''
 add_env OPENAI_MODEL ''
+add_env PLAN_ALLOWED_EMAILS ''
 
 docker compose pull --quiet
 docker compose up -d --remove-orphans
