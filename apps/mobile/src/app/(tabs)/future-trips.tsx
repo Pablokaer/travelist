@@ -30,7 +30,7 @@ function SavedCard({ saved }: { saved: Saved }) {
       {trip.plannedFor ? (
         <Text variant="caption" secondary>
           {t('futureTrips.plannedFor', {
-            date: formatDate(trip.plannedFor, lang === 'pt' ? 'pt-PT' : 'en-GB'),
+            date: formatDate(trip.plannedFor, t('common.locale')),
           })}
         </Text>
       ) : null}

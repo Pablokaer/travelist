@@ -86,20 +86,20 @@ Deno.test('sends the recovery email with a link to the reset page, answering 200
 Deno.test("writes in the profile's language, which wins over sign-up metadata", async () => {
   const { handler, mailer } = setup({ languages: new FakeProfileLanguages({ u1: 'pt' }) });
   await handler(hookRequest(hookBody('recovery', 'en')));
-  assertStringIncludes(mailer.sent[0]!.subject, 'palavra-passe');
+  assertStringIncludes(mailer.sent[0]!.subject, 'senha');
 });
 
 Deno.test('falls back to the sign-up metadata language when there is no profile yet', async () => {
   const { handler, mailer } = setup();
   await handler(hookRequest(hookBody('signup', 'pt')));
-  assertEquals(mailer.sent[0]!.subject, 'Confirme a sua conta Travelist');
+  assertEquals(mailer.sent[0]!.subject, 'Confirme sua conta Travelist');
 });
 
 Deno.test('a failing profile lookup still sends, in the metadata language', async () => {
   const { handler, mailer } = setup({ languages: new FakeProfileLanguages({}, 'u1') });
   const res = await handler(hookRequest(hookBody('magiclink', 'pt')));
   assertEquals(res.status, 200);
-  assertEquals(mailer.sent[0]!.subject, 'O seu link de acesso ao Travelist');
+  assertEquals(mailer.sent[0]!.subject, 'Seu link de acesso ao Travelist');
 });
 
 Deno.test('unknown or missing languages get English', async () => {

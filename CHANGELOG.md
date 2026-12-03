@@ -26,6 +26,10 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
   - The model runs in the new `plan` Edge Function, which reads the key from the `OPENAI_API_KEY` variable (server-side only; optional `OPENAI_MODEL`, default `gpt-4.1-mini`). Without a key the planner asks fixed questions and ranks by score.
 - **Estimated prices** on every city page (D-084): a beer, a soft drink, a cocktail, a coffee, cheap and mid-range meals, a local dish, a Big Mac, a transport ticket and a 5 km ride, in euros, with a calculator for a day's meals and drinks. The prices are modelled from World Bank price levels and The Economist's Big Mac index, and the card says so.
 
+### Changed
+
+- Portuguese texts are now **Brazilian Portuguese** instead of European (D-088): every app string (e.g. "tela", "senha", "salvar", "compartilhar", "Carregando…"), the sign-in and welcome emails, the trip planner's AI questions and reasons, and Portuguese dates (`pt-BR`).
+
 ### Data
 
 - Monthly climate (Open-Meteo, 2022–2024), facts (population, founding year, beaches) and price estimates for all 198 cities: new pipeline commands `climate`, `facts` and `prices`, and new seeds `70_city_climate.sql`, `80_city_facts.sql` and `90_city_prices.sql` (D-084).

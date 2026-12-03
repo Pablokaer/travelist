@@ -11,7 +11,7 @@ import { useBreakpoint, useTheme } from '@/theme/use-theme';
 
 /**
  * Desktop side rail: fits the English labels, "Future trips" included (D-085). Longer Portuguese
- * labels ("As minhas viagens") are ellipsised.
+ * labels ("Viagens futuras") are ellipsised.
  */
 const RAIL_WIDTH = 112;
 
