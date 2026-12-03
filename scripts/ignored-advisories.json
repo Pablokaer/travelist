@@ -1,0 +1,7 @@
+{
+  "_comment": "The fixed npm version each advisory in pnpm-workspace.yaml's auditConfig.ignoreGhsas had when it was ignored (null: none). scripts/check-ignored-advisories.mjs warns when that changes (D-049).",
+  "GHSA-vfj7-8cjw-p6xm": { "braces": null },
+  "GHSA-mrhx-c7xc-m3w5": { "zod": "4.6.6" },
+  "GHSA-fc5q-39xc-vjpf": { "picomatch": null },
+  "GHSA-qr28-fpjm-wq7f": { "decode-uri-component": "0.5.1" }
+}

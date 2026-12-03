@@ -4,7 +4,7 @@
 // Scheduled weekly by .github/workflows/providers-check.yml; exit code 1 on any failure.
 //   deno run --allow-net checklist/live-check.ts
 import { noCache } from '../_shared/cache.ts';
-import { fetchJson } from '../_shared/http.ts';
+import { type FetchJson, fetchJson } from '../_shared/http.ts';
 import { createFx, createGacAdvisory, createOpenMeteo } from './providers.ts';
 import type { AdvisoryProvider, FxProvider, WeatherProvider } from './types.ts';
 
@@ -14,11 +14,24 @@ export type LiveProviders = {
   advisory: AdvisoryProvider;
 };
 export type LiveCheckResult = { check: string; ok: boolean; detail: string };
-export type LiveCheckOptions = { retryDelayMs: number };
+/** The pauses before each new try of a failed probe: one entry per retry. */
+export type LiveCheckOptions = { retryDelaysMs: number[] };
 
-// The free sources blip now and then (an Open-Meteo timeout on 2026-11-16, a 503 on 2026-11-02),
-// so a failed probe is tried once more after a pause before it counts as down.
-const DEFAULT_OPTIONS: LiveCheckOptions = { retryDelayMs: 30_000 };
+// The free sources blip now and then: a 503 on 2026-11-02, and on 2026-11-16 Open-Meteo's
+// forecast timed out from GitHub's runners for over an hour, past a single retry 30 s later
+// (issue #38). Three tries over about five minutes tell a blip from an outage.
+const DEFAULT_OPTIONS: LiveCheckOptions = { retryDelaysMs: [60_000, 240_000] };
+
+/** The app's 8 s is tuned for a user waiting; a weekly probe can wait longer for a slow source. */
+export const LIVE_TIMEOUT_MS = 15_000;
+
+/**
+ * The same fetch with a longer timeout, unless a call sets its own.
+ * @example withTimeout(fetchJson, LIVE_TIMEOUT_MS)('https://api.open-meteo.com/...')
+ */
+export function withTimeout(base: FetchJson, timeoutMs: number): FetchJson {
+  return (url, options) => base(url, { ...options, timeoutMs: options?.timeoutMs ?? timeoutMs });
+}
 
 // Amsterdam, the Netherlands: a launch city every source covers.
 const PLACE = { lat: 52.37, lng: 4.9 };
@@ -73,16 +86,19 @@ async function probeOnce(
 async function runOne(
   check: string,
   probe: () => Promise<string | null>,
-  { retryDelayMs }: LiveCheckOptions,
+  { retryDelaysMs }: LiveCheckOptions,
 ): Promise<LiveCheckResult> {
-  const first = await probeOnce(check, probe);
-  if (first.ok) return first;
-  await new Promise((resolve) => setTimeout(resolve, retryDelayMs));
-  return probeOnce(check, probe);
+  let result = await probeOnce(check, probe);
+  for (const delayMs of retryDelaysMs) {
+    if (result.ok) return result;
+    await new Promise((resolve) => setTimeout(resolve, delayMs));
+    result = await probeOnce(check, probe);
+  }
+  return result;
 }
 
 /**
- * Probes every provider sequentially (the sources are free: stay polite), retrying a failure once.
+ * Probes every provider sequentially (the sources are free: stay polite), retrying a failure.
  * @example (await runLiveChecks(realProviders(), new Date())).every((r) => r.ok)
  */
 export async function runLiveChecks(
@@ -99,7 +115,7 @@ export async function runLiveChecks(
 }
 
 function realProviders(): LiveProviders {
-  const deps = { fetchJson, cached: noCache };
+  const deps = { fetchJson: withTimeout(fetchJson, LIVE_TIMEOUT_MS), cached: noCache };
   return { weather: createOpenMeteo(deps), fx: createFx(deps), advisory: createGacAdvisory(deps) };
 }
 

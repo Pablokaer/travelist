@@ -37,11 +37,11 @@ overrides:
   'ws@>=7.0.0 <7.5.14': ^7.5.14
 
 # Advisories with no fixed version that only reach dev tooling (not the app bundle).
-# Review on every Expo upgrade and drop an entry once a patch exists (D-049).
+# Drop an entry once a patch exists (D-049): the weekly Security run checks each one against the
+# fixed version it had when ignored (scripts/ignored-advisories.json) and opens an issue when a
+# new fix ships.
 auditConfig:
   ignoreGhsas:
-    # node-forge RSA signature check, via expo > @expo/cli (dev server only); no patched version.
-    - GHSA-86w9-cpqp-85rv
     # braces stack exhaustion on deeply nested patterns (published 2026-09-18), via jest, metro and
     # @expo/cli (dev and build tools only; patterns come from our own config); no patched version.
     - GHSA-vfj7-8cjw-p6xm

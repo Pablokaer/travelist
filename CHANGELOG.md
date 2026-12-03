@@ -16,6 +16,14 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
 - **Plan trip is "In development"** (D-087): its tabs (Plan trip and Future trips) show an **In development** badge, and only the emails in the server's `PLAN_ALLOWED_EMAILS` can use them. Everyone else sees the tabs locked with "This feature is still in development", and the `plan` function answers them `403 plan_in_development`; the **Countries to avoid** section of the profile is hidden for them. New route `POST /plan/access` → `{ allowed }`.
 - The planner's model is now **`gpt-5.4-nano`** instead of `gpt-4.1-mini` (D-087): cheaper, and enough for short questions that code checks. `gpt-4.1-nano` is deprecated by OpenAI (HTTP 404) and `gpt-5-nano` refuses the `temperature` the planner sends.
 - The planner's AI writes Portuguese in **Brazilian Portuguese** instead of European Portuguese (D-087).
+- Pipelines (D-049 follow-up):
+  - **Live data sources:** a failed probe is now tried three times over about five minutes, with 15 s per try instead of 8 s. One retry 30 s later was not enough on 2026-11-16, when Open-Meteo's forecast timed out from GitHub's runners for over an hour (issue #38).
+  - The `data-source` issue is now closed by the next run where every source passes, instead of staying open until someone closes it.
+  - **Security** runs a new weekly job, **Ignored advisories have no new fix** (`scripts/check-ignored-advisories.mjs`). It opens a `security-advisory` issue when an advisory in `auditConfig.ignoreGhsas` gets a fix it did not have when ignored.
+
+### Removed
+
+- `node-forge` GHSA-86w9-cpqp-85rv from `auditConfig.ignoreGhsas`: it has a fix (1.4.1), which the existing `node-forge` override already installs, so `pnpm audit` passes without it.
 
 ### Added
 
