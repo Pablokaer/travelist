@@ -93,6 +93,51 @@ jobs:
       - run: pip install pip-audit
       - run: pip-audit --progress-spinner off ./data-pipeline
 
+  ignored-advisories:
+    # Weekly only: a new fix is news about the world, not about a pull request, and a PR should not
+    # fail for it. Opens (or comments on) a `security-advisory` issue; closes it once all is clear.
+    name: Ignored advisories have no new fix
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Compare each ignored advisory with the fix it had when ignored
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-ignored-advisories.mjs | tee "$RUNNER_TEMP/advisories.txt"
+        shell: bash
+      - name: Open or update the issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          body="$(printf 'An ignored advisory got a fix (D-049): %s\n\n%s\n' "$RUN_URL" "$(cat "$RUNNER_TEMP/advisories.txt" 2>/dev/null)")"
+          open="$(gh issue list --label security-advisory --state open --json number --jq '.[0].number')"
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body "$body"
+          else
+            gh label create security-advisory --color B60205 --description 'An ignored advisory needs a look' 2>/dev/null || true
+            gh issue create --title 'An ignored security advisory has a fix' --label security-advisory --body "$body"
+          fi
+      - name: Close the issue once all is clear
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          open="$(gh issue list --label security-advisory --state open --json number --jq '.[0].number')"
+          if [ -n "$open" ]; then
+            gh issue close "$open" --comment "No ignored advisory has a new fix any more: $RUN_URL"
+          fi
+
   workflows:
     name: Workflows are valid (actionlint)
     runs-on: ubuntu-latest

@@ -2,8 +2,10 @@ name: Live data sources
 
 # Weekly check of the sources the checklist reads live (D-042): Open-Meteo (forecast and climate),
 # Frankfurter / ExchangeRate-API (exchange rates) and Global Affairs Canada (travel advisories),
-# through the production providers. A source that is down or changed its answer fails the run and
-# opens (or comments on) an issue labelled `data-source`.
+# through the production providers. A failed probe is tried three times over about five minutes
+# (checklist/live-check.ts). A source still down or with a changed answer fails the run and opens
+# (or comments on) an issue labelled `data-source`; the next run where every source passes says so
+# on that issue and closes it.
 
 on:
   schedule:
@@ -18,7 +20,8 @@ jobs:
   check:
     name: Probe the live providers
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # Worst case: four sources × (three 15 s tries + 5 min of pauses) ≈ 23 min.
+    timeout-minutes: 30
     defaults:
       run:
         # Explicit bash = `-eo pipefail`: a failing check is not hidden by `| tee`.
@@ -44,4 +47,14 @@ jobs:
           else
             gh label create data-source --color B60205 --description 'A live data source failed' 2>/dev/null || true
             gh issue create --title 'Live data source check failed' --label data-source --body "$body"
+          fi
+      - name: Close the issue once every source passes
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          open="$(gh issue list --label data-source --state open --json number --jq '.[0].number')"
+          if [ -n "$open" ]; then
+            gh issue close "$open" --comment "Every live data source passed again: $RUN_URL"
           fi

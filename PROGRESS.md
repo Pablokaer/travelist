@@ -251,6 +251,15 @@ Every page of the static export has its own title, description, canonical URL an
 - **Not verified:** a real OpenAI call (there is no key yet), and the planner end to end in a browser with the model.
 - **Open:** put `OPENAI_API_KEY` in the VPS's `/opt/travelist-supabase/docker/.env` and recreate the functions container. Until then the planner works with fixed questions and ranks by score.
 
+## 2026-12-03 — Pipelines: three tries for live sources, issues closed when clear, ignored advisories watched
+
+- **Why:** the owner asked for fewer false alarms from Live data sources, for its issue to close by itself, and for ignored advisories to be reviewed automatically.
+- **Done:**
+  - Live data sources: three tries over about 5 min with a 15 s timeout, and the `data-source` issue closes on the next clean run.
+  - New weekly Security job comparing ignored advisories with their fix when ignored.
+  - The stale `node-forge` ignore was removed (it had a fix that the override already installs).
+- **Verified:** Deno checklist 36 tests, `node --test scripts/*.test.mjs` 33, the new script against GitHub's API (no new fix), actionlint on both workflows.
+
 ## Remaining (M5 and launch)
 
 - Native iOS/Android runs not verified here: this machine has no Xcode/Android SDK. Build with `expo run:ios|android` or EAS (`eas.json` included).

@@ -11,6 +11,17 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
 
 ## Unreleased
 
+### Changed
+
+- Pipelines (D-049 follow-up):
+  - **Live data sources:** a failed probe is now tried three times over about five minutes, with 15 s per try instead of 8 s. One retry 30 s later was not enough on 2026-11-16, when Open-Meteo's forecast timed out from GitHub's runners for over an hour (issue #38).
+  - The `data-source` issue is now closed by the next run where every source passes, instead of staying open until someone closes it.
+  - **Security** runs a new weekly job, **Ignored advisories have no new fix** (`scripts/check-ignored-advisories.mjs`). It opens a `security-advisory` issue when an advisory in `auditConfig.ignoreGhsas` gets a fix it did not have when ignored.
+
+### Removed
+
+- `node-forge` GHSA-86w9-cpqp-85rv from `auditConfig.ignoreGhsas`: it has a fix (1.4.1), which the existing `node-forge` override already installs, so `pnpm audit` passes without it.
+
 ### Added
 
 - **Plan trip** (D-085), ported from the TravelisHachtoberfest fork:
