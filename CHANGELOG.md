@@ -281,6 +281,7 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
 
 ### Docs
 
+- Plan for **"When to travel?"** ([docs/plans/when-to-travel.md](./docs/plans/when-to-travel.md)): home city and currency in the profile, typical airfare per month from the user's airport to every city (free sources only), a chart on the city page and a new tab with budget, month and country filters; four phases.
 - Tests: shared walk lists are proven read-only for everyone but the owner — visitors (signed in, with the password, or who saved the list) and signed-out users cannot rename, delete, reorder or change the stops or the visibility (pgTAP), and the shared page shows them no editing controls.
 - README: new **Stack and architecture** section — technologies and versions per layer, detailed repository layout, app architecture (routes and guards, feature folders, data access, state, maps, auth, theme, i18n), shared package, backend (tables and RLS, seeds, Edge Function request lifecycle and providers), pipeline commands and ingestion, end-to-end flows, testing and CI; replaces the short _Repository layout_.
 - `CLAUDE.md` → Tests: development follows TDD (red → green → refactor); bug fixes start with a failing regression test.
