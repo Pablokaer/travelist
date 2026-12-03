@@ -4,7 +4,11 @@
 import type { ChatMessage, JsonSchema } from './prompts.ts';
 
 export const OPENAI_URL = 'https://api.openai.com/v1/chat/completions';
-export const DEFAULT_OPENAI_MODEL = 'gpt-4.1-mini';
+// The smallest model that takes `temperature` and strict Structured Outputs (D-087): the questions
+// are short and every answer is checked by code, so gpt-4.1-mini's extra quality was not needed.
+// Checked 2026-12-03 with the real API: gpt-4.1-nano is deprecated (HTTP 404) and gpt-5-nano
+// rejects any `temperature` but 1 (HTTP 400); gpt-5.4-nano passed every check on the first try.
+export const DEFAULT_OPENAI_MODEL = 'gpt-5.4-nano';
 const TIMEOUT_MS = 30_000;
 
 /** What the planner needs from a model: one JSON answer shaped by `schema`. */

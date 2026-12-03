@@ -45,6 +45,51 @@ describe('i18n resources', () => {
   });
 });
 
+/** Words and constructions a Brazilian reader would spot as European Portuguese (D-088). */
+const EUROPEAN_PORTUGUESE = [
+  /ecrã/i,
+  /palavra-passe/i,
+  /utilizador/i,
+  /telemóvel/i,
+  /\bregistar/i,
+  /\bpartilh/i, // \b: "compartilhar" is Brazilian.
+  /\bplane(ar|ie|ado|ador)/i,
+  /\bguard(ar|e|ad)/i,
+  /introduz/i,
+  /\bequipa\b/i,
+  /definições/i,
+  /ligação/i,
+  /enviámos/i,
+  /\bseguinte\b/i,
+  /eletrónic/i,
+  /património/i,
+  /\bfacto\b/i,
+  /contacto/i,
+  /receção/i,
+  /\bsobre si\b/i,
+  // "A carregar…": European progressive; Brazilian uses the gerund. "A partir de" is both.
+  /^A (?!partir\b)\p{L}+r\b/u,
+  /\bestá a \p{L}+r\b/iu,
+];
+
+describe('Portuguese variant', () => {
+  const pt = resources.pt.translation as Record<string, unknown>;
+  const valueAt = (key: string) =>
+    key.split('.').reduce<unknown>((o, k) => (o as Record<string, unknown>)[k], pt) as string;
+
+  it('formats dates and numbers as Brazilian Portuguese', () => {
+    expect(valueAt('common.locale')).toBe('pt-BR');
+  });
+
+  it('uses no European Portuguese words', () => {
+    for (const key of flattenKeys(pt)) {
+      for (const pattern of EUROPEAN_PORTUGUESE) {
+        expect(valueAt(key), `${key} matches ${pattern}`).not.toMatch(pattern);
+      }
+    }
+  });
+});
+
 describe('isEnglishOnlyKey', () => {
   it('is true for keys of the landing page, English only (D-077)', () => {
     expect(isEnglishOnlyKey('landing.hero.title')).toBe(true);

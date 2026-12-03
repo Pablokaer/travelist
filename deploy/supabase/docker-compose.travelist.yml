@@ -71,6 +71,7 @@ services:
       # Trip planner's language model (D-085); empty: fixed questions, ranking by score.
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       OPENAI_MODEL: ${OPENAI_MODEL:-}
+      PLAN_ALLOWED_EMAILS: ${PLAN_ALLOWED_EMAILS:-}
       # SUPABASE_URL is the internal gateway; links in emails need the public address.
       AUTH_PUBLIC_URL: ${SUPABASE_PUBLIC_URL}
       APP_URL: ${SITE_URL}

@@ -164,9 +164,7 @@ describe('forgot password', () => {
   it('speaks Portuguese', async () => {
     await act(() => i18n.changeLanguage('pt'));
     renderRouter(routes, { initialUrl: '/forgot-password' });
-    expect(
-      await screen.findByRole('header', { name: 'Redefinir a palavra-passe' }),
-    ).toBeOnTheScreen();
+    expect(await screen.findByRole('header', { name: 'Redefinir a senha' })).toBeOnTheScreen();
   });
 });
 

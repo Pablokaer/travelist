@@ -751,3 +751,35 @@ Non-trivial choices made while building Wayfarer. Format: context → decision �
   - The answers and the shortlisted cities' facts are sent to OpenAI; no name, email or position is included, but the origin's distance to each city is.
   - There is no per-user rate limit yet.
   - The fork's "search any city of the world" for the starting point needed its local city builder, so the start is the device's location or one of the app's cities.
+
+## D-087 — The trip planner is "in development": an allow list, gpt-5.4-nano, Brazilian Portuguese
+
+- **Context:** the planner of D-085 was open to every signed-in user, with no per-user limit, so anyone could spend the owner's OpenAI key. The owner wants it marked as in development and usable only by their own account for now, on the cheapest model, writing Brazilian Portuguese.
+- **Decision:**
+  - **Allow list on the server:** `PLAN_ALLOWED_EMAILS` (the VPS's `.env`, passed to the functions container), read by the `plan` function. The access token's `email` claim is now part of `AuthUser`. Outside the list, `/plan/question` and `/plan/rank` answer `403 plan_in_development` before any model call. `POST /plan/access` tells the app `{ allowed }`. Unset means nobody.
+  - **In the app:** the Plan trip and Future trips tabs stay visible with a **Dev** tab badge and an **In development** badge on the screen. Users outside the list get a locked screen ("This feature is still in development") instead of the interview or the saved trips, and the profile hides Countries to avoid. The prices card (D-084) stays open to everyone.
+  - **Model:** `gpt-5.4-nano` by default. On 2026-12-03 the real API answered `gpt-4.1-nano` with HTTP 404 (deprecated) and `gpt-5-nano` with HTTP 400 for any `temperature` but 1. `gpt-5.4-nano` passed every check on the first try, in 1.3–2.3 s, in both languages. `OPENAI_MODEL` still overrides it.
+  - **Language:** the prompts ask for Brazilian Portuguese (they asked for European Portuguese in D-085).
+- **Alternatives:**
+  - The email in the code: rejected, because the repository is public.
+  - A table of allowed users: rejected for now, since it would need SQL on the VPS to grant access and a migration to create it.
+  - Hiding the tabs: rejected by the owner, who wants them shown as in development.
+  - `gpt-5-nano`: rejected, because the planner would have to drop `temperature`.
+- **Trade-offs:**
+  - Granting access means editing the VPS's `.env` and recreating the functions container.
+  - A per-user daily limit is still missing; it is a prerequisite for opening the planner to everyone.
+  - Countries avoided earlier stay in the profile while the section is hidden.
+
+## D-088 — Portuguese texts in Brazilian Portuguese
+
+- **Context:** the app's Portuguese was European Portuguese (Portugal): "ecrã", "palavra-passe", "guardar", "partilhar", "A carregar…", `pt-PT` dates. The owner wants Brazilian Portuguese wherever users read Portuguese.
+- **Decision:**
+  - `packages/shared/src/i18n/pt.json` (and its synced copy for the Edge Functions) is rewritten in Brazilian vocabulary, spelling and grammar ("tela", "senha", "salvar", "compartilhar", "Carregando…", "você/seu"), with the same keys, placeholders and plural forms. `common.locale` is `pt-BR`, so Portuguese dates and numbers follow Brazil; the calendar and Future trips read that key instead of a hard-coded `pt-PT`.
+  - The Portuguese auth and welcome emails (`supabase/functions/_shared/email-templates/pt.ts`) follow; the trip planner's prompt already asks for Brazilian Portuguese (D-087).
+  - A test in `i18n.test.ts` fails on European-only words and constructions ("ecrã", "palavra-passe", "registar", "A carregar…", …), so new strings stay Brazilian.
+  - The language code stays `pt`: profiles keep their saved language, and there is still one Portuguese.
+- **Alternatives:**
+  - Offering both `pt-PT` and `pt-BR`: rejected for now, as it doubles every Portuguese string for one audience the owner does not target.
+- **Trade-offs:**
+  - Readers in Portugal now get Brazilian Portuguese.
+  - Data texts are unchanged: city and attraction names and Wikipedia excerpts stay as their sources write them, in either variant.

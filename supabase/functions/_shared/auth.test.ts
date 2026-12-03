@@ -23,7 +23,7 @@ Deno.test('requireUser: lets CORS preflight through', async () => {
   assertEquals(res.status, 200);
 });
 
-type FakeClaims = { sub?: string; role?: string };
+type FakeClaims = { sub?: string; role?: string; email?: string };
 
 /**
  * Stand-in for Supabase Auth: `getClaims` verifies tokens locally (as with the project's JWKS);
@@ -48,6 +48,7 @@ class FakeAuthClient {
 
 const fakeClient = new FakeAuthClient({
   user: { sub: 'u1', role: 'authenticated' },
+  mailed: { sub: 'u2', role: 'authenticated', email: 'ana@example.com' },
   anon: { role: 'anon' },
   service: { role: 'service_role' },
   nobody: { role: 'authenticated' },
@@ -57,6 +58,13 @@ Deno.test('supabaseUserVerifier: a user token is verified locally, with no Auth 
   const verify = supabaseUserVerifier(fakeClient);
   assertEquals(await verify('user'), { id: 'u1' });
   assertEquals(fakeClient.authLookups, 0);
+});
+
+Deno.test('supabaseUserVerifier: the email of the token comes with the user (D-087)', async () => {
+  assertEquals(await supabaseUserVerifier(fakeClient)('mailed'), {
+    id: 'u2',
+    email: 'ana@example.com',
+  });
 });
 
 Deno.test('supabaseUserVerifier: the anon and service keys, tokens without a user and bad ones are rejected', async () => {

@@ -1,11 +1,23 @@
-import { render, screen, userEvent } from '@testing-library/react-native';
+import { act, render, screen, userEvent } from '@testing-library/react-native';
 
 import { CalendarDropdown } from '@/components/calendar-dropdown';
-import '@/lib/i18n';
+import i18n from '@/lib/i18n';
 
 const TODAY = '2026-10-11';
 
 describe('CalendarDropdown (D-085)', () => {
+  afterEach(async () => {
+    await act(() => i18n.changeLanguage('en'));
+  });
+
+  test('in Portuguese the dates are written the Brazilian way (D-088)', async () => {
+    await act(() => i18n.changeLanguage('pt'));
+    render(<CalendarDropdown value="2026-12-05" today={TODAY} onChange={jest.fn()} />);
+    await userEvent.press(screen.getByRole('button', { name: /5 de dezembro de 2026/ }));
+    // European Portuguese spells the weekdays out ("segunda"); Brazilian abbreviates them.
+    expect(screen.getByText('seg.')).toBeOnTheScreen();
+  });
+
   test('shows the chosen date on a button and keeps the calendar closed', () => {
     render(<CalendarDropdown value="2026-12-05" today={TODAY} onChange={jest.fn()} />);
     expect(screen.getByRole('button', { name: /5 December 2026/ })).toBeOnTheScreen();

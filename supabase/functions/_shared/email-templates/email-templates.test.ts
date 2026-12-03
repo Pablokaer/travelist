@@ -44,7 +44,7 @@ Deno.test('the magic link email keeps both the link and the 6-digit code', () =>
 
 Deno.test('the recovery email links to the reset page in the chosen language', () => {
   const pt = renderEmail('recovery', 'pt', { actionUrl: LINK });
-  assertStringIncludes(pt.subject.toLowerCase(), 'palavra-passe');
+  assertStringIncludes(pt.subject.toLowerCase(), 'senha');
   assertStringIncludes(pt.text, LINK);
   const en = renderEmail('recovery', 'en', { actionUrl: LINK });
   assertStringIncludes(en.subject.toLowerCase(), 'password');

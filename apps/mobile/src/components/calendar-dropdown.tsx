@@ -21,8 +21,6 @@ type Props = {
   onChange: (isoDate: string) => void;
 };
 
-const localeFor = (language: string): string => (language === 'pt' ? 'pt-PT' : 'en-GB');
-
 /** Monday-first weekday labels in the UI language (2026-06-01 is a Monday). */
 function weekdayLabels(locale: string): string[] {
   return Array.from({ length: 7 }, (_, i) =>
@@ -31,16 +29,12 @@ function weekdayLabels(locale: string): string[] {
 }
 
 function MonthHeader(props: { shown: YearMonth; onMove: (delta: number) => void }) {
-  const { t, i18n } = useTranslation();
-  const label = formatDate(
-    isoDate(props.shown.year, props.shown.month, 1),
-    localeFor(i18n.language),
-    {
-      dateStyle: undefined,
-      month: 'long',
-      year: 'numeric',
-    },
-  );
+  const { t } = useTranslation();
+  const label = formatDate(isoDate(props.shown.year, props.shown.month, 1), t('common.locale'), {
+    dateStyle: undefined,
+    month: 'long',
+    year: 'numeric',
+  });
   return (
     <View style={styles.header}>
       <Tappable
@@ -97,8 +91,8 @@ function DayCell({
  * @example <CalendarDropdown value={date} today="2026-10-11" onChange={setDate} />
  */
 export function CalendarDropdown({ value, today, onChange }: Props) {
-  const { t, i18n } = useTranslation();
-  const locale = localeFor(i18n.language);
+  const { t } = useTranslation();
+  const locale = t('common.locale');
   const [open, setOpen] = useState(false);
   const start = parseIsoDate(value ?? today);
   const [shown, setShown] = useState<YearMonth>({ year: start.year, month: start.month });
