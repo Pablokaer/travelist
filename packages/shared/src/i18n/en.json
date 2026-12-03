@@ -950,5 +950,11 @@
     "chooseDate": "Choose a date",
     "previousMonth": "Previous month",
     "nextMonth": "Next month"
+  },
+  "preview": {
+    "badge": "In development",
+    "tabBadge": "Dev",
+    "title": "This feature is still in development",
+    "body": "The trip planner is being tested by a few accounts and will open to everyone soon."
   }
 }

@@ -17,8 +17,8 @@ export type JsonSchema = Record<string, unknown>;
 
 const LANGUAGE_NAMES: Record<Language, string> = {
   en: 'English',
-  // Matches the app's Portuguese strings, which are Brazilian (D-087).
-  pt: 'Brazilian Portuguese (Brazil), addressing the traveller as "você"',
+  // The owner's audience is Brazilian (D-087); D-085 had asked for the European variant.
+  pt: 'Brazilian Portuguese (Brazil), friendly and clear, never European Portuguese',
 };
 
 const FACTS_LEGEND =

@@ -21,6 +21,7 @@ import {
   useSaveAvoidedCountries,
   useUpdatePreferences,
 } from '@/features/profile/api';
+import { usePlannerAccess } from '@/features/plan/access';
 import { AvoidedCountriesSection } from '@/features/profile/avoided-countries-section';
 import { formatDate } from '@/lib/format';
 import { spacing } from '@/theme/colors';
@@ -33,6 +34,7 @@ export default function ProfileScreen() {
   const { isTablet } = useBreakpoint();
   const { session } = useAuth();
   const profile = useProfile();
+  const plannerAccess = usePlannerAccess();
   const countries = useCountries();
   const update = useUpdatePreferences();
   const saveAvoided = useSaveAvoidedCountries();
@@ -165,7 +167,8 @@ export default function ProfileScreen() {
         </Section>
       </View>
 
-      {p ? (
+      {/* Part of the trip planner, so only for its allow list while in development (D-087). */}
+      {p && plannerAccess.data ? (
         <AvoidedCountriesSection
           codes={p.avoidCountries}
           nameOf={name}

@@ -11,6 +11,12 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
 
 ## Unreleased
 
+### Changed
+
+- **Plan trip is "In development"** (D-087): its tabs (Plan trip and Future trips) show an **In development** badge, and only the emails in the server's `PLAN_ALLOWED_EMAILS` can use them. Everyone else sees the tabs locked with "This feature is still in development", and the `plan` function answers them `403 plan_in_development`; the **Countries to avoid** section of the profile is hidden for them. New route `POST /plan/access` → `{ allowed }`.
+- The planner's model is now **`gpt-5.4-nano`** instead of `gpt-4.1-mini` (D-087): cheaper, and enough for short questions that code checks. `gpt-4.1-nano` is deprecated by OpenAI (HTTP 404) and `gpt-5-nano` refuses the `temperature` the planner sends.
+- The planner's AI writes Portuguese in **Brazilian Portuguese** instead of European Portuguese (D-087).
+
 ### Added
 
 - **Plan trip** (D-085), ported from the TravelisHachtoberfest fork:
@@ -22,7 +28,7 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
 
 ### Changed
 
-- Portuguese texts are now **Brazilian Portuguese** instead of European (D-087): every app string (e.g. "tela", "senha", "salvar", "compartilhar", "Carregando…"), the sign-in and welcome emails, the trip planner's AI questions and reasons, and Portuguese dates (`pt-BR`).
+- Portuguese texts are now **Brazilian Portuguese** instead of European (D-088): every app string (e.g. "tela", "senha", "salvar", "compartilhar", "Carregando…"), the sign-in and welcome emails, the trip planner's AI questions and reasons, and Portuguese dates (`pt-BR`).
 
 ### Data
 
@@ -30,6 +36,7 @@ How to record a change (enforced in CI by `scripts/check-docs.mjs`):
 
 ### Fixed
 
+- Security CI: two advisories published on 2026-12-01 failed `pnpm audit` on every pull request: `cross-spawn` GHSA-ghv9-86vm-4v8m (critical, via eslint) and `ws` GHSA-37g9-w4hg-h9qr (high, via jsdom in tests and `@expo/cli`). Both have fixes, so `overrides` in `pnpm-workspace.yaml` force cross-spawn ^7.1.0 (kept on 7.x; 8 needs Node 22.13), ws ^8.23.0 and ws ^7.5.14.
 - Security CI: the new `picomatch` advisory GHSA-fc5q-39xc-vjpf (ReDoS on repeated extglobs; no patched release, 4.0.7 is the latest) made `pnpm audit` fail on every pull request from 2026-11-18. It only reaches test and lint tools (`@types/jest` via micromatch, `eslint-config-expo` via tinyglobby), so it is ignored in `pnpm-workspace.yaml` like the `braces` advisory (D-049); drop it once a fixed `picomatch` ships.
 - Scheduled pipelines no longer fail on one-off provider blips. The weekly live data source check now retries a failed probe once after 30 s before reporting it: a single Open-Meteo timeout (2026-11-16) and a single 503 (2026-11-02) had each opened a `data-source` issue for a source that was fine a minute later. The monthly Data refresh now retries a Wikidata query up to 3 times when the answer is cut off: on 2026-11-01 a query hit the Wikidata timeout mid-answer and the whole 50-minute refresh failed.
 - Releases that change the deploy workflow now deploy with the new version (D-083). Promote ran `deploy.yml` as it was on the previous `main`, so the first release of D-082 failed: the old backend job had no SSH access, and the deploy had to be run by hand. Promote now dispatches `deploy.yml` on `main` after fast-forwarding it and waits for the run to finish.

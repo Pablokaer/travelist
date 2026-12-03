@@ -45,7 +45,7 @@ describe('i18n resources', () => {
   });
 });
 
-/** Words and constructions a Brazilian reader would spot as European Portuguese (D-087). */
+/** Words and constructions a Brazilian reader would spot as European Portuguese (D-088). */
 const EUROPEAN_PORTUGUESE = [
   /ecrã/i,
   /palavra-passe/i,

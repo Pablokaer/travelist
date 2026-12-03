@@ -861,5 +861,11 @@
     "chooseDate": "Escolher uma data",
     "previousMonth": "Mês anterior",
     "nextMonth": "Próximo mês"
+  },
+  "preview": {
+    "badge": "Em desenvolvimento",
+    "tabBadge": "Dev",
+    "title": "Esta função ainda está em desenvolvimento",
+    "body": "O planejador de viagens está sendo testado por algumas contas e logo estará disponível para todos."
   }
 }

@@ -78,6 +78,8 @@ export default function TabsLayout() {
         name="plan"
         options={{
           title: t('tabs.plan'),
+          // In development (D-087): the full "In development" badge is on the screen itself.
+          tabBarBadge: t('preview.tabBadge'),
           tabBarIcon: ({ color }) => <TabIcon name="sparkles" color={String(color)} />,
         }}
       />
@@ -85,6 +87,7 @@ export default function TabsLayout() {
         name="future-trips"
         options={{
           title: t('tabs.futureTrips'),
+          tabBarBadge: t('preview.tabBadge'),
           tabBarIcon: ({ color }) => <TabIcon name="bookmark" color={String(color)} />,
         }}
       />

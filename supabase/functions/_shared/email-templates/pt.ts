@@ -1,4 +1,4 @@
-// Brazilian Portuguese copy (D-087), matching the app's pt strings. Plain text only: the layout escapes it.
+// Brazilian Portuguese copy (D-088), matching the app's pt strings. Plain text only: the layout escapes it.
 import { type CopyBook, optionalAction, optionalCode } from './copy.ts';
 
 const IGNORE = 'Se você não pediu este email, pode ignorá-lo.';

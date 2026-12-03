@@ -10,7 +10,7 @@ describe('CalendarDropdown (D-085)', () => {
     await act(() => i18n.changeLanguage('en'));
   });
 
-  test('in Portuguese the dates are written the Brazilian way (D-087)', async () => {
+  test('in Portuguese the dates are written the Brazilian way (D-088)', async () => {
     await act(() => i18n.changeLanguage('pt'));
     render(<CalendarDropdown value="2026-12-05" today={TODAY} onChange={jest.fn()} />);
     await userEvent.press(screen.getByRole('button', { name: /5 de dezembro de 2026/ }));
