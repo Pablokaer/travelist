@@ -17,7 +17,8 @@ python -m wayfarer_pipeline facts --city lisbon | --all [--refresh]  # D-084
                                                # → data/facts → 80_city_facts.sql
 python -m wayfarer_pipeline prices --city lisbon | --all [--refresh]  # D-084
                                                # Big Mac index + World Bank levels → 90_city_prices
-python -m wayfarer_pipeline ingest --city lisbon | --all [--jobs 3]  # → data/attractions → 40
+python -m wayfarer_pipeline ingest --city lisbon | --all [--part 1/3] [--jobs 3]
+                                               # → data/attractions → 40; --part: a third (D-089)
 python -m wayfarer_pipeline report             # quality report from committed attraction files
 python -m wayfarer_pipeline seed               # regenerate every seed file, no network
 python -m wayfarer_pipeline cities-doc [--check]   # docs/CITIES.md (ingest/seed/cities rewrite it)
@@ -39,12 +40,13 @@ from . import (
     countries,
     coverage,
     regions,
+    rotation,
     seed,
     seed_city_data,
     visa,
 )
 from .attractions import pipeline
-from .config import DEFAULT_CITIES_FILE, CitiesConfig, load_cities
+from .config import DEFAULT_CITIES_FILE, CitiesConfig, City, load_cities
 from .gates.baseline import GitBaseline
 from .gates.changelog import add_data_entry, refresh_line
 from .gates.run import run_gates
@@ -157,7 +159,7 @@ def _cmd_visa(args: argparse.Namespace) -> int:
 
 def _cmd_ingest(args: argparse.Namespace) -> int:
     config = load_cities(args.config)
-    cities = config.cities if args.all else [config.get(args.city)]
+    cities = _cities_to_ingest(config, args)
     client = _client(args)
     print(f"== {len(cities)} cities, {args.jobs} at a time", flush=True)
     results = pipeline.ingest_cities(client, cities, jobs=args.jobs)
@@ -172,6 +174,23 @@ def _cmd_ingest(args: argparse.Namespace) -> int:
     _write_coverage(config)
     print("\nQuality report\n" + "\n".join(reports))
     return 0
+
+
+def _cities_to_ingest(config: CitiesConfig, args: argparse.Namespace) -> list[City]:
+    """``--city``, ``--all`` or one rotation part of all (``--all --part 1/3``, D-089)."""
+    if args.part and not args.all:
+        raise SystemExit(f"--part {args.part.index}/{args.part.count} needs --all, not --city")
+    if not args.all:
+        return [config.get(args.city)]
+    return rotation.cities_in_part(config.cities, args.part) if args.part else list(config.cities)
+
+
+def _part_argument(text: str) -> rotation.RotationPart:
+    """argparse type for ``--part``: turns the ValueError into a usage error with its message."""
+    try:
+        return rotation.parse_part(text)
+    except ValueError as error:
+        raise argparse.ArgumentTypeError(str(error)) from error
 
 
 def _cmd_report(args: argparse.Namespace) -> int:
@@ -320,6 +339,12 @@ def build_parser() -> argparse.ArgumentParser:
         type=int,
         default=1,
         help="cities ingested at once (each API keeps its own rate limit; D-060)",
+    )
+    ingest.add_argument(
+        "--part",
+        type=_part_argument,
+        metavar="K/N",
+        help="with --all: only part K (0-based) of N, by sorted slug (monthly rotation, D-089)",
     )
     ingest.set_defaults(func=_cmd_ingest)
 

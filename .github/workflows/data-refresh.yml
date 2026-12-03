@@ -1,7 +1,8 @@
 name: Data refresh
 
 # Monthly refresh of the reference data (D-042): countries (plugs, voltage, emergency numbers,
-# currency), visa rules, city "About" texts and every city's attractions are fetched again, the
+# currency), visa rules, city "About" texts and a third of the cities' attractions (D-089: each
+# city every three months) are fetched again, the
 # data gate compares them with dev — restoring texts, photos and facts that got worse and blocking
 # big losses — and the result is opened as a pull request. Nothing is published without review:
 # merging the PR is the human gate, and CI runs the gate again on it.
@@ -33,8 +34,10 @@ jobs:
   refresh:
     name: Fetch · gate · open PR
     runs-on: ubuntu-latest
-    # `ingest --all` took 30–60 min without a cache, one city at a time; three cities side by side
-    # overlap their waits on different APIs, each API keeping its own rate limit (D-060).
+    # Three cities side by side overlap their waits on different APIs, each API keeping its own
+    # rate limit (D-060). Even so, all 198 cities needed about four hours (wikimedia.org 429s): the
+    # run of 2026-12-01 hit this limit at 118. So each month ingests one third of them (D-089),
+    # about 85 minutes; the month picks the third, so every city is refreshed once a quarter.
     timeout-minutes: 150
     env:
       DATASETS: ${{ inputs.datasets || 'countries visa city-summaries attractions' }}
@@ -86,7 +89,7 @@ jobs:
               countries) python -m wayfarer_pipeline countries ;;
               visa) python -m wayfarer_pipeline visa ;;
               city-summaries) python -m wayfarer_pipeline city-summaries ;;
-              attractions) python -m wayfarer_pipeline ingest --all --jobs 3 ;;
+              attractions) python -m wayfarer_pipeline ingest --all --part "$(( 10#$(date -u +%m) % 3 ))/3" --jobs 3 ;;
               *) echo "::error::unknown dataset '$dataset' (expected countries, visa, city-summaries or attractions)"; exit 1 ;;
             esac
             echo "::endgroup::"
