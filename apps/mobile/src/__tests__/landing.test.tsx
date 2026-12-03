@@ -159,6 +159,8 @@ describe('landing page when the app language is Portuguese (D-077)', () => {
   it('About, opened from the footer, is in Portuguese', async () => {
     openLanding();
     await userEvent.press(await screen.findByRole('link', { name: 'About' }));
-    expect(await screen.findByText(/O Travelist ajuda-o a preparar uma viagem/)).toBeOnTheScreen();
+    expect(
+      await screen.findByText(/O Travelist ajuda você a preparar uma viagem/),
+    ).toBeOnTheScreen();
   });
 });

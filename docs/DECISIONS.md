@@ -751,3 +751,17 @@ Non-trivial choices made while building Wayfarer. Format: context → decision �
   - The answers and the shortlisted cities' facts are sent to OpenAI; no name, email or position is included, but the origin's distance to each city is.
   - There is no per-user rate limit yet.
   - The fork's "search any city of the world" for the starting point needed its local city builder, so the start is the device's location or one of the app's cities.
+
+## D-087 — Portuguese texts in Brazilian Portuguese
+
+- **Context:** the app's Portuguese was European Portuguese (Portugal): "ecrã", "palavra-passe", "guardar", "partilhar", "A carregar…", `pt-PT` dates. The owner wants Brazilian Portuguese wherever users read Portuguese.
+- **Decision:**
+  - `packages/shared/src/i18n/pt.json` (and its synced copy for the Edge Functions) is rewritten in Brazilian vocabulary, spelling and grammar ("tela", "senha", "salvar", "compartilhar", "Carregando…", "você/seu"), with the same keys, placeholders and plural forms. `common.locale` is `pt-BR`, so Portuguese dates and numbers follow Brazil; the calendar and Future trips read that key instead of a hard-coded `pt-PT`.
+  - The Portuguese auth and welcome emails (`supabase/functions/_shared/email-templates/pt.ts`) and the trip planner's prompt (`plan/prompts.ts`), which told the model to write European Portuguese, follow.
+  - A test in `i18n.test.ts` fails on European-only words and constructions ("ecrã", "palavra-passe", "registar", "A carregar…", …), so new strings stay Brazilian.
+  - The language code stays `pt`: profiles keep their saved language, and there is still one Portuguese.
+- **Alternatives:**
+  - Offering both `pt-PT` and `pt-BR`: rejected for now, as it doubles every Portuguese string for one audience the owner does not target.
+- **Trade-offs:**
+  - Readers in Portugal now get Brazilian Portuguese.
+  - Data texts are unchanged: city and attraction names and Wikipedia excerpts stay as their sources write them, in either variant.
